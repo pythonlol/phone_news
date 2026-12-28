@@ -1053,6 +1053,16 @@
           "canonicalUrl": "https://news.mydrivers.com/1/1176/1176209.htm",
           "title": "华为nova 17系列核心配置揭晓：超能版万级电池 阔直板首发麒麟9015S",
           "publishedAt": "2026-12-26T01:25:01.000Z"
+        },
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/048/718.htm",
+          "canonicalUrl": "https://www.ithome.com/1/048/718.htm",
+          "title": "消息称华为 nova 17 标准 / 超能版采用常规比例设计，View 阔直板手机后置 2 亿红枫三摄",
+          "publishedAt": "2026-12-28T11:21:51.000Z"
         }
       ],
       "leaderUrl": "https://news.mydrivers.com/1/1176/1176209.htm",
@@ -2556,6 +2566,402 @@
         "version": 1,
         "fallback": true,
         "aiAttempts": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "3a634518918f",
+      "primaryBrand": "huawei",
+      "subBrand": "Pura",
+      "relatedBrands": [],
+      "title": "国产旗舰顶梁柱！华为Pura X View销量逼近160万台：单周再增近10万台",
+      "summary": "快科技12月28日消息，据博主“RD观测”透露，截至2026年第51周（12月14日至12月20日），华为Pura X View国内累计销量约为159.19万台，距离160万台仅一步之遥。作为对比，截至第50周，该机累计销量约为149.29万台，这意味着其最新一周销量增加了约9…",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176618.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176618.htm",
+          "title": "国产旗舰顶梁柱！华为Pura X View销量逼近160万台：单周再增近10万台",
+          "publishedAt": "2026-12-28T16:24:09.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176618.htm",
+      "publishedAt": "2026-12-28T16:24:09.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "26b18486e6ec",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "顶流代言！华为nova 17三剑齐发：8GB内存起步 最高12GB+1TB",
+      "summary": "快科技12月29日消息，华为nova 17系列将于1月5日正式发布，由时代少年团代言，这也是华为2027年推出的首款手机新品。据悉，华为nova 17系列包含nova 17、nova 17超能版和nova 17 View三款机型，对应的型号分别为VLT-AL00、QLS-AL0…",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176617.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176617.htm",
+          "title": "顶流代言！华为nova 17三剑齐发：8GB内存起步 最高12GB+1TB",
+          "publishedAt": "2026-12-28T16:14:20.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176617.htm",
+      "publishedAt": "2026-12-28T16:14:20.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "0294193dce9f",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
+      "summary": "IT之家 12 月 28 日消息，HarmonyOS 开发者今日宣布，为帮助开发者更清晰地理解应用审核指南、规则理念及相关要求，提升应用上架效率，华为应用市场正式面向开发者推出“预约 1v1 专家沟通服务”。IT之家从官方介绍获悉，若开发者需探讨审核指南 / 规则理念，或希望通…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/048/776.htm",
+          "canonicalUrl": "https://www.ithome.com/1/048/776.htm",
+          "title": "华为应用市场面向开发者推出“预约 1v1 专家沟通服务”，提升上架效率",
+          "publishedAt": "2026-12-28T13:49:19.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/048/776.htm",
+      "publishedAt": "2026-12-28T13:49:19.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "f2b1921f12fd",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "华为nova 17未发先火！门店：代言人影响力比较大 咨询的人很多",
+      "summary": "快科技12月28日消息，华为终端正式公布了nova 17系列代言人时代少年团的宣传海报，新机在线下市场收获了较高的关注度。来自北京、上海、南京、西安等地的华为门店工作人员反馈，目前前来咨询、预约nova 17系列的消费者较多，一方面是因为时代少年团具有较大的影响力，另一方面是阔…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176601.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176601.htm",
+          "title": "华为nova 17未发先火！门店：代言人影响力比较大 咨询的人很多",
+          "publishedAt": "2026-12-28T13:20:21.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176601.htm",
+      "publishedAt": "2026-12-28T13:20:21.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "30b8765ed455",
+      "primaryBrand": "huawei",
+      "subBrand": "Mate",
+      "relatedBrands": [],
+      "title": "华为 Mate 90 系列手机更新 HarmonyOS 7.0.0.136 版本，标准版 / Pro 补齐四卡三待特性",
+      "summary": "IT之家 12 月 28 日消息，据用户反馈，华为 Mate 90 系列手机今日开启了鸿蒙 HarmonyOS 7.0.0.136 版本的升级推送，包体大小约 5.21GB。值得一提的是，标准版和 Pro 更新后，补齐了四卡三待特性。",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/048/717.htm",
+          "canonicalUrl": "https://www.ithome.com/1/048/717.htm",
+          "title": "华为 Mate 90 系列手机更新 HarmonyOS 7.0.0.136 版本，标准版 / Pro 补齐四卡三待特性",
+          "publishedAt": "2026-12-28T11:14:13.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/048/717.htm",
+      "publishedAt": "2026-12-28T11:14:13.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "df07eb466b76",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "“厚度”成了硬伤！AI时代智能手表越来越需要Air版，华为又领先了？",
+      "summary": "AI硬件爆发，智能手表瘦身。",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "leikeji",
+          "sourceName": "雷科技",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.leikeji.com/article/81401",
+          "canonicalUrl": "https://www.leikeji.com/article/81401",
+          "title": "“厚度”成了硬伤！AI时代智能手表越来越需要Air版，华为又领先了？",
+          "publishedAt": "2026-12-28T10:38:45.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.leikeji.com/article/81401",
+      "publishedAt": "2026-12-28T10:38:45.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "540b0b8069bc",
+      "primaryBrand": "meizu",
+      "subBrand": "魅族",
+      "relatedBrands": [],
+      "title": "马达、前置指纹均为安卓首创！魅族最终还是退场了 万志强道出原因",
+      "summary": "快科技12月28日消息，一位网友在与前魅族CMO万志强互动时感慨，魅族曾经推出过太多开创性的技术，从横向线性马达、快充、前置指纹识别到游戏模式、小窗交互，魅族在安卓阵营中走在了行业前列，最终却还是遗憾退场。对此，万志强表示，资源和管理是魅族的两大瓶颈。回顾魅族的发展历程，如今不…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176569.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176569.htm",
+          "title": "马达、前置指纹均为安卓首创！魅族最终还是退场了 万志强道出原因",
+          "publishedAt": "2026-12-28T09:55:58.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176569.htm",
+      "publishedAt": "2026-12-28T09:55:58.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "424dc0afc74a",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "华为 WATCH 6 系列智能手表开推鸿蒙 HarmonyOS 7.0.0.130 版本，新增支持双手机通话管理",
+      "summary": "IT之家 12 月 28 日消息，据用户反馈，华为 WATCH 6 系列智能手表已开启鸿蒙 HarmonyOS 7.0.0.130 SP15 版本升级推送，本次更新补齐了双手机通话管理特性。",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/048/635.htm",
+          "canonicalUrl": "https://www.ithome.com/1/048/635.htm",
+          "title": "华为 WATCH 6 系列智能手表开推鸿蒙 HarmonyOS 7.0.0.130 版本，新增支持双手机通话管理",
+          "publishedAt": "2026-12-28T09:55:32.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/048/635.htm",
+      "publishedAt": "2026-12-28T09:55:32.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "da72641cc500",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "田曦薇代言的vivo S70系列卖爆了：激活量达到20万台 同价位第一",
+      "summary": "快科技12月28日消息，博主数码闲聊站公布了vivo S70系列的最新销售数据，vivo S70标准版和旗舰版累计激活量约20万台，成为同价位段的销量冠军。该系列由知名演员田曦薇代言，于12月18日正式开售，起售价为3399元，上市仅10天便取得了上述成绩。",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176566.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176566.htm",
+          "title": "田曦薇代言的vivo S70系列卖爆了：激活量达到20万台 同价位第一",
+          "publishedAt": "2026-12-28T09:39:39.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176566.htm",
+      "publishedAt": "2026-12-28T09:39:39.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "18339653c905",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "时代电气：控股子公司中车电驱增资扩股，小米智造 3 亿元认购新增注册资本",
+      "summary": "IT之家 12 月 28 日消息，时代电气今日公告，公司控股子公司湖南中车时代电驱科技有限公司（简称“中车电驱”）实施增资扩股，注册资本由 10 亿元增加到 15.5 亿元。官网信息显示，中车电驱打造了从关键器件、核心部件到系统集成的完整产业链，实现乘用车电驱和商用车电驱全覆盖…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/048/616.htm",
+          "canonicalUrl": "https://www.ithome.com/1/048/616.htm",
+          "title": "时代电气：控股子公司中车电驱增资扩股，小米智造 3 亿元认购新增注册资本",
+          "publishedAt": "2026-12-28T09:35:32.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/048/616.htm",
+      "publishedAt": "2026-12-28T09:35:32.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "3e038a40e36e",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "消息称 vivo X500 Ultra 长焦全球首发三星 HPU 2 亿像素 CMOS",
+      "summary": "IT之家 12 月 28 日消息，博主 @数码闲聊站 今日爆料，vivo X500 Ultra 长焦全球震撼首发三星 HPU 2 亿像素 CMOS。",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/048/612.htm",
+          "canonicalUrl": "https://www.ithome.com/1/048/612.htm",
+          "title": "消息称 vivo X500 Ultra 长焦全球首发三星 HPU 2 亿像素 CMOS",
+          "publishedAt": "2026-12-28T09:26:24.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/048/612.htm",
+      "publishedAt": "2026-12-28T09:26:24.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "d12b73ff8be1",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "明年国产唯一超大杯！vivo X500 Ultra全球首发三星HPU：2亿像素、1/1.1英寸超级长焦",
+      "summary": "快科技12月28日消息，今日，三星正式推出新一代2亿像素旗舰图像传感器ISOCELL HPU，拥有1/1.1英寸超大底，目前已进入量产阶段。数码博主“数码闲聊站”随后透露，vivo X500 Ultra将全球首发这颗传感器，并将其用于长焦镜头。",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176561.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176561.htm",
+          "title": "明年国产唯一超大杯！vivo X500 Ultra全球首发三星HPU：2亿像素、1/1.1英寸超级长焦",
+          "publishedAt": "2026-12-28T09:20:08.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176561.htm",
+      "publishedAt": "2026-12-28T09:20:08.000Z",
+      "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
       },
       "origin": "auto"
     }

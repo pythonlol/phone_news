@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="__LANG__">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>__TITLE__</title>
+  <meta name="description" content="__DESCRIPTION__">
+  <link rel="canonical" href="__CANONICAL__">
+  <meta property="og:title" content="__TITLE__">
+  <meta property="og:description" content="__DESCRIPTION__">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="__CANONICAL__">
+  <link rel="icon" href="__FAVICON__">
+  <link rel="alternate" type="application/rss+xml" title="__SITE_NAME__ RSS" href="__RSS_HREF__">
+  <link rel="stylesheet" href="__STYLE_HREF__">
+  <script src="__THEME_SRC__"></script>
+</head>
+<body data-page-type="__PAGE_TYPE__">
+  <a class="skip-link" href="#feed-top">跳到资讯筛选</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="__HOME_HREF__" aria-label="__SITE_NAME__ 首页">
+        <span class="brand-mark" aria-hidden="true">机</span>
+        <span class="brand-text"><strong>__SITE_NAME__</strong><small>__SUBTITLE__</small></span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="__HOME_HREF__">首页</a>
+        <a href="__ARCHIVE_HREF__">归档</a>
+        <a href="__ABOUT_HREF__">关于</a>
+        <a href="__RSS_HREF__">RSS</a>
+      </nav>
+      <div class="theme-switch" role="group" aria-label="主题切换">
+        <button type="button" data-set-theme="dark">暗色</button>
+        <button type="button" data-set-theme="light">亮色</button>
+        <button type="button" data-set-theme="eye">护眼</button>
+      </div>
+    </div>
+  </header>
+  <div class="stale-banner" id="stale-banner" role="status" hidden></div>
+  <main class="page">
+    <section class="hero">
+      __BREADCRUMB__
+      <h1>__HERO_TITLE__</h1>
+      <p class="hero-desc">__HERO_DESC__</p>
+      <p class="updated-line">最后更新：<time id="updated-at" datetime="__UPDATED_ISO__">__UPDATED_TEXT__</time><span class="dot">·</span><span id="updated-relative">__UPDATED_RELATIVE__</span></p>
+      __STATS_BLOCK__
+    </section>
+    __FOCUS_BLOCK__
+    <div class="content-layout">
+      <section class="feed-column" aria-label="资讯筛选与列表">
+        <div class="filter-panel" id="feed-top">
+          <div class="search-row">
+            <label class="search-box" for="search-input">
+              <span class="sr-only">搜索资讯</span>
+              <input id="search-input" type="search" placeholder="搜索标题、摘要、来源或产品（按 / 聚焦）" autocomplete="off" maxlength="80">
+            </label>
+            <button id="reset-filters" class="btn ghost" type="button" hidden>清除筛选</button>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">厂商</span>
+            <div id="brand-filter" class="brand-filter" role="group" aria-label="按厂商筛选"></div>
+          </div>
+          <div class="filter-row">
+            <label class="select-label"><span>范围</span><select id="scope-filter"></select></label>
+            <label class="select-label"><span>类型</span><select id="category-filter"></select></label>
+            <label class="select-label"><span>可信度</span><select id="trust-filter"></select></label>
+            __TIME_FILTER_BLOCK__
+          </div>
+        </div>
+        <p id="result-summary" class="result-summary" aria-live="polite"></p>
+        <div id="feed" class="feed"><p class="loading">正在加载动态…</p></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <p>没有符合当前条件的动态。可以换个关键词，或清除筛选查看全部。</p>
+          <button id="empty-reset" class="btn" type="button">清除筛选</button>
+        </div>
+        <div class="load-more-wrap">
+          <button id="load-more" class="btn load-more" type="button" hidden>加载更多</button>
+        </div>
+      </section>
+      <aside class="sidebar" aria-label="站点概览">
+        <section class="side-card">
+          <h2>厂商速览</h2>
+          <p class="side-note">近 7 天可见动态 · 点击筛选</p>
+          <ul id="brand-overview" class="brand-overview"></ul>
+        </section>
+        <section class="side-card">
+          <h2>来源状态</h2>
+          <p class="side-note">最近一次抓取结果</p>
+          <div id="source-health" class="source-health"><p class="muted">正在加载来源状态…</p></div>
+        </section>
+        <section class="side-card">
+          <h2>浏览与说明</h2>
+          <ul class="side-links">
+            <li><a href="__ARCHIVE_HREF__">月度归档</a></li>
+            <li><a href="__ABOUT_HREF__">关于与收录范围</a></li>
+            <li id="issues-link-item"><a href="__ISSUES_URL__" target="_blank" rel="noopener noreferrer">纠错 / 下架反馈</a></li>
+          </ul>
+          <p class="side-disclaimer">本站聚合公开来源的标题、短摘要与原文链接，版权归原作者所有。传闻与爆料均以官方发布为准。</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <span>© __YEAR__ __SITE_NAME__</span>
+        <a href="__HOME_HREF__">首页</a>
+        <a href="__ARCHIVE_HREF__">归档</a>
+        <a href="__ABOUT_HREF__">关于</a>
+        <a href="__RSS_HREF__">RSS</a>
+        __ISSUES_FOOTER__
+      </div>
+      <p class="footer-note">本站只聚合公开信息，不转载全文、不存储图片；如内容有误或需下架，请通过反馈入口联系。爆料与传闻请以厂商官方发布为准。</p>
+    </div>
+  </footer>
+  <script src="__DATA_SRC__"></script>
+  <script src="__FILTER_SRC__"></script>
+  <script src="__APP_SRC__"></script>
+</body>
+</html>

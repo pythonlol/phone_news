@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Fixture Media B</title>
+  <link>https://fixture.test/</link>
+  <description>Offline test feed B</description>
+  <item>
+    <title>REDMI K90 系列发布：起售价 2599 元，今日开启预售</title>
+    <link>https://fixture.test/b/k90</link>
+    <description>REDMI K90 系列今日开启预售，起售价 2599 元。</description>
+    <pubDate>Mon, 28 Dec 2026 06:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>OPPO 与某高校成立联合实验室，聚焦影像算法</title>
+    <link>https://fixture.test/b/oppo-lab</link>
+    <description>OPPO 宣布与高校共建联合实验室，围绕移动影像算法开展研究。</description>
+    <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,22 @@
+{
+  "name": "phone-news",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "机讯：国产手机厂商产品动态与行业信息静态资讯站",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test tests/unit/*.test.mjs tests/integration/*.test.mjs",
+    "validate:curation": "node scripts/validate-curation.mjs",
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "check:sources": "node scripts/check-sources.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "fast-xml-parser": "^5.0.0"
+  }
+}

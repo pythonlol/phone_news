@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "id": "ithome",
+      "name": "IT之家",
+      "sourceType": "media",
+      "tier": 1,
+      "adapter": "rss",
+      "url": "https://www.ithome.com/rss/",
+      "enabled": true
+    },
+    {
+      "id": "mydrivers_mobile",
+      "name": "快科技·手机通讯",
+      "sourceType": "media",
+      "tier": 1,
+      "adapter": "rss",
+      "url": "https://rss.mydrivers.com/Rss.aspx?cid=3",
+      "enabled": true
+    },
+    {
+      "id": "mydrivers_digital",
+      "name": "快科技·家电数码",
+      "sourceType": "media",
+      "tier": 2,
+      "adapter": "rss",
+      "url": "https://rss.mydrivers.com/Rss.aspx?cid=4",
+      "enabled": true
+    },
+    {
+      "id": "leikeji",
+      "name": "雷科技",
+      "sourceType": "media",
+      "tier": 1,
+      "adapter": "rss",
+      "url": "https://www.leikeji.com/rss",
+      "enabled": true
+    },
+    {
+      "id": "kr36",
+      "name": "36氪",
+      "sourceType": "media",
+      "tier": 2,
+      "adapter": "rss",
+      "url": "https://36kr.com/feed",
+      "enabled": false,
+      "disabledReason": "实测 /feed 返回人机验证 HTML 而非 RSS；已禁用，财报与战略动态由其他媒体与人工补录覆盖"
+    },
+    {
+      "id": "huxiu",
+      "name": "虎嗅",
+      "sourceType": "media",
+      "tier": 2,
+      "adapter": "rss",
+      "url": "https://www.huxiu.com/rss/0.xml",
+      "enabled": true
+    },
+    {
+      "id": "huawei_news",
+      "name": "华为消费者官网·新闻中心",
+      "sourceType": "official",
+      "tier": 1,
+      "brand": "huawei",
+      "adapter": "html-config",
+      "url": "https://consumer.huawei.com/cn/press/news/",
+      "enabled": true,
+      "parse": {
+        "configSelector": "input[data-config*='newsList']",
+        "configAttr": "data-config",
+        "configPath": "newsList",
+        "linkBase": "https://consumer.huawei.com",
+        "fields": { "title": "title", "summary": "desc", "link": "link", "date": "date" }
+      }
+    },
+    {
+      "id": "honor_news",
+      "name": "荣耀官网·新闻",
+      "sourceType": "official",
+      "tier": 1,
+      "brand": "honor",
+      "adapter": "html",
+      "url": "https://www.honor.com/cn/news/",
+      "enabled": true,
+      "parse": {
+        "itemSelector": ".latest-news a[href^='/cn/news/']",
+        "titleSelector": ".slogan_title",
+        "dateSelector": ".bottom_date",
+        "linkMustInclude": "/cn/news/",
+        "linkExclude": ["/cn/news/", "/cn/news"],
+        "linkBase": "https://www.honor.com"
+      }
+    },
+    {
+      "id": "vivo_news",
+      "name": "vivo 新闻中心",
+      "sourceType": "official",
+      "tier": 1,
+      "brand": "vivo",
+      "adapter": "html",
+      "url": "https://www.vivo.com/brand/news/list",
+      "enabled": true,
+      "parse": {
+        "itemSelector": "a.delay-list[href^='/brand/news/detail']",
+        "titleSelector": "h4",
+        "dateSelector": "em",
+        "linkBase": "https://www.vivo.com"
+      }
+    },
+    {
+      "id": "zte_news",
+      "name": "中兴通讯·热点新闻",
+      "sourceType": "official",
+      "tier": 1,
+      "brand": "zte",
+      "adapter": "html",
+      "url": "https://www.zte.com.cn/china/about/news",
+      "enabled": true,
+      "parse": {
+        "itemSelector": ".news-activity-items a.new-sider",
+        "titleSelector": ".new-side-info p:first-child",
+        "dateSelector": ".new-side-info p:last-child",
+        "linkBase": "https://www.zte.com.cn"
+      }
+    },
+    {
+      "id": "oppo_news",
+      "name": "OPPO 新闻中心",
+      "sourceType": "official",
+      "tier": 1,
+      "brand": "oppo",
+      "adapter": "html",
+      "url": "https://www.oppo.com/cn/newsroom/",
+      "enabled": false,
+      "disabledReason": "OPPO 新闻中心为前端渲染，静态 HTML 不含新闻列表；由媒体聚合与人工补录覆盖"
+    },
+    {
+      "id": "meizu_news",
+      "name": "魅族官网·新闻",
+      "sourceType": "official",
+      "tier": 1,
+      "brand": "meizu",
+      "adapter": "html",
+      "url": "https://www.meizu.com/cn/news",
+      "enabled": false,
+      "disabledReason": "魅族 /cn/news 当前返回商城首页，没有可解析的新闻列表；由媒体聚合与人工补录覆盖"
+    },
+    {
+      "id": "coloros_upgrade",
+      "name": "ColorOS 升级计划",
+      "sourceType": "official",
+      "tier": 1,
+      "brand": "oppo",
+      "adapter": "html",
+      "url": "https://www.coloros.com/upgrade/",
+      "enabled": false,
+      "disabledReason": "升级计划页面为前端渲染，静态 HTML 中没有可解析的升级列表；由媒体系统更新报道覆盖"
+    }
+  ]
+}

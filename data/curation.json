@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "pins": [],
+  "hidden": [],
+  "overrides": [],
+  "manual": [
+    {
+      "id": "manual-2026-12-22-realme17ultra",
+      "url": "https://www.realme.com/tw/newsroom/realme-26-12-22-news",
+      "title": "realme 17 Ultra 外觀首度亮相，首搭自研 AceFPS 遊戲技術",
+      "summary": "realme 公布 realme 17 Ultra 外觀設計，首搭自研 AceFPS 遊戲技術，官方稱可突破 185 FPS；更多產品細節與上市資訊將於日後公布。",
+      "sourceName": "realme 官方新聞中心（台灣）",
+      "sourceType": "official",
+      "publishedAt": "2026-12-22T00:00:00+08:00",
+      "primaryBrand": "realme",
+      "subBrand": "realme",
+      "category": "launch",
+      "scope": "product",
+      "trust": "official",
+      "importance": 4,
+      "product": "realme 17 Ultra"
+    },
+    {
+      "id": "manual-2026-12-08-redmagic12pro",
+      "url": "https://redmagic.gg/",
+      "title": "REDMAGIC 12 Pro 馬來西亞上市：12GB+256GB 起售價 RM3,999",
+      "summary": "紅魔官方馬來西亞頁面顯示，REDMAGIC 12 Pro 12GB+256GB 售價 RM3,999（建議零售價 RM4,499），16GB+512GB 為 RM4,499，16GB+1TB 為 RM5,399。",
+      "sourceName": "REDMAGIC 官方商城（馬來西亞）",
+      "sourceType": "official",
+      "publishedAt": "2026-12-08T00:00:00+08:00",
+      "primaryBrand": "zte",
+      "subBrand": "红魔",
+      "category": "sale",
+      "scope": "product",
+      "trust": "official",
+      "importance": 4,
+      "product": "REDMAGIC 12 Pro"
+    }
+  ]
+}

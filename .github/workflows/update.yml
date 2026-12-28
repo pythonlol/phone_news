@@ -1,0 +1,131 @@
+name: 更新手机资讯
+
+# 部署链路：Actions 抓取并构建 dist/ → 提交仓库 → 部署到 GitHub Pages 项目站
+# 上游地址：https://pythonlol.github.io/phone_news/
+# 对外地址：https://chichihehe.cc/phone_news/（由 nginx 反向代理到上面的 GitHub Pages 地址，不绑定自定义域名）
+
+on:
+  schedule:
+    # 每 30 分钟尝试一次；GitHub 定时任务可能延迟，页面按最近成功更新时间显示过期提示。
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    # 仅代码/配置/模板/精选变更触发；机器人只提交 data/items、health、rejected、dist，不会循环触发。
+    paths:
+      - "scripts/**"
+      - "config/**"
+      - "site/**"
+      - "tests/**"
+      - "data/curation.json"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: phone-news-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 检出代码
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 安装 Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - name: 安装依赖
+        run: npm ci
+      - name: 恢复增量缓存
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: feed-state-${{ github.run_id }}
+          restore-keys: |
+            feed-state-
+      - name: 离线测试
+        run: npm test
+      - name: 抓取资讯并构建站点
+        run: node scripts/fetch.mjs
+        env:
+          # 可选：阿里云百炼密钥。未配置时自动使用纯规则分类。
+          DASHSCOPE_API_KEY: ${{ secrets.DASHSCOPE_API_KEY }}
+          # 可选：在仓库 Settings → Secrets and variables → Actions → Variables 配置，用于覆盖 config/site.json。
+          # 未配置时为空字符串，脚本会忽略并沿用 config/site.json 里的正式地址。
+          SITE_URL: ${{ vars.SITE_URL }}
+          SITE_REPO_URL: ${{ vars.SITE_REPO_URL }}
+          SITE_ISSUES_URL: ${{ vars.SITE_ISSUES_URL }}
+      - name: 提交更新
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/items data/health.json data/rejected.json data/curation.json dist
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+            exit 0
+          fi
+          STAMP="$(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+          git commit -m "chore: 更新手机资讯 ${STAMP}"
+          BRANCH="${GITHUB_REF_NAME:-main}"
+          for i in 1 2 3; do
+            if git pull --rebase --autostash origin "$BRANCH" && git push origin "HEAD:$BRANCH"; then
+              exit 0
+            fi
+            echo "推送冲突，第 ${i} 次重试..."
+            sleep 5
+          done
+          echo "推送失败，已重试 3 次" >&2
+          exit 1
+      - name: 配置 GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          # 首次运行时尝试自动启用 Pages（Source = GitHub Actions）；若仓库策略不允许，请在 Settings → Pages 手动开启。
+          enablement: true
+      - name: 上传站点产物
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: 部署到 GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  notify-failure:
+    needs: [update, deploy]
+    if: failure() && github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    steps:
+      - name: 创建或追加告警 Issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          TITLE="手机资讯更新失败告警"
+          NOW="$(date -u '+%Y-%m-%d %H:%M UTC')"
+          RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          NUM="$(gh issue list --state open --search "$TITLE in:title" --json number --jq '.[0].number' || true)"
+          if [ -n "$NUM" ]; then
+            gh issue comment "$NUM" --body "再次失败：${NOW}。运行记录：${RUN_URL}"
+          else
+            gh issue create --title "$TITLE" --body "定时更新于 ${NOW} 运行失败，请到 [Actions 运行记录](${RUN_URL}) 查看日志定位原因。恢复后请关闭本 Issue。"
+          fi

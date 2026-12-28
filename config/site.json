@@ -1,0 +1,35 @@
+{
+  "name": "机讯",
+  "subtitle": "国产手机厂商动态",
+  "description": "聚合华为、荣耀、小米、OPPO、vivo、realme、中兴、魅族等国产手机厂商的新品、系统、入网、爆料、财报与战略动态。",
+  "locale": "zh-CN",
+  "timezone": "Asia/Shanghai",
+  "siteUrl": "https://chichihehe.cc/phone_news/",
+  "repoUrl": "https://github.com/pythonlol/phone_news",
+  "issuesUrl": "https://github.com/pythonlol/phone_news/issues",
+  "homeWindowDays": 30,
+  "pageSize": 40,
+  "recentWindowDays": 7,
+  "rssLimit": 50,
+  "staleHours": 6,
+  "rejectedRetentionDays": 90,
+  "lookbackDays": 7,
+  "futureToleranceHours": 24,
+  "clusterWindowHours": 72,
+  "maxReportsPerCluster": 10,
+  "failureRatioThreshold": 0.5,
+  "fetch": {
+    "concurrency": 5,
+    "timeoutMs": 12000,
+    "retries": 1
+  },
+  "llm": {
+    "enabled": true,
+    "model": "qwen-plus",
+    "endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions",
+    "batchSize": 10,
+    "concurrency": 3,
+    "maxPerRun": 300,
+    "promptVersion": "phone-news-classify-v1"
+  }
+}

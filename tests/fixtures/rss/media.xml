@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Fixture Media A</title>
+  <link>https://fixture.test/</link>
+  <description>Offline test feed A</description>
+  <item>
+    <title>REDMI K90 系列正式发布，起售价 2599 元</title>
+    <link>https://fixture.test/a/k90?utm_source=test&amp;from=rss</link>
+    <description><![CDATA[<p>REDMI K90 与 K90 Pro 正式发布，搭载骁龙芯片，今日开启预售。</p>]]></description>
+    <pubDate>Mon, 28 Dec 2026 06:10:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>消息称华为 Mate 100 将搭载新麒麟芯片，博主透露明年春季发布</title>
+    <link>https://fixture.test/a/mate100</link>
+    <description>据博主@数码闲聊站 透露，华为 Mate 100 系列或将搭载新一代麒麟芯片，并于明年春季发布。</description>
+    <pubDate>Mon, 28 Dec 2026 05:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>OPPO Find X10 系列今日开售，起售价 5999 元</title>
+    <link>https://fixture.test/a/findx10</link>
+    <description>OPPO Find X10 与 Find X10 Pro 今日全渠道开售，起售价 5999 元。</description>
+    <pubDate>Mon, 28 Dec 2026 04:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>vivo OriginOS 7 正式版推送计划公布，首批覆盖 X500 系列</title>
+    <link>https://fixture.test/a/originos7</link>
+    <description>vivo 公布 OriginOS 7 正式版升级计划，首批机型将于本周开始推送。</description>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>中兴通讯发布财报：第三季度营收同比增长 12%，净利润超预期</title>
+    <link>https://fixture.test/a/zte-finance</link>
+    <description>中兴通讯发布季度财报，营收同比增长 12%，净利润高于市场预期。</description>
+    <pubDate>Sun, 27 Dec 2026 03:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>魅族官宣 1 月 6 日发布会，魅族 23 系列定档</title>
+    <link>https://fixture.test/a/meizu23</link>
+    <description>魅族宣布将于 1 月 6 日举行新品发布会，魅族 23 系列届时亮相。</description>
+    <pubDate>Sun, 27 Dec 2026 02:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>真我 GT9 Pro 正式发布：骁龙新平台 + 7000mAh 电池，售价 3299 元起</title>
+    <link>https://fixture.test/a/gt9pro</link>
+    <description>realme 真我 GT9 Pro 正式发布，搭载新一代骁龙平台与 7000mAh 电池，售价 3299 元起。</description>
+    <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>苹果 iPhone 20 曝光：全新外观设计</title>
+    <link>https://fixture.test/a/iphone20</link>
+    <description>海外媒体曝光苹果下一代 iPhone 外观渲染图。</description>
+    <pubDate>Mon, 28 Dec 2026 04:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>小米汽车发布全新 SU7 车型，续航突破 900 公里</title>
+    <link>https://fixture.test/a/xiaomi-car</link>
+    <description>小米汽车发布新款 SU7 车型，官方称续航突破 900 公里。</description>
+    <pubDate>Mon, 28 Dec 2026 02:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>小米手机限时秒杀领券立减，抽奖赢好礼</title>
+    <link>https://fixture.test/a/promo</link>
+    <description>小米手机促销活动，领券下单立减，参与抽奖赢好礼。</description>
+    <pubDate>Mon, 28 Dec 2026 01:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>华为 Mate 100 外观曝光：居中大圆镜组</title>
+    <link>https://fixture.test/a/unsourced-rumor</link>
+    <description>华为 Mate 100 系列外观设计在网络上流传，采用居中大圆镜组。</description>
+    <pubDate>Mon, 28 Dec 2026 01:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>小米 17 评测：影像升级明显，续航表现稳健</title>
+    <link>https://fixture.test/a/review</link>
+    <description>我们对小米 17 进行了详细评测，影像与续航均有提升。</description>
+    <pubDate>Sun, 27 Dec 2026 23:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>OPPO Find X10 图赏：全新配色实拍</title>
+    <link>https://fixture.test/a/gallery</link>
+    <description>OPPO Find X10 多角度实拍图赏。</description>
+    <pubDate>Sun, 27 Dec 2026 22:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>中兴通讯入选 Gartner 5G-A 网络设备领导者</title>
+    <link>https://fixture.test/a/zte-b2b</link>
+    <description>中兴通讯入选 Gartner 5G-A 网络基础设施报告领导者象限，基站与核心网业务表现突出。</description>
+    <pubDate>Sun, 27 Dec 2026 20:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>荣耀与某车企达成战略合作，共建智能座舱生态</title>
+    <link>https://fixture.test/a/honor-strategy</link>
+    <description>荣耀宣布与某车企签署战略合作协议，共同探索手机与智能座舱互联生态。</description>
+    <pubDate>Sun, 27 Dec 2026 18:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>小米发布财报：营收同比增长 8%，手机出货量回升</title>
+    <link>https://fixture.test/a/xiaomi-finance</link>
+    <description>小米集团发布财报，季度营收同比增长 8%，手机出货量环比回升。</description>
+    <pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>荣耀 Magic9 系列正式发布，起售价 4499 元</title>
+    <link>https://fixture.test/a/magic9-media</link>
+    <description>荣耀 Magic9 系列正式发布，搭载新一代旗舰平台，起售价 4499 元。</description>
+    <pubDate>Mon, 28 Dec 2026 03:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>Fixture Official Honor</title>
+  <link>https://fixture.test/</link>
+  <description>Offline official feed</description>
+  <item>
+    <title>荣耀 Magic9 系列正式发布：搭载新一代青海湖电池，起售价 4499 元</title>
+    <link>https://fixture.test/o/magic9</link>
+    <description>荣耀 Magic9 系列正式发布，搭载新一代青海湖电池与旗舰影像系统，起售价 4499 元。</description>
+    <pubDate>Mon, 28 Dec 2026 03:30:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>荣耀 MagicOS 10 正式版升级计划公布：首批覆盖 Magic9 系列</title>
+    <link>https://fixture.test/o/magicOS10</link>
+    <description>荣耀公布 MagicOS 10 正式版升级计划，首批覆盖 Magic9 系列机型。</description>
+    <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title>荣耀发布 2026 年可持续发展报告</title>
+    <link>https://fixture.test/o/esg</link>
+    <description>荣耀发布年度可持续发展报告，介绍绿色环保与公益实践。</description>
+    <pubDate>Sun, 27 Dec 2026 06:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>

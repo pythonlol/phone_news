@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "entries": {
+    "https://news.mydrivers.com/1/1175/1175514.htm": {
+      "reason": "appliance",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "空调也去漠河冬测 小米开启-35℃、180天极寒挑战",
+      "sourceId": "mydrivers_digital"
+    },
+    "https://news.mydrivers.com/1/1175/1175607.htm": {
+      "reason": "unsourced_rumor",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "华为第三款阔直板！nova 17 View真机细节曝光：白色机身 后置三摄",
+      "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1175/1175854.htm": {
+      "reason": "appliance",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "小米上架米家高速水离子吹风机2：11万转高速电机、三重离子护发",
+      "sourceId": "mydrivers_digital"
+    },
+    "https://news.mydrivers.com/1/1175/1175944.htm": {
+      "reason": "unsourced_rumor",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "华为nova 16系列已卖近400万台！nova 17系列下月发布：首次引入阔直板",
+      "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1176/1176028.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "12000mAh巨无霸、电池7年耐用！OPPO A7 Ultra图赏",
+      "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1176/1176127.htm": {
+      "reason": "unsourced_rumor",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "iPhone 20 Pro四曲屏引热议！王腾谈国产手机放弃四曲屏原因：成本太贵",
+      "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1176/1176291.htm": {
+      "reason": "appliance",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "王腾预告新款枕头下月登场：光成本就不止两位数",
+      "sourceId": "mydrivers_digital"
+    },
+    "https://news.mydrivers.com/1/1176/1176419.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "185Hz屏配风神战甲！一加Turbo7 Pro图赏",
+      "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1176/1176424.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "年末平板怎么选？看懂华为MatePad Air这块屏幕 再决定怎么换新",
+      "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1176/1176466.htm": {
+      "reason": "appliance",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "89元清洁神器！米家电动清洁刷发布：刷锅刷鞋刷轮毂 一机六刷",
+      "sourceId": "mydrivers_digital"
+    },
+    "https://www.huxiu.com/article/4917464.html?f=rss": {
+      "reason": "unsourced_rumor",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "国模配国芯，国产算力正在迎来“换道时刻”",
+      "sourceId": "huxiu"
+    },
+    "https://www.huxiu.com/article/4917471.html?f=rss": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "雷军去了趟黑河",
+      "sourceId": "huxiu"
+    },
+    "https://www.huxiu.com/article/4917572.html?f=rss": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "颜值促成下单，体验决定推荐：小米用户契合链的长板与断点",
+      "sourceId": "huxiu"
+    },
+    "https://www.ithome.com/1/048/328.htm": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "华为余承东被拍到现身刘德华演唱会：乘坐尊界 S800 到场，和网友打招呼",
+      "sourceId": "ithome"
+    },
+    "https://www.ithome.com/1/048/337.htm": {
+      "reason": "appliance",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "69 元：小米推出智能插座 4 Pro，1 月 4 日开启众筹",
+      "sourceId": "ithome"
+    },
+    "https://www.ithome.com/1/048/378.htm": {
+      "reason": "appliance",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "89 元：小米推出米家电动清洁刷，配备 6 款磁吸可替换刷头",
+      "sourceId": "ithome"
+    },
+    "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/china/about/news/20261224C1.html": {
+      "reason": "b2b",
+      "rejectedAt": "2026-12-28T07:14:58.584Z",
+      "title": "中兴通讯荣膺2026 PMI（中国）年度项目大奖",
+      "sourceId": "zte_news"
+    }
+  }
+}

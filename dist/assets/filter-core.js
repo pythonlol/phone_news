@@ -170,24 +170,26 @@
       if (!ev) continue;
       const t = Date.parse(ev.publishedAt || '');
       if (!Number.isFinite(t)) continue;
-      const key = String(ev.sourceId || ev.sourceName || '').trim();
-      if (!key) continue;
-      out.push({ sourceId: key, sourceName: ev.sourceName || key, sourceType: ev.sourceType || 'media', t });
+      const sourceId = String(ev.sourceId || ev.sourceName || '').trim();
+      const publisher = (typeof ev.publisher === 'string' && ev.publisher.trim()) || sourceId;
+      if (!sourceId || !publisher) continue;
+      out.push({ publisher, sourceId, sourceName: ev.sourceName || sourceId, sourceType: ev.sourceType || 'media', t });
     }
     return out;
   }
 
-  /** Heat at a given moment: one vote per independent source, newest evidence in the window, halving every halfLifeHours. */
+  /** Heat at a given moment: one vote per independent publisher, newest evidence in the window, halving every halfLifeHours. */
   function heatAsOf(evidence, atMs, windowHours, halfLifeHours) {
     const from = atMs - windowHours * HOUR;
     const bySource = new Map();
     const firstBySource = new Map();
     for (const ev of evidence) {
       if (ev.t > atMs || ev.t < from) continue;
-      const prev = bySource.get(ev.sourceId);
-      if (!prev || ev.t > prev.t) bySource.set(ev.sourceId, ev);
-      const first = firstBySource.get(ev.sourceId);
-      if (first === undefined || ev.t < first) firstBySource.set(ev.sourceId, ev.t);
+      const key = ev.publisher || ev.sourceId;
+      const prev = bySource.get(key);
+      if (!prev || ev.t > prev.t) bySource.set(key, ev);
+      const first = firstBySource.get(key);
+      if (first === undefined || ev.t < first) firstBySource.set(key, ev.t);
     }
     let heat = 0;
     for (const ev of bySource.values()) {
@@ -199,7 +201,7 @@
 
   /**
    * Hot-event ranking adapted for this site's source evidence:
-   * 48h window, each unique source counts once, 24h half-life decay, trend vs 6h earlier,
+   * 48h window, each unique publisher counts once (channels of one outlet collapse), 24h half-life decay, trend vs 6h earlier,
    * 24h sparkline, and top N events. Manual pins do not affect the ranking.
    */
   function buildHotList(items, options) {
@@ -254,7 +256,7 @@
         sourceCount: cur.participants,
         reportCount: windowReports.length,
         officialCount: currentEvidence.filter((ev) => ev.sourceType === 'official' || ev.sourceType === 'regulator').length,
-        sources: currentEvidence.map((ev) => ({ sourceId: ev.sourceId, sourceName: ev.sourceName, sourceType: ev.sourceType, publishedAt: new Date(ev.t).toISOString() })),
+        sources: currentEvidence.map((ev) => ({ publisher: ev.publisher, sourceId: ev.sourceId, sourceName: ev.sourceName, sourceType: ev.sourceType, publishedAt: new Date(ev.t).toISOString() })),
         latestAt: new Date(latestAt).toISOString(),
         firstAt: new Date(firstAt).toISOString(),
         sparkline

@@ -6,17 +6,8 @@
     <atom:link href="https://chichihehe.cc/phone_news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>聚合华为、荣耀、小米、OPPO、vivo、realme、中兴、魅族等国产手机厂商的新品、系统、入网、爆料、财报与战略动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:25:34 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:25:00 GMT</lastBuildDate>
     <generator>phone_news</generator>
-    <item>
-      <title>华为nova 17外观揭晓！四款配色亮相：全新幻彩渐变色吸睛</title>
-      <link>https://news.mydrivers.com/1/1176/1176656.htm</link>
-      <guid isPermaLink="false">09790d977f73</guid>
-      <pubDate>Tue, 29 Dec 2026 01:25:34 GMT</pubDate>
-      <description>快科技12月29日消息，今日，华为正式公布nova 17外观设计，新机提供幻彩蓝、幻彩粉、幻彩白、幻夜黑四款配色。其中，全新幻彩蓝、幻彩粉采用撞色渐变设计，搭配流光风羽纹理工艺，在不同光线和角度下呈现出丰富的色彩层次，辨识度十足。 外观设计上，…
-来源：未知来源｜厂商：华为｜分类：新品发布</description>
-      <category>新品发布</category>
-    </item>
     <item>
       <title>5GHz麒麟不是说说！华为应对美国限制新专利曝光：不靠EUV也能造1.4nm芯片</title>
       <link>https://news.mydrivers.com/1/1176/1176655.htm</link>
@@ -457,6 +448,15 @@
       <description>快科技12月26日消息，今日，OPPO A系列首款Ultra机型OPPO A7 Ultra正式开启全渠道销售，国补到手价2379.15元。新机最大的亮点是搭载12000mAh冰川电池，一举刷新OPPO手机电池容量纪录，官方宣称可实现两天一充。
 来源：未知来源｜厂商：OPPO系｜分类：新品发布</description>
       <category>新品发布</category>
+    </item>
+    <item>
+      <title>华为nova 17系列核心配置揭晓：超能版万级电池 阔直板首发麒麟9015S</title>
+      <link>https://news.mydrivers.com/1/1176/1176209.htm</link>
+      <guid isPermaLink="false">8895b51505f4</guid>
+      <pubDate>Sat, 26 Dec 2026 01:25:01 GMT</pubDate>
+      <description>快科技12月26日消息，今日，数码博主“数码闲聊站”曝光了华为nova 17系列三款新机的核心配置。其中，nova 17超能版将搭载10000mAh以上超大容量电池，配备麒麟8020处理器，有望成为华为旗下首款万级电池手机。作为对比，此前发布的华为nova 16 SE同样搭载麒…
+来源：未知来源｜厂商：华为｜分类：爆料传闻｜提示：爆料/传闻，以官方发布为准</description>
+      <category>爆料传闻</category>
     </item>
   </channel>
 </rss>

@@ -12,6 +12,7 @@
     "validate:curation": "node scripts/validate-curation.mjs",
     "fetch": "node scripts/fetch.mjs",
     "build": "node scripts/build.mjs",
+    "recluster": "node scripts/recluster.mjs",
     "check:sources": "node scripts/check-sources.mjs",
     "serve": "node scripts/serve.mjs"
   },

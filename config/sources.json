@@ -13,6 +13,7 @@
     {
       "id": "mydrivers_mobile",
       "name": "快科技·手机通讯",
+      "publisher": "mydrivers",
       "sourceType": "media",
       "tier": 1,
       "adapter": "rss",
@@ -22,6 +23,7 @@
     {
       "id": "mydrivers_digital",
       "name": "快科技·家电数码",
+      "publisher": "mydrivers",
       "sourceType": "media",
       "tier": 2,
       "adapter": "rss",
@@ -31,6 +33,7 @@
     {
       "id": "mydrivers_industry",
       "name": "快科技·业界相关",
+      "publisher": "mydrivers",
       "sourceType": "media",
       "tier": 2,
       "adapter": "rss",

@@ -200,6 +200,7 @@ function manualToBaseItem(m, nowIso) {
   const report = {
     sourceId: 'manual:' + m.id,
     sourceName: m.sourceName,
+    publisher: 'manual:' + m.id,
     sourceType: m.sourceType,
     tier: 0,
     url: m.url,
@@ -279,11 +280,12 @@ function viewFromItem(item, { overrides, pin, manual }) {
   const leader = view.reports.find((r) => r.canonicalUrl === view.leaderUrl) || view.reports[0] || null;
   view.url = leader?.canonicalUrl || view.leaderUrl || '';
   const seen = new Set();
-  if (leader) { seen.add(leader.sourceId); seen.add(leader.sourceName); }
+  const keyOf = (r) => r.publisher || r.sourceId;
+  if (leader) { const lk = keyOf(leader); if (lk) seen.add(lk); seen.add(leader.sourceName); }
   const others = [];
   for (const r of view.reports) {
     if (leader && r.canonicalUrl === leader.canonicalUrl) continue;
-    const key = r.sourceId;
+    const key = keyOf(r);
     if ((key && seen.has(key)) || (r.sourceName && seen.has(r.sourceName))) continue;
     if (key) seen.add(key);
     if (r.sourceName) seen.add(r.sourceName);

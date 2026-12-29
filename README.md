@@ -12,7 +12,8 @@
 - 最近一次真实抓取快照：96 条可见动态（随每次抓取增长），8 个厂商分组均有内容；realme 官方新闻中心已自动接入（保留 1 条人工补录用于较旧条目与去重兜底），中兴系（红魔）保留 1 条官方人工补录。
 - 启用的来源：12 个（7 个媒体 RSS + 5 个官网静态页/内嵌 JSON）。已接入第一批新增来源：realme 官方新闻中心（台湾）、钛媒体、快科技·业界相关。
 - 自动化：`.github/workflows/ci.yml` 负责离线测试，`.github/workflows/update.yml` 负责每 30 分钟抓取/构建/提交/GitHub Pages 部署与失败告警。
-- 首页「热点榜」：按 48 小时窗口、独立来源去重、24 小时半衰期实时计算热度（详见「热点榜怎么算」与 `config/site.json` 的 `hot` 配置），前 3 名大卡片 + No.04–10 列表，展示趋势、来源数、24 小时走势和热度指数。
+- 首页「热点榜」：按 48 小时窗口、独立出版方（`publisher`）去重、24 小时半衰期实时计算热度（详见「热点榜怎么算」与 `config/site.json` 的 `hot` 配置），前 3 名大卡片 + No.04–10 列表，展示趋势、来源数、24 小时走势和热度指数。
+- 来源与聚类治理：快科技三个频道配置同一 `publisher: "mydrivers"`，热点榜与「另外 N 家也报道」按出版方计数；事件聚类允许高相似度的「预热官宣 ↔ 新品发布」跨分类合并，入库与每次抓取会自动对存量事件重聚类。
 - 部署目标：公开仓库 `pythonlol/phone_news`（`main` 分支）；GitHub Actions 构建并提交 `dist/`，服务器 nginx 直接从本机 `/opt/phone-news/` 提供 `/phone_news/` 静态文件，`/opt/phone-news-src/update.sh` 每 15 分钟同步一次；GitHub Pages 项目站 `https://pythonlol.github.io/phone_news/` 保留为上游备份。对外访问地址为 `https://chichihehe.cc/phone_news/`。
 - `config/site.json` 已写入正式 `siteUrl` / `repoUrl` / `issuesUrl`，无需再配置仓库 Variables；如后续更换域名，仍可用 `SITE_URL` 等环境变量覆盖。
 
@@ -55,6 +56,7 @@ npm ci
 npm test                 # 离线测试：单测 + fixture 全流程 + 渲染安全
 npm run fetch            # 实时抓取、分类、持久化并重建 dist/
 npm run build            # 不联网，只从 data/ + curation.json 重建 dist/
+npm run recluster        # 用当前聚类规则重算存量事件（含 publisher 补全）并重建 dist/
 npm run check:sources    # 仅探测来源状态（不写数据）
 npm run serve            # http://127.0.0.1:4173/ 预览 dist/
 ```
@@ -79,6 +81,8 @@ npm run serve            # http://127.0.0.1:4173/ 预览 dist/
 | realme 官方新闻中心（台湾） | 官方 | `https://www.realme.com/tw/brand/newsroom` | HTML 列表（`data-date` 时间戳 + 繁体转简体 + 14 天回看） |
 | vivo 新闻中心 | 官方 | `https://www.vivo.com/brand/news/list` | HTML 列表 |
 | 中兴通讯·热点新闻 | 官方 | `https://www.zte.com.cn/china/about/news` | HTML 列表（严格过滤 B 端内容） |
+
+快科技三个频道在 `config/sources.json` 中使用同一 `publisher: "mydrivers"`，视为同一出版方/同一独立来源参与热点榜与「另外 N 家也报道」计数；其余来源未填 `publisher` 时默认等于自身 `id`。
 
 ### 已禁用（有明确原因）
 
@@ -130,14 +134,15 @@ HTML 来源的门禁：每条 HTML 来源必须有 `tests/fixtures/html/` 下的
 
 - canonical URL 规范化：去掉 `utm_*`、`from`、`spm`、`share*`、`#fragment` 等，排序查询参数，解包知乎/Google/掘金已知跳转；只允许 http/https。
 - 精确去重：canonical URL 相同，或标题规范化后相同。
-- 事件聚类：同一主品牌 + 同一分类 + 72 小时内 + 标题相似度达标（中文单字 + 英文/数字词；`inter >= 3` 且 `inter / min(|A|,|B|) >= 0.45`）；两边都有 `product` 且不同则不合并。
-- 同一事件的多个来源保存在 `reports[]`，按来源去重，最多 10 条。代表报道按「官方/监管 > 高权重媒体 > 普通媒体 > 更早发布时间」选举；官方晚到时自动替换代表并更新展示字段，但聚类 `id` 不变。
-- 页面上的「另外 N 家也报道」由 `reports` 去除代表后按来源去重计算。
+- 事件聚类：同一主品牌 + 72 小时内 + 标题相似度达标（中文单字 + 英文/数字词；同分类要求 `inter >= 3` 且 `inter / min(|A|,|B|) >= 0.45`）；允许「预热官宣 ↔ 新品发布」跨分类合并，但需更高相似度（`inter >= 5` 且 `ratio >= 0.55`）；不同事实（发布、开售、系统更新、销量、爆料等分类）保持独立；两边都有 `product` 且不同则不合并。
+- 同一事件的多个来源保存在 `reports[]`，按出版方（`publisher`，缺省回退 `sourceId`）去重，同一出版方的不同频道只保留权威最高的一条，最多 10 条。代表报道按「官方/监管 > 高权重媒体 > 普通媒体 > 更早发布时间」选举；官方晚到时自动替换代表并更新展示字段，但聚类 `id` 不变。
+- 页面上的「另外 N 家也报道」由 `reports` 去除代表后按出版方去重计算。
+- 存量重聚类：每次抓取加载当前月/上月分片后会先补全旧报告的 `publisher`，并用同一规则重新聚类这些事件（保留较早事件的 `id`，合并后产生重复/更弱报告会被清理）；也可单独运行 `npm run recluster`（支持 `--dry-run`）处理全部月份分片。
 
 ### 5. 月度归档与保留
 
 - 按 `publishedAt` 在北京时间（Asia/Shanghai）的月份分片保存到 `data/items/YYYY-MM.json`，长期保留。
-- 抓取时读取当前月 + 上一个月分片用于去重/聚类（72 小时窗口）；历史分片不会被修改，除非跨月事件换了代表报道需要移动到新月份。
+- 抓取时读取当前月 + 上一个月分片用于去重/聚类（72 小时窗口）；历史分片不会被修改，除非跨月事件换了代表报道需要移动到新月份，或存量重聚类合并了同事件并补全 `publisher`。
 - 首页展示最近 30 天（`site.json.homeWindowDays`）加上仍然有效的置顶条目；月度归档页展示整月全部可见事件。
 - `.cache/feed-state.json` 保存每源 ETag/Last-Modified 与最多 150 条上次解析结果，用于 304 复用与失败兜底；该目录被 gitignore，CI 通过 `actions/cache` 跨运行保留。
 
@@ -284,7 +289,7 @@ location ^~ /phone_news/ {
 ## 页面与前端
 
 - 首页：页头（更新时间、RSS、关于、主题切换）、概览统计、热点榜、筛选面板（厂商/范围/类型/可信度/时间/搜索）、信息流（按日分组、每页 40 条、加载更多）、侧边栏（厂商速览、来源状态、归档/反馈/免责声明）。
-- 热点榜：前 3 名大卡片 + No.04–10 列表；每项显示排名、趋势（↑/↓/持平/新）、状态徽标（发酵中/新/上升）、品牌/类型/可信度、来源数与报道数、来源名、24 小时 SVG 走势、热度指数；「怎么算」按钮展开算法说明。算法用浏览器端加载时间以 `buildHotList` 实时计算（48 小时窗口、独立来源去重、24 小时半衰期、对比 6 小时前、至少 1 个来源、取前 10），人工置顶不参与排序。
+- 热点榜：前 3 名大卡片 + No.04–10 列表；每项显示排名、趋势（↑/↓/持平/新）、状态徽标（发酵中/新/上升）、品牌/类型/可信度、来源数与报道数、来源名、24 小时 SVG 走势、热度指数；「怎么算」按钮展开算法说明。算法用浏览器端加载时间以 `buildHotList` 实时计算（48 小时窗口、独立出版方去重、24 小时半衰期、对比 6 小时前、至少 1 个来源、取前 10），人工置顶不参与排序。
 - 归档：`archive/index.html` 列出所有月份；`archive/YYYY-MM.html` 复用同一信息流与筛选（无热点榜、统计与时间范围，范围强制「不限」）。
 - 关于：`about.html` 包含收录范围、厂商分组、事件类型与可信度、更新与抓取、热点榜怎么算、来源列表、人工精选与纠错、版权声明。
 - 主题：暗色（默认）/ 亮色 / 护眼豆沙绿；`theme.js` 在首屏渲染前应用并持久化到 `localStorage`（键 `phone-news-theme`）。
@@ -294,21 +299,22 @@ location ^~ /phone_news/ {
 
 ## 测试
 
-`npm test` 当前包含 68 个测试（全部离线，不访问外网）：
+`npm test` 当前包含 74 个测试（全部离线，不访问外网）：
 
 - `tests/unit/normalize.test.mjs`：URL 规范化/跳转解包/危险协议拒绝、中文与数字日期解析、HTML 清理、HTML/XML/脚本上下文转义、月份时区边界、台湾繁体转简体。
 - `tests/unit/feed-html.test.mjs`：RSS 2.0/Atom/CDATA/guid 回退/无日期/损坏 XML、5 个官网 HTML fixture（含 realme 新闻中心 `data-date` 时间戳）解析及空结果抛错。
 - `tests/unit/brand-category.test.mjs`：8 家归属与子品牌、歧义词不误判、弱别名语境要求、分类优先级与 scope、可信度、相关性过滤（汽车/车企销量稿/家电/中兴 B 端/公关/促销/股价/高管直播八卦/无信源爆料）。
-- `tests/unit/sources.test.mjs`：新增来源注册信息、realme fixture 转简体后的品牌/分类/可信度/相关性、自动 realme 条目与人工补录同 URL 去重合并。
-- `tests/unit/dedupe.test.mjs`：标题相似度、同事件合并条件（品牌/分类/产品/72 小时）、URL/标题/模糊匹配、来源去重、代表报道选举、来源上限。
+- `tests/unit/sources.test.mjs`：来源注册信息与 `publisher` 分组、realme fixture 转简体后的品牌/分类/可信度/相关性、自动 realme 条目与人工补录同 URL 去重合并。
+- `tests/unit/dedupe.test.mjs`：标题相似度、同事件合并条件（品牌/分类兼容/产品/72 小时）、URL/标题/模糊匹配、同出版方频道去重与强弱替换、存量事件合并与代表切换、来源上限。
+- `tests/unit/recluster.test.mjs`：`publisher` 补全、存量跨分类事件合并、官方代表切换且保持原 `id`。
 - `tests/unit/curation.test.mjs`：校验错误、pin/override/hidden 优先级与过期、URL 命中转载来源、manual 与自动条目合并且不重复、取消隐藏恢复。
 - `tests/unit/ai.test.mjs`：模型 JSON 提取、字段校验与强制 scope/trust、批次失败与非法输出回退、密钥与提示词注入防护提示。
-- `tests/unit/filter-core.test.mjs`：筛选状态校验、组合筛选与 AND 搜索、旧焦点补位兼容、热点榜排序/去重/衰减/趋势与徽标/窗口边界/选项回退、上海时区分组与相对时间、过期判断、统计、分页。
+- `tests/unit/filter-core.test.mjs`：筛选状态校验、组合筛选与 AND 搜索、旧焦点补位兼容、热点榜排序/按出版方去重/衰减/趋势与徽标/窗口边界/选项回退、上海时区分组与相对时间、过期判断、统计、分页。
 - `tests/integration/pipeline.test.mjs`：fixture 全流程抓取/合并/过滤/渲染/RSS（含首页热点榜结构、`evidence` 数据、`site.hot` 配置、归档无热点榜、关于页说明）；重复运行无变化不写文件；人工精选跨 build 生效与恢复；非法精选抓取前失败；全失败/部分失败降级；AI 覆盖/丢弃/失败回退；恶意标题/摘要的 HTML/数据脚本/RSS 转义、归档页与关于页；realme 自动来源的 HTML 抓取、14 天回看、简体转换与人工补录去重端到端流程。
 
 ## 开发约定
 
-- 新增来源：先在 `config/sources.json` 注册；RSS/Atom 用 `adapter: "rss"`；官网列表用 `adapter: "html"` 并提供 `parse.itemSelector/titleSelector/linkBase` 等；内嵌 JSON 用 `adapter: "html-config"`；日期在属性里时用 `parse.dateSelector + dateAttr`（支持 10/13 位时间戳）；可选 `convertTraditional: true` 与 `lookbackDays`；同时把真实页面节选保存到 `tests/fixtures/html/` 并加解析测试。
+- 新增来源：先在 `config/sources.json` 注册；RSS/Atom 用 `adapter: "rss"`；官网列表用 `adapter: "html"` 并提供 `parse.itemSelector/titleSelector/linkBase` 等；内嵌 JSON 用 `adapter: "html-config"`；日期在属性里时用 `parse.dateSelector + dateAttr`（支持 10/13 位时间戳）；可选 `convertTraditional: true` 与 `lookbackDays`；同一媒体集团/出版方的多个频道请设置相同 `publisher`（不填默认等于 `id`）；同时把真实页面节选保存到 `tests/fixtures/html/` 并加解析测试。
 - 修改解析/分类/提示词逻辑后，先跑 `npm test`，再跑 `npm run check:sources` 与 `npm run fetch`，观察 `data/rejected.json` 与页面抽样，必要时调整 `config/brands.json` / `config/categories.json` / `scripts/lib/relevance.mjs`。
 - 样式改动在 `site/assets/styles.css`；`dist/assets/` 会在构建时复制。
 

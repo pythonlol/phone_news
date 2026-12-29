@@ -156,7 +156,8 @@ test('fixture pipeline: fetch, merge, filter, persist, render and feed', async (
   assert.ok(Array.isArray(k90View.evidence));
   assert.equal(k90View.evidence.length, 2);
   assert.deepEqual(k90View.evidence.map((e) => e.sourceId).sort(), ['fixture_media', 'fixture_media2']);
-  assert.equal(k90View.evidence.every((e) => e.sourceName && e.sourceType && e.publishedAt), true);
+  assert.equal(k90View.evidence.every((e) => e.sourceName && e.sourceType && e.publishedAt && e.publisher), true);
+  assert.deepEqual(k90View.evidence.map((e) => e.publisher).sort(), ['fixture_media', 'fixture_media2']);
   assert.equal(k90View.alsoReportedBy.length, 1);
   assert.equal(k90View.alsoReportedBy[0].sourceName, '测试媒体B');
   assert.equal(k90View.url, 'https://fixture.test/a/k90');
@@ -455,6 +456,8 @@ test('buildSite escapes hostile shard content in data scripts and RSS, archives 
   assertNoTokens(about, 'about');
   assert.match(about, /收录范围/);
   assert.match(about, /热点榜怎么算/);
+  assert.match(about, /publisher/);
+  assert.match(about, /合并同一事件/);
   assert.match(about, /人工精选与纠错/);
   assert.match(about, /不参与「热点榜」排序/);
   assert.ok(!about.includes('今日焦点'));

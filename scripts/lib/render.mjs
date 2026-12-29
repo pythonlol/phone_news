@@ -69,7 +69,7 @@ function leaderOf(item) {
   return item.reports.find((r) => r.canonicalUrl === item.leaderUrl) || item.reports[0];
 }
 
-function toClientItem(item) {
+function toClientItem(item, publisherById) {
   const leader = leaderOf(item);
   return {
     id: item.id,
@@ -94,7 +94,11 @@ function toClientItem(item) {
     pinOrder: item.pinOrder == null ? null : item.pinOrder,
     pinUntil: item.pinUntil || null,
     alsoReportedBy: (item.alsoReportedBy || []).map((o) => ({ sourceName: o.sourceName, url: o.url })),
-    evidence: (item.reports || []).map((r) => ({ sourceId: r.sourceId, sourceName: r.sourceName, sourceType: r.sourceType, publishedAt: r.publishedAt }))
+    evidence: (item.reports || []).map((r) => ({
+      sourceId: r.sourceId, sourceName: r.sourceName, sourceType: r.sourceType,
+      publisher: (typeof r.publisher === 'string' && r.publisher.trim()) || (publisherById && publisherById.get ? publisherById.get(r.sourceId) : '') || r.sourceId,
+      publishedAt: r.publishedAt
+    }))
   };
 }
 
@@ -149,6 +153,7 @@ function commonTokens({ config, health, updatedAt, nowMs, display }) {
 
 function pagePayload({ pageType, config, items, pinnedIds, health, updatedAt, display, archiveMonths }) {
   const site = config.site;
+  const publisherById = new Map((config.sources || []).map((s) => [s.id, s.publisher || s.id]));
   return {
     pageType,
     site: {
@@ -167,7 +172,7 @@ function pagePayload({ pageType, config, items, pinnedIds, health, updatedAt, di
     brands: config.brands.map((b) => ({ id: b.id, name: b.name, en: b.en || '' })),
     categories: config.categories.map((c) => ({ id: c.id, label: c.label, scope: c.scope })),
     trustLabels: TRUST_LABELS,
-    items: items.map(toClientItem),
+    items: items.map((item) => toClientItem(item, publisherById)),
     focusIds: pinnedIds,
     archiveMonths: archiveMonths || [],
     sourceHealth: {
@@ -253,12 +258,13 @@ function aboutBodyHtml({ config, health, updatedAt, nowMs }) {
     '  <h2>更新与抓取</h2>',
     '  <p>站点由 GitHub Actions 每 30 分钟尝试抓取一次并重建静态页面；支持条件请求与增量缓存，单个来源失败时优先使用该来源上次缓存，全部失败或失败比例达到阈值时保留旧数据并告警。页面顶部在数据超过 ' + escapeHtml(String(site.staleHours)) + ' 小时未更新时显示提示。</p>',
     '  <p>自动流程先做确定性品牌匹配与噪音预筛；配置了百炼密钥时再对候选条目做可选的 AI 质量判定、分类与短摘要，未配置或调用失败时自动回退到纯规则分类。</p>',
+    '  <p>入库时按品牌、产品与标题相似度合并同一事件的多来源报道，同一出版方的多个频道只保留权威最高的一条；「预热官宣」与「新品发布」可在高相似度下跨分类合并，不同事实（发布、开售、系统更新、销量）保持独立。</p>',
     '</section>',
     '<section class="info-card">',
     '  <h2>热点榜怎么算</h2>',
     '  <p>首页「热点榜」参考讨论热度的思路，只使用本站已收录的报道证据，在页面加载时按当前时间实时计算：</p>',
     '  <ul>',
-    '    <li><strong>统计窗口：</strong>看过去 ' + hot.windowHours + ' 小时内的事件；同一来源（<code>sourceId</code>）重复报道只计一次，按该来源在窗口内最新的报道时间计算权重。</li>',
+    '    <li><strong>统计窗口：</strong>看过去 ' + hot.windowHours + ' 小时内的事件；同一出版方（<code>publisher</code>，例如快科技多个频道合并为同一来源）只计一次，按该出版方在窗口内最新的报道时间计算权重。</li>',
     '    <li><strong>衰减与指数：</strong>每条来源的权重 = 0.5^(距今天数 / ' + hot.halfLifeHours + ')，即每过 ' + hot.halfLifeHours + ' 小时权重减半；热度 = 窗口内各来源权重之和，热度指数 = 热度 × 10（保留一位小数）。</li>',
     '    <li><strong>趋势：</strong>与 ' + hot.trendHours + ' 小时前比较：上涨或下降超过 10% 显示 ↑/↓，变化在 ±10% 以内显示持平；' + hot.trendHours + ' 小时前没有足够证据时标记「新」。</li>',
     '    <li><strong>徽标：</strong>事件首次出现不足 ' + hot.trendHours + ' 小时标「新」；未触发「发酵中」且较 ' + hot.trendHours + ' 小时前上涨超过 15% 标「上升」；近 ' + hot.trendHours + ' 小时新增来源达到 3 家且占全部来源一半以上标「发酵中」。</li>',
@@ -374,7 +380,7 @@ export function renderAndWrite({ rootDir, dataDir, distDir, config, now = new Da
         '  <details class="hot-method" id="hot-method">',
         '    <summary>热度是怎么算的？<span class="hot-method-toggle">了解榜单</span></summary>',
         '    <div class="hot-method-body">',
-        '      <p><strong>热度</strong>看的是过去 ' + hot.windowHours + ' 小时有多少家独立来源在报道同一件事：同一来源重复出现只算一次，报道越新权重越高，每过 ' + hot.halfLifeHours + ' 小时权重减半。热度指数 = 热度 × 10（四舍五入到一位小数），只用于站内排序参考。</p>',
+        '      <p><strong>热度</strong>看的是过去 ' + hot.windowHours + ' 小时有多少家独立来源在报道同一件事：同一出版方（例如同一媒体的多个频道）只算一个来源，重复出现只算一次；报道越新权重越高，每过 ' + hot.halfLifeHours + ' 小时权重减半。热度指数 = 热度 × 10（四舍五入到一位小数），只用于站内排序参考。</p>',
         '      <p><strong>趋势</strong>比较当前热度与 ' + hot.trendHours + ' 小时前的热度：变化超过 ±10% 显示上升或下降，否则为持平；此前没有足够证据时标记「新」。近 ' + hot.trendHours + ' 小时首次出现标「新」，较 ' + hot.trendHours + ' 小时前上涨超过 15% 标「上升」，近 ' + hot.trendHours + ' 小时新增来源达到 3 家且占全部来源一半以上标「发酵中」。</p>',
         '      <p><strong>24 小时走势</strong>按每 ' + hot.sparklineStepHours + ' 小时一个点回算热度，只反映本站已收录来源，不代表全网讨论量。热度反映的是讨论热度，不代表报道质量或可信度；爆料内容请以官方发布为准。人工置顶不影响榜单排序。</p>',
         '      <p>每期榜单取当前窗口内热度最高的前 ' + hot.limit + ' 个事件（至少 ' + hot.minSources + ' 个来源）；热度相同时最近有报道的优先。榜单在页面加载时按当时时间实时计算。</p>',

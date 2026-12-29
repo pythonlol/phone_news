@@ -9,6 +9,7 @@ import { assignTrust, classifyCategory, defaultImportance } from './lib/categori
 import { evaluateRelevance } from './lib/relevance.mjs';
 import { classifyWithAI } from './lib/ai.mjs';
 import { createCluster, findMatchingCluster, mergeCandidateIntoCluster } from './lib/dedupe.mjs';
+import { enrichReportPublishers, reclusterShardMap } from './lib/recluster.mjs';
 import { loadCuration } from './lib/curation.mjs';
 import { loadRejected, loadShardsForFetch, readHealth, readJsonIfExists, saveHealth, saveRejected, saveShard, writeJsonAtomic } from './lib/store.mjs';
 import { buildSite, isMain, projectRoot } from './build.mjs';
@@ -52,7 +53,7 @@ function normalizeRawItem(raw, source, now, config) {
   if (t < nowMs - lookbackDays * DAY_MS) return null;
   if (t > nowMs + config.site.futureToleranceHours * HOUR_MS) return null;
   const report = {
-    sourceId: source.id, sourceName: source.name, sourceType: source.sourceType,
+    sourceId: source.id, sourceName: source.name, sourceType: source.sourceType, publisher: source.publisher || source.id,
     tier: Number(source.tier) || 2, url: canonical, canonicalUrl: canonical, title, publishedAt
   };
   return { report, title, summary, publishedAt, dateAssumed: !parsedDate };
@@ -228,6 +229,13 @@ export async function runFetch(options = {}) {
 
   // Build in-memory indexes of clusters in the current + previous month shards.
   const shardMap = shards;
+  const publisherById = new Map(config.sources.map((s) => [s.id, s.publisher || s.id]));
+  let publisherMigrated = 0;
+  for (const sh of shardMap.values()) publisherMigrated += enrichReportPublishers(sh.items, publisherById);
+  const reclustered = reclusterShardMap(shardMap, {
+    windowHours: config.site.clusterWindowHours, maxReports: config.site.maxReportsPerCluster, timeZone: tz
+  });
+  if (reclustered.merged) log('[fetch] 存量事件重聚类：合并 ' + reclustered.merged + ' 组（publisher 补全 ' + publisherMigrated + ' 条报告）');
   const ensureShard = (month) => {
     if (!shardMap.has(month)) shardMap.set(month, { month, items: [] });
     return shardMap.get(month);

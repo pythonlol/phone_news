@@ -72,6 +72,8 @@ export function loadConfigs(rootDir, options = {}) {
     if (!['rss', 'html', 'html-config'].includes(s.adapter)) throw new Error('来源适配器非法: ' + s.id + ' -> ' + s.adapter);
     if (!['official', 'media', 'regulator'].includes(s.sourceType)) throw new Error('来源类型非法: ' + s.id + ' -> ' + s.sourceType);
     if (s.brand && !compiledBrands.some((b) => b.id === s.brand)) throw new Error('来源品牌非法: ' + s.id + ' -> ' + s.brand);
+    if (s.publisher != null && (typeof s.publisher !== 'string' || !s.publisher.trim())) throw new Error('来源 publisher 非法: ' + s.id);
+    s.publisher = String(s.publisher || s.id).trim();
   }
 
   return {
@@ -82,6 +84,7 @@ export function loadConfigs(rootDir, options = {}) {
     compiledCategories,
     categoryById: categoryMap(compiledCategories),
     brandById: new Map(compiledBrands.map((b) => [b.id, b])),
-    sources
+    sources,
+    sourceById: new Map(sources.map((s) => [s.id, s]))
   };
 }

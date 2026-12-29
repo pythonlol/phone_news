@@ -63,6 +63,11 @@ test('source registry includes the first batch with expected adapters and tiers'
 
   assert.equal(config.sources.filter((s) => !s.enabled).length, 4);
   assert.equal(new Set(config.sources.map((s) => s.id)).size, config.sources.length);
+  assert.equal(sourceById.get('mydrivers_mobile').publisher, 'mydrivers');
+  assert.equal(sourceById.get('mydrivers_digital').publisher, 'mydrivers');
+  assert.equal(sourceById.get('mydrivers_industry').publisher, 'mydrivers');
+  assert.equal(sourceById.get('ithome').publisher, 'ithome');
+  assert.equal(config.sourceById.get('mydrivers_industry').publisher, 'mydrivers');
 });
 
 test('realme fixture converts to Simplified Chinese and passes brand/category/relevance rules', () => {

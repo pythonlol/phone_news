@@ -258,3 +258,30 @@ test('buildHotList handles ties, missing evidence and window cutoff', () => {
   assert.equal(result.entries.some((e) => e.id === 'edgeOut'), false);
   assert.equal(result.entries.some((e) => e.id === 'bad'), true);
 });
+
+test('buildHotList collapses channels of the same publisher into one source', () => {
+  const items = [
+    hotItem('multiChannel', [
+      { sourceId: 'mydrivers_mobile', sourceName: '快科技·手机通讯', publisher: 'mydrivers', sourceType: 'media', publishedAt: isoAgo(1) },
+      { sourceId: 'mydrivers_digital', sourceName: '快科技·家电数码', publisher: 'mydrivers', sourceType: 'media', publishedAt: isoAgo(3) }
+    ]),
+    hotItem('twoPublishers', [
+      { sourceId: 'ithome', sourceName: 'IT之家', publisher: 'ithome', sourceType: 'media', publishedAt: isoAgo(1.5) },
+      { sourceId: 'mydrivers_mobile', sourceName: '快科技·手机通讯', publisher: 'mydrivers', sourceType: 'media', publishedAt: isoAgo(2) }
+    ])
+  ];
+  const byId = new Map(F.buildHotList(items, { nowMs: NOW }).entries.map((e) => [e.id, e]));
+  const mc = byId.get('multiChannel');
+  assert.equal(mc.sourceCount, 1);
+  assert.equal(mc.reportCount, 2);
+  assert.equal(mc.heat, Math.round(Math.pow(0.5, 1 / 24) * 1000) / 1000);
+  assert.equal(mc.sources.length, 1);
+  assert.equal(mc.sources[0].publisher, 'mydrivers');
+  assert.equal(mc.sources[0].sourceId, 'mydrivers_mobile');
+  const tp = byId.get('twoPublishers');
+  assert.equal(tp.sourceCount, 2);
+  assert.equal(tp.reportCount, 2);
+  assert.deepEqual(tp.sources.map((s) => s.publisher), ['ithome', 'mydrivers']);
+  const expected = Math.round((Math.pow(0.5, 1.5 / 24) + Math.pow(0.5, 2 / 24)) * 1000) / 1000;
+  assert.equal(tp.heat, expected);
+});

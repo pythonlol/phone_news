@@ -35,6 +35,17 @@
           "title": "魅族AI小方块开启预约！仅重99g、4英寸四等边屏：1月6日发布",
           "publishedAt": "2026-12-28T07:05:03.000Z",
           "publisher": "mydrivers"
+        },
+        {
+          "sourceId": "huxiu",
+          "sourceName": "虎嗅",
+          "sourceType": "media",
+          "publisher": "huxiu",
+          "tier": 2,
+          "url": "https://www.huxiu.com/article/4918039.html?f=rss",
+          "canonicalUrl": "https://www.huxiu.com/article/4918039.html?f=rss",
+          "title": "独家｜“魅族小方块”难产的两年：曾对标蔚来NOMI，如今转向WorkBuddy",
+          "publishedAt": "2026-12-29T07:38:50.000Z"
         }
       ],
       "leaderUrl": "https://www.ithome.com/1/048/428.htm",
@@ -3246,6 +3257,482 @@
       "leaderUrl": "https://www.ithome.com/1/048/848.htm",
       "publishedAt": "2026-12-29T01:22:14.000Z",
       "firstSeenAt": "2026-12-29T01:37:07.986Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "559fc4e26270",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "小米18 Ultra悬了！国产手机卷了6年的超大杯，或因存储涨价「团灭」？",
+      "summary": "为什么手机厂商不想做Ultra了？",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "leikeji",
+          "sourceName": "雷科技",
+          "sourceType": "media",
+          "publisher": "leikeji",
+          "tier": 1,
+          "url": "https://www.leikeji.com/article/81390",
+          "canonicalUrl": "https://www.leikeji.com/article/81390",
+          "title": "小米18 Ultra悬了！国产手机卷了6年的超大杯，或因存储涨价「团灭」？",
+          "publishedAt": "2026-12-29T09:35:37.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.leikeji.com/article/81390",
+      "publishedAt": "2026-12-29T09:35:37.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "4195c9917d88",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统",
+      "summary": "IT之家 12 月 29 日消息，开发者 @OpenHarmony810 近日发布了 Droidmony 开源项目，支持在 Android 上直接以应用形式运行 HarmonyOS 7 系统。",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/253.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/253.htm",
+          "title": "安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统",
+          "publishedAt": "2026-12-29T09:16:53.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/253.htm",
+      "publishedAt": "2026-12-29T09:16:53.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "25015f703091",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "华为nova 17正式开启预订！四款配色外观公布 全系12GB内存",
+      "summary": "快科技12月29日消息，今日12:08，华为nova 17正式在华为商城开启预订，新机将于2027年1月5日14:30正式发布。商品页面显示，华为nova 17标准版提供幻彩蓝、幻彩粉、幻夜黑、幻彩白四款配色，以及12GB+256GB、12GB+512GB两种存储版本。",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176796.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176796.htm",
+          "title": "华为nova 17正式开启预订！四款配色外观公布 全系12GB内存",
+          "publishedAt": "2026-12-29T08:00:38.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176796.htm",
+      "publishedAt": "2026-12-29T08:00:38.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "21ee3bab2810",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "消息称某系列机型将走向阔直板方案设计，网友猜测为小米 MIX",
+      "summary": "IT之家 12 月 29 日消息，博主 @数码闲聊站 刚刚发文，爆料了某个系列机型的走势为：全面屏 → 屏下摄像头 → 小折叠 → 阔直板。博主并未提及该系列机型的归属，评论区有网友猜测是小米 MIX。",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/149.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/149.htm",
+          "title": "消息称某系列机型将走向阔直板方案设计，网友猜测为小米 MIX",
+          "publishedAt": "2026-12-29T07:35:27.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/149.htm",
+      "publishedAt": "2026-12-29T07:35:27.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "8c2a2e80d72f",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "Exclusive: Huawei China Has a New Government and Enterprise Business Chief",
+      "summary": "This leadership change came just after Huawei’s China government and enterprise business had crossed a historic threshold. At Huawei China …",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "tmtpost",
+          "sourceName": "钛媒体",
+          "sourceType": "media",
+          "publisher": "tmtpost",
+          "tier": 2,
+          "url": "https://www.tmtpost.com/8256389.html",
+          "canonicalUrl": "https://www.tmtpost.com/8256389.html",
+          "title": "Exclusive: Huawei China Has a New Government and Enterprise Business Chief",
+          "publishedAt": "2026-12-29T07:13:10.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.tmtpost.com/8256389.html",
+      "publishedAt": "2026-12-29T07:13:10.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "55aa745787e6",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "vivo X500 Ultra影像史诗级升级：超大底三摄加持 长焦逼近1英寸",
+      "summary": "快科技12月29日消息，博主数码闲聊站披露了vivo X500 Ultra的影像规格，该机将配备尺寸接近1英寸的超大底潜望长焦，刷新手机长焦传感器的尺寸纪录。具体来看，vivo X500 Ultra主摄采用5000万像素1/1.28英寸超大底高动态传感器，等效焦距为35mm，光…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176764.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176764.htm",
+          "title": "vivo X500 Ultra影像史诗级升级：超大底三摄加持 长焦逼近1英寸",
+          "publishedAt": "2026-12-29T07:04:54.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176764.htm",
+      "publishedAt": "2026-12-29T07:04:54.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "d865594c404a",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
+      "summary": "IT之家 12 月 29 日消息，《日经中文网》今天（12 月 29 日）发布，报道称 DeepSeek 等中国 AI 企业正围绕华为半导体深化合作，通过技术共享等方式抱团，以应对美国管制。",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/101.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/101.htm",
+          "title": "日媒称中国 AI 向华为半导体集结：昇腾代工厂开工率达 97%，明年出货目标超 200 万颗",
+          "publishedAt": "2026-12-29T06:59:24.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/101.htm",
+      "publishedAt": "2026-12-29T06:59:24.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "954075f7461f",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "vivo史上最大电池手机！Y700 Pro Max外观图公布：1月5日发布",
+      "summary": "快科技12月29日消息，今日，vivo官方公布了Y700 Pro Max的四色外观图，新机将于2027年1月5日正式发布。vivo Y700 Pro Max将提供大地脉动、天山红、云岭白、磐石黑四款配色，整体设计灵感源于自然山河。",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176758.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176758.htm",
+          "title": "vivo史上最大电池手机！Y700 Pro Max外观图公布：1月5日发布",
+          "publishedAt": "2026-12-29T06:50:04.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176758.htm",
+      "publishedAt": "2026-12-29T06:50:04.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "54c8695c9f2b",
+      "primaryBrand": "xiaomi",
+      "subBrand": "REDMI",
+      "relatedBrands": [],
+      "title": "REDMI Note 18系列勇闯哈尔滨！成功挑战零下20℃1.8米跌落、100次冷热冲击",
+      "summary": "快科技12月29日消息，今日，REDMI公布了与WHYLAB联合开展的“小金刚勇闯哈尔滨”极寒测试结果，REDMI Note 18系列成功通过两大极寒品质挑战。据了解，本次参与测试的机型为REDMI Note 18 Pro Max，测试项目分别为极寒抗摔和冷热冲击。在零下20℃…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176757.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176757.htm",
+          "title": "REDMI Note 18系列勇闯哈尔滨！成功挑战零下20℃1.8米跌落、100次冷热冲击",
+          "publishedAt": "2026-12-29T06:43:40.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176757.htm",
+      "publishedAt": "2026-12-29T06:43:40.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "07e147bc5a58",
+      "primaryBrand": "xiaomi",
+      "subBrand": "REDMI",
+      "relatedBrands": [],
+      "title": "REDMI K200参数提前偷跑：7英寸屏+骁龙8E5+万级大电池",
+      "summary": "快科技12月29日消息，博主数码闲聊站曝光了一款REDMI神秘新机，该机采用7英寸2K超大屏，支持185Hz超高刷新率，搭载高通第五代骁龙8至尊版旗舰平台（以下简称骁龙8E5），内置万级大电池，外围规格也相当均衡。不少网友猜测，这款新机就是REDMI下一代旗舰K200标准版（暂…",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176756.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176756.htm",
+          "title": "REDMI K200参数提前偷跑：7英寸屏+骁龙8E5+万级大电池",
+          "publishedAt": "2026-12-29T06:40:55.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176756.htm",
+      "publishedAt": "2026-12-29T06:40:55.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "5282e025bd81",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "vivo Pad6 平板开启预约：475g 轻薄机身，号称“比你现在手上那瓶矿泉水还轻”",
+      "summary": "IT之家 12 月 29 日消息，vivo Pad6 平板电脑现已在各大电商平台开启预约，价格暂未公布，现阶段预约可享价值 179 元一年碎屏宝、价值 199 元智能双面夹等。该产品主打笔记、学习体验，机身重量为 475g。",
+      "product": "",
+      "category": "sale",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/076.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/076.htm",
+          "title": "vivo Pad6 平板开启预约：475g 轻薄机身，号称“比你现在手上那瓶矿泉水还轻”",
+          "publishedAt": "2026-12-29T06:36:42.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/076.htm",
+      "publishedAt": "2026-12-29T06:36:42.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "b86dee902177",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "独家｜华为中国政企换帅，北京代表张东亚接棒吴辉",
+      "summary": "这场换帅落在中国政企业务刚刚跨过历史门槛之后。2026年3月的华为中国合作伙伴大会上，华为正式披露2025年中国政企业务销售额首次突破1000亿元。",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "tmtpost",
+          "sourceName": "钛媒体",
+          "sourceType": "media",
+          "publisher": "tmtpost",
+          "tier": 2,
+          "url": "https://www.tmtpost.com/8255960.html",
+          "canonicalUrl": "https://www.tmtpost.com/8255960.html",
+          "title": "独家｜华为中国政企换帅，北京代表张东亚接棒吴辉",
+          "publishedAt": "2026-12-29T06:19:54.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.tmtpost.com/8255960.html",
+      "publishedAt": "2026-12-29T06:19:54.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "67202c3ac33d",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "刷到好视频还能帮一把！微信鸿蒙版多个功能上线",
+      "summary": "刷视频号时，遇到一条讲得特别好的科普视频，或者一位作品很有意思却没多少人关注的创作者，除了点赞、评论和转发，还能做些什么？随着微信鸿蒙版新一轮功能更新，用户又多了一个选择——视频号分享面板新增“帮上热门”功能。无论是刷到喜欢的短视频，还是看到一场不错的直播，用户都可以打开分享面…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176729.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176729.htm",
+          "title": "刷到好视频还能帮一把！微信鸿蒙版多个功能上线",
+          "publishedAt": "2026-12-29T04:56:12.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176729.htm",
+      "publishedAt": "2026-12-29T04:56:12.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "275ea77a65c1",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "何刚回忆华为手机起步：华强北走了两圈 只有两个柜台有华为Logo",
+      "summary": "快科技12月29日消息，近日，华为终端BG CEO何刚做客脱不花的播客节目《长谈》，回忆了自己从通信业务转战手机业务，以及华为自主品牌手机起步时的艰难历程。1998年加入华为的何刚，至今已在华为工作了28年，其中前13年做基站，后15年做手机。而促使他转战手机业务的，正是余承东…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_industry",
+          "sourceName": "快科技·业界相关",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1176/1176715.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176715.htm",
+          "title": "何刚回忆华为手机起步：华强北走了两圈 只有两个柜台有华为Logo",
+          "publishedAt": "2026-12-29T03:40:09.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176715.htm",
+      "publishedAt": "2026-12-29T03:40:09.000Z",
+      "firstSeenAt": "2026-12-29T10:16:30.534Z",
       "classification": {
         "by": "rule",
         "version": 1

@@ -6,8 +6,26 @@
     <atom:link href="https://chichihehe.cc/phone_news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>聚合华为、荣耀、小米、OPPO、vivo、realme、中兴、魅族等国产手机厂商的新品、系统、入网、爆料、财报与战略动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 16:01:02 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:29:26 GMT</lastBuildDate>
     <generator>phone_news</generator>
+    <item>
+      <title>IT早报 1230：家电手机燃油车退出 2027 国补范围；日媒称中国 AI 向华为半导体集结；96GB 显存摩尔线程 MTT S180 显卡发布；美国将长鑫从涉军名单移除...</title>
+      <link>https://www.ithome.com/1/049/448.htm</link>
+      <guid isPermaLink="false">83aa1896cf22</guid>
+      <pubDate>Tue, 29 Dec 2026 23:29:26 GMT</pubDate>
+      <description>“IT早报”时间，大家好，现在是 2026 年 12 月 30 日星期三，今天的重要科技资讯有：1. 2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换…
+来源：未知来源｜厂商：华为｜分类：新品发布</description>
+      <category>新品发布</category>
+    </item>
+    <item>
+      <title>小米生态新爆款！米家强光手电筒众筹超100万元：139元 最远照射410米</title>
+      <link>https://news.mydrivers.com/1/1176/1176898.htm</link>
+      <guid isPermaLink="false">e5031b751735</guid>
+      <pubDate>Tue, 29 Dec 2026 23:13:07 GMT</pubDate>
+      <description>快科技12月30日消息，米家强光手电筒于12月23日开启众筹，众筹价139元，建议零售价169元，预计12月31日起发货。截至发稿前，仅小米商城一个平台，该产品众筹金额就已达到104.5万元，支持人数超2.25万，众筹进度超过999%。
+来源：未知来源｜厂商：小米系｜分类：开售价格</description>
+      <category>开售价格</category>
+    </item>
     <item>
       <title>华为nova 17系列芯片揭晓：横跨麒麟8系和9系 电池最高破万</title>
       <link>https://news.mydrivers.com/1/1176/1176887.htm</link>
@@ -439,24 +457,6 @@
       <description>快科技12月28日消息，荣耀首款阔折叠屏手机正在加速推进，目前该机的电池已获得入网许可，其额定容量为6940mAh，典型容量超过7000mAh。这将是迄今为止电池容量最大的阔折叠屏手机，作为对比，苹果iPhone Duo的电池容量为4883mAh，荣耀阔折叠的电池容量比其高出4…
 来源：未知来源｜厂商：荣耀｜分类：入网认证</description>
       <category>入网认证</category>
-    </item>
-    <item>
-      <title>魅族 AI 小方块开启预约，1 月 6 日发布</title>
-      <link>https://www.ithome.com/1/048/428.htm</link>
-      <guid isPermaLink="false">3e7ce0902879</guid>
-      <pubDate>Mon, 28 Dec 2026 06:36:33 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，魅族 AI 小方块现已在京东开启预约，定价暂未公布，新机将于 1 月 6 日 14:30 发布。
-来源：未知来源｜厂商：魅族｜分类：新品发布</description>
-      <category>新品发布</category>
-    </item>
-    <item>
-      <title>华为何刚回忆原生鸿蒙诞生重大转折：4.0 时期“脚踏两只船”留安卓退路，余承东临时官宣只做单框架促成团队破釜沉舟</title>
-      <link>https://www.ithome.com/1/048/426.htm</link>
-      <guid isPermaLink="false">60661376b646</guid>
-      <pubDate>Mon, 28 Dec 2026 06:32:39 GMT</pubDate>
-      <description>IT之家 12 月 28 日消息，华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。他在节目中分享了华为鸿蒙 HarmonyOS 系统的诞生，以及未来的目标。据何刚回忆，华为是 2023 年 Mate 60 上市的那个点上，有了自主可控的半导体芯…
-来源：未知来源｜厂商：华为｜分类：系统更新</description>
-      <category>系统更新</category>
     </item>
   </channel>
 </rss>

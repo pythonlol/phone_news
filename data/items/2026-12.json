@@ -4195,6 +4195,74 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "83aa1896cf22",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "IT早报 1230：家电手机燃油车退出 2027 国补范围；日媒称中国 AI 向华为半导体集结；96GB 显存摩尔线程 MTT S180 显卡发布；美国将长鑫从涉军名单移除...",
+      "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 30 日星期三，今天的重要科技资讯有：1. 2027 年“两新”政策“上新”，新闻联播明确手机等品类不再进入补贴范围国家发展改革委、财政部于 12 月 28 日联合印发《关于 2027 年实施大规模设备更新和消费品以旧换…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/448.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/448.htm",
+          "title": "IT早报 1230：家电手机燃油车退出 2027 国补范围；日媒称中国 AI 向华为半导体集结；96GB 显存摩尔线程 MTT S180 显卡发布；美国将长鑫从涉军名单移除...",
+          "publishedAt": "2026-12-29T23:29:26.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/448.htm",
+      "publishedAt": "2026-12-29T23:29:26.000Z",
+      "firstSeenAt": "2026-12-29T23:49:42.155Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "e5031b751735",
+      "primaryBrand": "xiaomi",
+      "subBrand": "米家",
+      "relatedBrands": [],
+      "title": "小米生态新爆款！米家强光手电筒众筹超100万元：139元 最远照射410米",
+      "summary": "快科技12月30日消息，米家强光手电筒于12月23日开启众筹，众筹价139元，建议零售价169元，预计12月31日起发货。截至发稿前，仅小米商城一个平台，该产品众筹金额就已达到104.5万元，支持人数超2.25万，众筹进度超过999%。",
+      "product": "",
+      "category": "sale",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_digital",
+          "sourceName": "快科技·家电数码",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1176/1176898.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176898.htm",
+          "title": "小米生态新爆款！米家强光手电筒众筹超100万元：139元 最远照射410米",
+          "publishedAt": "2026-12-29T23:13:07.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176898.htm",
+      "publishedAt": "2026-12-29T23:13:07.000Z",
+      "firstSeenAt": "2026-12-29T23:49:42.155Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

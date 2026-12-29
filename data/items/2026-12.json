@@ -66,6 +66,16 @@
           "canonicalUrl": "https://www.ithome.com/1/048/454.htm",
           "title": "小米预告手机专属设备：支持三挡 AI 降噪录音，多路音频同步接收",
           "publishedAt": "2026-12-28T06:59:45.000Z"
+        },
+        {
+          "sourceId": "mydrivers_digital",
+          "sourceName": "快科技·家电数码",
+          "sourceType": "media",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1176/1176623.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176623.htm",
+          "title": "小米杀入无线麦克风市场！仅重10g 支持三挡AI降噪",
+          "publishedAt": "2026-12-28T23:02:36.000Z"
         }
       ],
       "leaderUrl": "https://www.ithome.com/1/048/454.htm",
@@ -2959,6 +2969,39 @@
       "leaderUrl": "https://news.mydrivers.com/1/1176/1176561.htm",
       "publishedAt": "2026-12-28T09:20:08.000Z",
       "firstSeenAt": "2026-12-28T19:17:51.855Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "0fa6f4b4e33f",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
+      "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，华为董事、终端 BG CEO@华为何刚 在微博发文，预热华为 FreeClip 2 耳夹耳机“匠心系列”。何刚直言，自己看到的实物“确实很精致，越看越喜欢”。",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/048/831.htm",
+          "canonicalUrl": "https://www.ithome.com/1/048/831.htm",
+          "title": "华为何刚预热 FreeClip 2 耳夹耳机匠心系列：充电盒变身“玲珑宝匣”，用上细木镶嵌手艺",
+          "publishedAt": "2026-12-29T00:17:02.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/048/831.htm",
+      "publishedAt": "2026-12-29T00:17:02.000Z",
+      "firstSeenAt": "2026-12-29T01:01:42.820Z",
       "classification": {
         "by": "rule",
         "version": 1

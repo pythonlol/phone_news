@@ -5,12 +5,12 @@
 - 厂商分组：华为、荣耀、小米系（小米/REDMI/POCO/米家/玄戒）、OPPO 系（OPPO/一加）、vivo 系（vivo/iQOO）、realme、中兴系（中兴/努比亚/红魔）、魅族。
 - 内容范围：核心产品动态（新品、预热、开售价格、系统更新、入网认证、爆料、专利研发）+ 行业动态（财报、人事、战略合作等）。
 - 形态：静态 HTML + 客户端筛选 + 月度归档 + RSS；不含登录、评论、数据库或网页管理后台。
-- 技术栈：Node.js 24（ESM 脚本）、原生 HTML/CSS/JS、`fast-xml-parser`、`cheerio`、Node 内置测试运行器。
+- 技术栈：Node.js 24（ESM 脚本）、原生 HTML/CSS/JS、`fast-xml-parser`、`cheerio`、`opencc-js`（繁体转简体）、Node 内置测试运行器。
 
 ## 当前状态
 
-- 最近一次真实抓取快照：约 78 条可见动态（随每次抓取增长），8 个厂商分组均有内容；其中 realme 与中兴系（红魔）由 `data/curation.json` 中的 2 条官方来源人工补录覆盖（realme 台湾官方新闻中心、REDMAGIC 马来西亚官方商城）。
-- 启用的来源：9 个（5 个媒体 RSS + 4 个官网静态页/内嵌 JSON）。
+- 最近一次真实抓取快照：约 93 条可见动态（随每次抓取增长），8 个厂商分组均有内容；realme 官方新闻中心已自动接入（保留 1 条人工补录用于较旧条目与去重兜底），中兴系（红魔）保留 1 条官方人工补录。
+- 启用的来源：12 个（7 个媒体 RSS + 5 个官网静态页/内嵌 JSON）。已接入第一批新增来源：realme 官方新闻中心（台湾）、钛媒体、快科技·业界相关。
 - 自动化：`.github/workflows/ci.yml` 负责离线测试，`.github/workflows/update.yml` 负责每 30 分钟抓取/构建/提交/GitHub Pages 部署与失败告警。
 - 部署目标：公开仓库 `pythonlol/phone_news`（`main` 分支）；GitHub Pages 上游地址为 `https://pythonlol.github.io/phone_news/`，对外访问地址为 `https://chichihehe.cc/phone_news/`（由现有 nginx 反向代理到 GitHub Pages 项目站）。
 - `config/site.json` 已写入正式 `siteUrl` / `repoUrl` / `issuesUrl`，无需再配置仓库 Variables；如后续更换域名，仍可用 `SITE_URL` 等环境变量覆盖。
@@ -69,10 +69,13 @@ npm run serve            # http://127.0.0.1:4173/ 预览 dist/
 | IT之家 | 媒体 | `https://www.ithome.com/rss/` | RSS |
 | 快科技·手机通讯 | 媒体 | `https://rss.mydrivers.com/Rss.aspx?cid=3` | RSS |
 | 快科技·家电数码 | 媒体 | `https://rss.mydrivers.com/Rss.aspx?cid=4` | RSS |
+| 快科技·业界相关 | 媒体 | `https://rss.mydrivers.com/Rss.aspx?cid=9` | RSS（`tier: 2`） |
 | 雷科技 | 媒体 | `https://www.leikeji.com/rss` | RSS |
+| 钛媒体 | 媒体 | `https://www.tmtpost.com/rss` | RSS（`tier: 2`） |
 | 虎嗅 | 媒体 | `https://www.huxiu.com/rss/0.xml` | RSS |
 | 华为消费者官网·新闻中心 | 官方 | `https://consumer.huawei.com/cn/press/news/` | HTML 内嵌 `data-config` JSON |
 | 荣耀官网·新闻 | 官方 | `https://www.honor.com/cn/news/` | HTML 列表 |
+| realme 官方新闻中心（台湾） | 官方 | `https://www.realme.com/tw/brand/newsroom` | HTML 列表（`data-date` 时间戳 + 繁体转简体 + 14 天回看） |
 | vivo 新闻中心 | 官方 | `https://www.vivo.com/brand/news/list` | HTML 列表 |
 | 中兴通讯·热点新闻 | 官方 | `https://www.zte.com.cn/china/about/news` | HTML 列表（严格过滤 B 端内容） |
 
@@ -88,6 +91,12 @@ npm run serve            # http://127.0.0.1:4173/ 预览 dist/
 未接入的还有：手机中国 RSS（实测 404）、爱范儿 `/feed`（返回 HTML 而非标准 RSS）、realme 中国官网新闻中心（未确认可用列表）、小米中文新闻中心（无稳定静态列表）、微博/微信公众号/抖音/小红书（登录或反爬限制，不抓取）。英文媒体源（GSMArena、Gizmochina）预留后续增强，本期不启用。
 
 HTML 来源的门禁：每条 HTML 来源必须有 `tests/fixtures/html/` 下的真实页面节选 fixture 与解析测试；若页面结构变化或变为纯前端渲染，解析会抛错并自动使用该来源缓存兜底，否则禁用该来源。
+
+第一批新增来源的处理细节：
+
+- **realme 官方新闻中心（台湾）**：`convertTraditional: true` 在归一化阶段用 `opencc-js`（tw → cn）转换标题/摘要，再做品牌、分类、过滤与展示；`lookbackDays: 14` 弥补官方低频更新；`parse.dateAttr: "data-date"` 读取 13 位毫秒时间戳。它与 `data/curation.json` 中相同 canonical URL 的人工补录只在页面上显示为一条（人工字段接管代表报道）。
+- **钛媒体 / 快科技·业界相关**：均为 `tier: 2` 媒体源，共用预筛、去重与每轮 AI 上限。快科技业界一次约 100 条，噪音明显更高；已强化汽车销量/车企稿（非财报类）与高管直播、打卡、八卦类内容的过滤，见 `scripts/lib/relevance.mjs`。
+- 其他：`realme` 中国官网仍未提供可解析列表，因此自动来源使用台湾官方新闻中心；realme 页面日期字段以官网 `data-date` 为准。
 
 ## 处理规则
 
@@ -184,7 +193,7 @@ HTML 来源的门禁：每条 HTML 来源必须有 `tests/fixtures/html/` 下的
 - `manual` 条目的 `id` 必填且唯一，格式 `manual-xxxx`（字母/数字/下划线/连字符）；`sourceType=official` 时 `trust` 必须为 `official`，`regulator` 同理，`media` 只能是 `media` 或 `rumor`。若手工条目的 URL 已存在于自动数据中，则人工字段覆盖自动字段并接管为代表报道，不重复展示。
 - 任一字段非法（URL、日期、枚举、scope 不一致等）都会让构建在抓取前直接失败并列出具体路径，例如 `pins[0].url: 无效或非 http(s) URL`。
 
-当前仓库自带的 `manual` 预置了 2 条真实官方来源补录（realme 台湾官方新闻中心、REDMAGIC 马来西亚官方商城），用于补齐低频厂商分组；可随时按同样格式增删。
+当前仓库自带的 `manual` 预置了 2 条真实官方来源补录：realme 台湾官方新闻中心（另已接入自动来源，同 URL 自动去重合并）与 REDMAGIC 马来西亚官方商城（补齐中兴系低频分组）；可随时按同样格式增删。
 
 ## 配置说明（`config/site.json`）
 
@@ -283,20 +292,21 @@ location /phone_news/ {
 
 ## 测试
 
-`npm test` 当前包含 57 个测试（全部离线，不访问外网）：
+`npm test` 当前包含 63 个测试（全部离线，不访问外网）：
 
-- `tests/unit/normalize.test.mjs`：URL 规范化/跳转解包/危险协议拒绝、中文与数字日期解析、HTML 清理、HTML/XML/脚本上下文转义、月份时区边界。
-- `tests/unit/feed-html.test.mjs`：RSS 2.0/Atom/CDATA/guid 回退/无日期/损坏 XML、4 个官网 HTML fixture 解析及空结果抛错。
-- `tests/unit/brand-category.test.mjs`：8 家归属与子品牌、歧义词不误判、弱别名语境要求、分类优先级与 scope、可信度、相关性过滤（汽车/家电/中兴 B 端/公关/促销/股价/非新闻/无信源爆料）。
+- `tests/unit/normalize.test.mjs`：URL 规范化/跳转解包/危险协议拒绝、中文与数字日期解析、HTML 清理、HTML/XML/脚本上下文转义、月份时区边界、台湾繁体转简体。
+- `tests/unit/feed-html.test.mjs`：RSS 2.0/Atom/CDATA/guid 回退/无日期/损坏 XML、5 个官网 HTML fixture（含 realme 新闻中心 `data-date` 时间戳）解析及空结果抛错。
+- `tests/unit/brand-category.test.mjs`：8 家归属与子品牌、歧义词不误判、弱别名语境要求、分类优先级与 scope、可信度、相关性过滤（汽车/车企销量稿/家电/中兴 B 端/公关/促销/股价/高管直播八卦/无信源爆料）。
+- `tests/unit/sources.test.mjs`：新增来源注册信息、realme fixture 转简体后的品牌/分类/可信度/相关性、自动 realme 条目与人工补录同 URL 去重合并。
 - `tests/unit/dedupe.test.mjs`：标题相似度、同事件合并条件（品牌/分类/产品/72 小时）、URL/标题/模糊匹配、来源去重、代表报道选举、来源上限。
 - `tests/unit/curation.test.mjs`：校验错误、pin/override/hidden 优先级与过期、URL 命中转载来源、manual 与自动条目合并且不重复、取消隐藏恢复。
 - `tests/unit/ai.test.mjs`：模型 JSON 提取、字段校验与强制 scope/trust、批次失败与非法输出回退、密钥与提示词注入防护提示。
 - `tests/unit/filter-core.test.mjs`：筛选状态校验、组合筛选与 AND 搜索、焦点补位、上海时区分组与相对时间、过期判断、统计、分页。
-- `tests/integration/pipeline.test.mjs`：fixture 全流程抓取/合并/过滤/渲染/RSS；重复运行无变化不写文件；人工精选跨 build 生效与恢复；非法精选抓取前失败；全失败/部分失败降级；AI 覆盖/丢弃/失败回退；恶意标题/摘要的 HTML/数据脚本/RSS 转义、归档页与关于页。
+- `tests/integration/pipeline.test.mjs`：fixture 全流程抓取/合并/过滤/渲染/RSS；重复运行无变化不写文件；人工精选跨 build 生效与恢复；非法精选抓取前失败；全失败/部分失败降级；AI 覆盖/丢弃/失败回退；恶意标题/摘要的 HTML/数据脚本/RSS 转义、归档页与关于页；realme 自动来源的 HTML 抓取、14 天回看、简体转换与人工补录去重端到端流程。
 
 ## 开发约定
 
-- 新增来源：先在 `config/sources.json` 注册；RSS/Atom 用 `adapter: "rss"`；官网列表用 `adapter: "html"` 并提供 `parse.itemSelector/titleSelector/linkBase` 等；内嵌 JSON 用 `adapter: "html-config"`；同时把真实页面节选保存到 `tests/fixtures/html/` 并加解析测试。
+- 新增来源：先在 `config/sources.json` 注册；RSS/Atom 用 `adapter: "rss"`；官网列表用 `adapter: "html"` 并提供 `parse.itemSelector/titleSelector/linkBase` 等；内嵌 JSON 用 `adapter: "html-config"`；日期在属性里时用 `parse.dateSelector + dateAttr`（支持 10/13 位时间戳）；可选 `convertTraditional: true` 与 `lookbackDays`；同时把真实页面节选保存到 `tests/fixtures/html/` 并加解析测试。
 - 修改解析/分类/提示词逻辑后，先跑 `npm test`，再跑 `npm run check:sources` 与 `npm run fetch`，观察 `data/rejected.json` 与页面抽样，必要时调整 `config/brands.json` / `config/categories.json` / `scripts/lib/relevance.mjs`。
 - 样式改动在 `site/assets/styles.css`；`dist/assets/` 会在构建时复制。
 

@@ -19,6 +19,12 @@
       "title": "小米上架米家高速水离子吹风机2：11万转高速电机、三重离子护发",
       "sourceId": "mydrivers_digital"
     },
+    "https://news.mydrivers.com/1/1175/1175914.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "雷军打卡哈尔滨冰雪大世界！体验大滑梯 戴新款小米智能眼镜记录难忘时刻",
+      "sourceId": "mydrivers_industry"
+    },
     "https://news.mydrivers.com/1/1175/1175944.htm": {
       "reason": "unsourced_rumor",
       "rejectedAt": "2026-12-28T07:14:58.584Z",
@@ -31,11 +37,53 @@
       "title": "12000mAh巨无霸、电池7年耐用！OPPO A7 Ultra图赏",
       "sourceId": "mydrivers_mobile"
     },
+    "https://news.mydrivers.com/1/1176/1176085.htm": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "雷军直播极寒续航挑战！一扇车门之隔 温差竟有54℃",
+      "sourceId": "mydrivers_industry"
+    },
+    "https://news.mydrivers.com/1/1176/1176096.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "雷军回应现身张昊玥直播间吃瓜：看直播退出的时候 不小心点错了",
+      "sourceId": "mydrivers_industry"
+    },
     "https://news.mydrivers.com/1/1176/1176127.htm": {
       "reason": "unsourced_rumor",
       "rejectedAt": "2026-12-28T07:14:58.584Z",
       "title": "iPhone 20 Pro四曲屏引热议！王腾谈国产手机放弃四曲屏原因：成本太贵",
       "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1176/1176172.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "雷军带病直播忘关打赏！网友疯狂刷屏送礼 雷总又有新表情包了",
+      "sourceId": "mydrivers_industry"
+    },
+    "https://news.mydrivers.com/1/1176/1176186.htm": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "雷军亲测-24℃极寒续航！高速狂奔593公里 百公里电耗30.1度",
+      "sourceId": "mydrivers_industry"
+    },
+    "https://news.mydrivers.com/1/1176/1176199.htm": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "雷军发长文回顾2026年 SU7/N90/N70三款车拿下销量第一：这一年很忙 充实且有意义",
+      "sourceId": "mydrivers_industry"
+    },
+    "https://news.mydrivers.com/1/1176/1176229.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "俞敏洪喊话雷军请吃饭 我免费给小米做广告：后者回应",
+      "sourceId": "mydrivers_industry"
+    },
+    "https://news.mydrivers.com/1/1176/1176235.htm": {
+      "reason": "unsourced_rumor",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "华为何刚爆料：余承东官宣纯血鸿蒙是临时加词 没跟团队商量",
+      "sourceId": "mydrivers_industry"
     },
     "https://news.mydrivers.com/1/1176/1176291.htm": {
       "reason": "appliance",
@@ -54,6 +102,12 @@
       "rejectedAt": "2026-12-28T07:14:58.584Z",
       "title": "年末平板怎么选？看懂华为MatePad Air这块屏幕 再决定怎么换新",
       "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1176/1176465.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "曝余承东去看刘德华演唱会：乘坐尊界S800 还和网友打招呼",
+      "sourceId": "mydrivers_industry"
     },
     "https://news.mydrivers.com/1/1176/1176466.htm": {
       "reason": "appliance",
@@ -114,6 +168,12 @@
       "rejectedAt": "2026-12-29T01:01:42.820Z",
       "title": "vivo Pad FE 平板曝光：紫光展锐 T7300 芯片、4GB 内存、15W 有线充电",
       "sourceId": "ithome"
+    },
+    "https://www.tmtpost.com/8253795.html": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-29T01:14:03.254Z",
+      "title": "合资车企的出海时代，又开始了",
+      "sourceId": "tmtpost"
     },
     "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/china/about/news/20261224C1.html": {
       "reason": "b2b",

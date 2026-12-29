@@ -3007,6 +3007,105 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "ab08d623f424",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "小米开源语音模型OmniVoice下载量突破1800万次！支持600余种语言克隆",
+      "summary": "快科技12月29日消息，据小米官方介绍，截至2026年12月中旬，小米AI实验室推出的开源语音合成模型OmniVoice在Hugging Face平台累计下载量已突破1800万次。目前，该项目在GitHub上的Star数量已增至1.89万，Fork数量达到2800。",
+      "product": "",
+      "category": "patent",
+      "scope": "product",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_industry",
+          "sourceName": "快科技·业界相关",
+          "sourceType": "media",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1176/1176612.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176612.htm",
+          "title": "小米开源语音模型OmniVoice下载量突破1800万次！支持600余种语言克隆",
+          "publishedAt": "2026-12-28T16:01:00.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176612.htm",
+      "publishedAt": "2026-12-28T16:01:00.000Z",
+      "firstSeenAt": "2026-12-29T01:14:03.254Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "fd27425adb31",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "开源鸿蒙生态设备超13.5亿台！星闪芯片累计出货超3.8亿颗",
+      "summary": "快科技12月26日消息，今天，上海海思举办首届开发者大会，集中介绍了开源鸿蒙、星闪联接、端侧AI、超高清音视频四大创新生态的最新发展情况。据官方数据，目前开源鸿蒙生态设备累计超过13.5亿台，星闪芯片累计出货超过3.8亿颗，落地产品超过1100款。两大国产根技术均已进入规模化发…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_industry",
+          "sourceName": "快科技·业界相关",
+          "sourceType": "media",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1176/1176225.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176225.htm",
+          "title": "开源鸿蒙生态设备超13.5亿台！星闪芯片累计出货超3.8亿颗",
+          "publishedAt": "2026-12-26T05:16:22.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176225.htm",
+      "publishedAt": "2026-12-26T05:16:22.000Z",
+      "firstSeenAt": "2026-12-29T01:14:03.254Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "d0a5a40787f4",
+      "primaryBrand": "realme",
+      "subBrand": "realme",
+      "relatedBrands": [],
+      "title": "realme 17 Ultra 外观首度亮相 旗舰战力蓄势待发！ 首搭自研游戏技术「AceFPS」强势突破 185 FPS 大关",
+      "summary": "",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "official",
+      "importance": 5,
+      "reports": [
+        {
+          "sourceId": "realme_news",
+          "sourceName": "realme 官方新闻中心（台湾）",
+          "sourceType": "official",
+          "tier": 1,
+          "url": "https://www.realme.com/tw/newsroom/realme-26-12-22-news",
+          "canonicalUrl": "https://www.realme.com/tw/newsroom/realme-26-12-22-news",
+          "title": "realme 17 Ultra 外观首度亮相 旗舰战力蓄势待发！ 首搭自研游戏技术「AceFPS」强势突破 185 FPS 大关",
+          "publishedAt": "2026-12-20T16:00:00.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.realme.com/tw/newsroom/realme-26-12-22-news",
+      "publishedAt": "2026-12-20T16:00:00.000Z",
+      "firstSeenAt": "2026-12-29T01:14:03.254Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

@@ -1,5 +1,13 @@
 import * as cheerio from 'cheerio';
+import * as OpenCC from 'opencc-js';
 import { truncateText } from './utils.mjs';
+
+const twToCn = OpenCC.Converter({ from: 'tw', to: 'cn' });
+
+/** Convert Traditional Chinese (Taiwan usage) to Simplified Chinese before classification/display. */
+export function toSimplifiedChinese(value) {
+  return twToCn(String(value ?? ''));
+}
 
 export function collapseWhitespace(value) {
   return String(value ?? '')

@@ -94,3 +94,15 @@ test('HTML adapters throw when selectors match nothing so cached fallback can ru
   assert.throws(() => parseHtmlSource('<html><body><a class="news" href="/x"><h2>短</h2></a></body></html>', { ...base, parse: { itemSelector: 'a.news', titleSelector: 'h2', linkMustInclude: '/none/' } }), /解析结果为空/);
   assert.throws(() => parseSourceText('<rss/>', { id: 'bad', adapter: 'unknown' }), /未知的来源适配器/);
 });
+
+test('realme Taiwan newsroom adapter extracts title/link and numeric data-date', () => {
+  const source = { id: 'realme_news', adapter: 'html', url: 'https://www.realme.com/tw/brand/newsroom', parse: { itemSelector: '.newsroom-item', linkSelector: '.newsroom-item-title a', linkAttr: 'href', titleSelector: '.newsroom-item-title a', dateSelector: '.newsroom-item-date', dateAttr: 'data-date', linkBase: 'https://www.realme.com' } };
+  const items = parseHtmlSource(fixture('html/realme-news.html'), source);
+  assert.equal(items.length, 3);
+  assert.match(items[0].title, /^realme 17 Ultra 外觀首度亮相/);
+  assert.equal(items[0].link, 'https://www.realme.com/tw/newsroom/realme-26-12-22-news');
+  assert.equal(items[0].date, '2026-12-20T16:00:00.000Z');
+  assert.equal(items[1].date, '2026-12-10T16:00:00.000Z');
+  assert.equal(items[2].date, '2026-04-26T16:00:00.000Z');
+  assert.equal(items.every((it) => it.dateAssumed === false), true);
+});

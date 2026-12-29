@@ -443,3 +443,44 @@ test('buildSite escapes hostile shard content in data scripts and RSS, archives 
   assert.match(about, /收录范围/);
   assert.match(about, /人工精选与纠错/);
 });
+
+test('realme first-batch source: HTML fetch, 14-day lookback, Simplified conversion and manual dedupe', async (t) => {
+  const fixtureHtml = fs.readFileSync(path.join(root, 'tests', 'fixtures', 'html', 'realme-news.html'), 'utf8');
+  const baseSource = {
+    id: 'realme_news', name: 'realme 官方新闻中心（台湾）', sourceType: 'official', tier: 1, brand: 'realme', adapter: 'html',
+    convertTraditional: true, lookbackDays: 14, url: 'https://www.realme.com/tw/brand/newsroom', enabled: true,
+    parse: { itemSelector: '.newsroom-item', linkSelector: '.newsroom-item-title a', linkAttr: 'href', titleSelector: '.newsroom-item-title a', dateSelector: '.newsroom-item-date', dateAttr: 'data-date', linkBase: 'https://www.realme.com' }
+  };
+  const fetchImpl = async () => new Response(fixtureHtml, { status: 200, headers: { 'content-type': 'text/html; charset=utf-8' } });
+  const now = new Date('2026-12-28T08:00:00.000Z');
+
+  const tmp = tempEnv(t);
+  const res = await runFetch({ rootDir: root, ...tmp, sources: [baseSource], fetchImpl, env: {}, now, log: () => {} });
+  assert.equal(res.ok, true);
+  assert.equal(res.stats.sources[0].status, 'ok');
+  assert.equal(res.stats.sources[0].raw, 3);
+  const shard = readShard(tmp.dataDir);
+  assert.equal(shard.items.length, 1, 'only the newest realme item falls inside the 14-day source lookback');
+  const item = shard.items[0];
+  assert.equal(item.primaryBrand, 'realme');
+  assert.equal(item.category, 'launch');
+  assert.equal(item.trust, 'official');
+  assert.equal(item.reports[0].sourceId, 'realme_news');
+  assert.equal(item.publishedAt, '2026-12-20T16:00:00.000Z');
+  assert.match(item.title, /^realme 17 Ultra 外观首度亮相/);
+  for (const traditional of ['外觀', '旗艦', '遊戲', '技術', '強勢', '大關']) assert.equal(item.title.includes(traditional), false);
+  assert.equal(res.build.totalVisible, 1);
+
+  const tmp2 = tempEnv(t);
+  const curation = JSON.parse(fs.readFileSync(path.join(root, 'data', 'curation.json'), 'utf8'));
+  curation.manual = curation.manual.filter((m) => m.id === 'manual-2026-12-22-realme17ultra');
+  writeCuration(tmp2.dataDir, curation);
+  const res2 = await runFetch({ rootDir: root, ...tmp2, sources: [baseSource], fetchImpl, env: {}, now, log: () => {} });
+  assert.equal(res2.ok, true);
+  assert.equal(readShard(tmp2.dataDir).items.length, 1);
+  const payload = readPage(tmp2.distDir);
+  assert.equal(payload.items.length, 1, 'manual realme seed and auto realme item must not duplicate');
+  assert.equal(payload.items[0].isManual, true);
+  assert.equal(payload.items[0].origin, 'manual');
+  assert.equal(payload.items[0].title, 'realme 17 Ultra 外观首度亮相，首搭自研 AceFPS 游戏技术');
+});

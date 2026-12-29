@@ -84,8 +84,19 @@ export function parseHtmlSource(html, source) {
     title = collapseWhitespace(stripHtml(title));
     if (!title) return;
 
-    const dateText = extractText($, node, p.dateSelector) || (p.dateSelector ? '' : '');
-    const date = parseDateFromText(dateText);
+    let dateText = '';
+    let dateRaw = '';
+    if (p.dateSelector) {
+      const dateEl = $(node).find(p.dateSelector).first();
+      dateText = collapseWhitespace(stripHtml(dateEl.text()));
+      if (p.dateAttr) dateRaw = String(dateEl.attr(p.dateAttr) || '').trim();
+    }
+    let date = null;
+    if (dateRaw) {
+      if (/^\d{10,13}$/.test(dateRaw)) date = parseDateToIso(Number(dateRaw));
+      else date = parseDateFromText(dateRaw);
+    }
+    if (!date && dateText) date = parseDateFromText(dateText);
     const summary = extractText($, node, p.summarySelector);
     const canonicalKey = link;
     if (seen.has(canonicalKey)) return;

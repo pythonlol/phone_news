@@ -1,4 +1,4 @@
-const AUTO_PRODUCT_RE = /问界|智界|享界|尊界|鸿蒙智行|小米汽车|SU7|YU7|新车发布|新车型|汽车新品/;
+const AUTO_PRODUCT_RE = /问界|智界|享界|尊界|鸿蒙智行|小米汽车|SU7|YU7|车企|汽车行业|车市|造车|汽车出海|汽车销量|汽车业务|新车发布|新车型|汽车新品|车门|电耗|百公里/;
 const CONSUMER_PHONE_RE = /手机|折叠屏|Mate|Pura|nova|平板|手表|手环|耳机|笔记本|FreeBuds|MatePad|MateBook|Watch/i;
 const APPLIANCE_RE = /空调|冰箱|洗衣机|扫地机器人|净水器|电饭煲|空气净化器|吹风机|电动牙刷|智能马桶|油烟机|热水器|微波炉|烤箱|洗碗机|吸尘器|电视|枕头|床垫|清洁刷|插座|剃须刀|加湿器|电风扇|取暖器|台灯|体脂秤/;
 const COMPANY_CATEGORIES = new Set(['finance', 'personnel', 'strategy']);
@@ -8,6 +8,9 @@ const PR_KEEP_CATEGORIES = new Set(['finance', 'personnel', 'launch', 'sale', 's
 const PROMO_RE = /领券|优惠券|抽奖|红包|限时秒杀|直播带货|满减|神券|好物推荐|种草|值得买|导购|促销活动|优惠活动|下单立减|晒单|百亿补贴|限时抢购/;
 const STOCK_RE = /股价|收盘|涨停|跌停|盘中|涨幅|跌幅|总市值|市值蒸发|概念股|港股收涨|港股收跌|早盘|午后/;
 const FINANCE_KEEP_RE = /财报|营收|营业收入|净利润|净利|利润|业绩|出货量|市场份额|市占率|收入/;
+// 只有真正的财报/业绩信号才允许汽车相关内容作为公司层面动态保留；单纯“销量”可能是汽车单品新闻。
+const EARNINGS_KEEP_RE = /财报|营收|营业收入|净利润|净利|利润|业绩|毛利率|季度收入|年度收入/;
+const GOSSIP_RE = /忘关打赏|表情包|网友刷屏|直播间|直播.{0,12}(?:打赏|刷屏|礼物|带货)|打卡|冰雪大世界|大滑梯|演唱会|吃瓜|请吃饭|(?:雷军|余承东|何刚|卢伟冰|王腾).{0,8}(?:打卡|吃瓜|喊话|现身)/;
 const HARD_REVIEW_RE = /教程|选购指南|购买指南|好物清单|图赏|一文看懂|常见问题|上手指南|刷机教程|配置详解|怎么选|如何选|选购|避坑|购机推荐|换新指南/;
 const SOFT_REVIEW_RE = /评测|开箱/;
 const NEWS_MARK_RE = /发布|官宣|入网|推送|更新|财报|任命|收购|合作|签约|爆料|曝光|消息称|售价|开售|亮相|推出|销量|份额|出货/;
@@ -24,10 +27,12 @@ export function evaluateRelevance({ title, summary = '', primaryBrand, category,
 
   if (PROMO_RE.test(text)) return { keep: false, reason: 'promo' };
   if (RECRUIT_RE.test(text)) return { keep: false, reason: 'non_news' };
+  if (GOSSIP_RE.test(text)) return { keep: false, reason: 'non_news' };
   if (STOCK_RE.test(text) && !FINANCE_KEEP_RE.test(text)) return { keep: false, reason: 'stock' };
 
-  // Automotive single-product launches are out of scope; company-level finance/personnel/strategy stay.
-  if (!isCompanyCat && AUTO_PRODUCT_RE.test(text) && !CONSUMER_PHONE_RE.test(t)) {
+  // Automotive single-product/lifestyle news is out of scope; only real earnings, personnel or strategy items stay.
+  const companyLevel = category === 'personnel' || category === 'strategy' || EARNINGS_KEEP_RE.test(text);
+  if (!companyLevel && AUTO_PRODUCT_RE.test(text) && !CONSUMER_PHONE_RE.test(t)) {
     return { keep: false, reason: 'auto' };
   }
 

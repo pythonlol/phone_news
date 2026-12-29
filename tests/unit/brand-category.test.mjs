@@ -98,6 +98,18 @@ test('relevance filter drops auto/appliance single-product news but keeps compan
   assert.deepEqual(appliance, { keep: false, reason: 'appliance' });
   const pillow = evaluateRelevance({ title: '王腾预告新款枕头下月登场', summary: '', primaryBrand: 'xiaomi', category: 'preheat', trust: 'media' });
   assert.deepEqual(pillow, { keep: false, reason: 'appliance' });
+  // 汽车销量/车企行业稿即使命中「销量」分类为 finance，只要不是财报/业绩仍按汽车内容剔除
+  const autoSales = evaluateRelevance({ title: '雷军发长文回顾2026年 SU7/N90/N70三款车拿下销量第一', summary: '雷军回顾小米汽车全年销量表现。', primaryBrand: 'xiaomi', category: 'finance', trust: 'media' });
+  assert.deepEqual(autoSales, { keep: false, reason: 'auto' });
+  const autoIndustry = evaluateRelevance({ title: '合资车企的出海时代，又开始了', summary: '文章提到小米、比亚迪等车企出海。', primaryBrand: 'xiaomi', category: 'other', trust: 'media' });
+  assert.deepEqual(autoIndustry, { keep: false, reason: 'auto' });
+  // 高管生活/直播八卦类内容不收录
+  const gossip1 = evaluateRelevance({ title: '雷军带病直播忘关打赏！网友疯狂刷屏送礼 雷总又有新表情包了', summary: '', primaryBrand: 'xiaomi', category: 'other', trust: 'media' });
+  assert.deepEqual(gossip1, { keep: false, reason: 'non_news' });
+  const gossip2 = evaluateRelevance({ title: '雷军打卡哈尔滨冰雪大世界！体验大滑梯 戴新款小米智能眼镜记录难忘时刻', summary: '', primaryBrand: 'xiaomi', category: 'other', trust: 'media' });
+  assert.deepEqual(gossip2, { keep: false, reason: 'non_news' });
+  const liveAuto = evaluateRelevance({ title: '雷军直播极寒续航挑战！一扇车门之隔 温差竟有54℃', summary: '高速实测电耗。', primaryBrand: 'xiaomi', category: 'other', trust: 'media' });
+  assert.deepEqual(liveAuto, { keep: false, reason: 'auto' });
 });
 
 test('ZTE B2B news is filtered while consumer and strategy items survive', () => {

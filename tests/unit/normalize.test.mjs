@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { canonicalizeUrl, normalizeTitleKey, parseDateFromText, parseDateToIso, sanitizeSummary, sanitizeTitle, stripHtml } from '../../scripts/lib/normalize.mjs';
+import { canonicalizeUrl, normalizeTitleKey, parseDateFromText, parseDateToIso, sanitizeSummary, sanitizeTitle, stripHtml, toSimplifiedChinese } from '../../scripts/lib/normalize.mjs';
 import { escapeHtml, escapeXml, monthKeyInTz, previousMonthKey, serializeForScript, truncateText } from '../../scripts/lib/utils.mjs';
 
 test('canonicalizeUrl removes tracking params, sorts query and strips hash', () => {
@@ -73,4 +73,17 @@ test('month keys use Asia/Shanghai timezone and roll back across years', () => {
   assert.equal(previousMonthKey('2026-03'), '2026-02');
   assert.equal(previousMonthKey('bad'), '');
   assert.equal(truncateText('abcdef', 4), 'abc…');
+});
+
+test('toSimplifiedChinese converts Taiwan Traditional Chinese for classification and display', () => {
+  assert.equal(
+    toSimplifiedChinese('realme 17 Ultra 外觀首度亮相，首搭自研 AceFPS 遊戲技術'),
+    'realme 17 Ultra 外观首度亮相，首搭自研 AceFPS 游戏技术'
+  );
+  const slogan = toSimplifiedChinese('realme 發布全新品牌標語「Own Your Game」，深化遊戲布局，全面提升玩家體驗');
+  assert.match(slogan, /发布全新品牌标语/);
+  assert.match(slogan, /游戏布局/);
+  assert.match(slogan, /玩家体验/);
+  for (const traditional of ['發布', '標語', '遊戲', '體驗']) assert.equal(slogan.includes(traditional), false);
+  assert.equal(toSimplifiedChinese(''), '');
 });

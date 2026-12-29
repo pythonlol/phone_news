@@ -3,7 +3,7 @@ import path from 'node:path';
 import { loadConfigs } from './lib/config.mjs';
 import { fetchText } from './lib/http.mjs';
 import { parseSourceText } from './lib/html-source.mjs';
-import { canonicalizeUrl, parseDateToIso, sanitizeSummary, sanitizeTitle } from './lib/normalize.mjs';
+import { canonicalizeUrl, parseDateToIso, sanitizeSummary, sanitizeTitle, toSimplifiedChinese } from './lib/normalize.mjs';
 import { detectSubBrand, matchBrands } from './lib/brands.mjs';
 import { assignTrust, classifyCategory, defaultImportance } from './lib/categories.mjs';
 import { evaluateRelevance } from './lib/relevance.mjs';
@@ -38,14 +38,19 @@ function normalizeRawItem(raw, source, now, config) {
   const nowMs = now.getTime();
   const canonical = canonicalizeUrl(raw.link, source.url);
   if (!canonical) return null;
-  const title = sanitizeTitle(raw.title);
+  let title = sanitizeTitle(raw.title);
   if (!title || title.length < 6) return null;
+  let summary = sanitizeSummary(raw.summary, 140);
+  if (source.convertTraditional) {
+    title = sanitizeTitle(toSimplifiedChinese(title));
+    summary = sanitizeSummary(toSimplifiedChinese(summary), 140);
+  }
   const parsedDate = parseDateToIso(raw.date);
   const publishedAt = parsedDate || now.toISOString();
   const t = Date.parse(publishedAt);
-  if (t < nowMs - config.site.lookbackDays * DAY_MS) return null;
+  const lookbackDays = Number(source.lookbackDays) > 0 ? Number(source.lookbackDays) : config.site.lookbackDays;
+  if (t < nowMs - lookbackDays * DAY_MS) return null;
   if (t > nowMs + config.site.futureToleranceHours * HOUR_MS) return null;
-  const summary = sanitizeSummary(raw.summary, 140);
   const report = {
     sourceId: source.id, sourceName: source.name, sourceType: source.sourceType,
     tier: Number(source.tier) || 2, url: canonical, canonicalUrl: canonical, title, publishedAt

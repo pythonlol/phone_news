@@ -29,12 +29,30 @@
       "enabled": true
     },
     {
+      "id": "mydrivers_industry",
+      "name": "快科技·业界相关",
+      "sourceType": "media",
+      "tier": 2,
+      "adapter": "rss",
+      "url": "https://rss.mydrivers.com/Rss.aspx?cid=9",
+      "enabled": true
+    },
+    {
       "id": "leikeji",
       "name": "雷科技",
       "sourceType": "media",
       "tier": 1,
       "adapter": "rss",
       "url": "https://www.leikeji.com/rss",
+      "enabled": true
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体",
+      "sourceType": "media",
+      "tier": 2,
+      "adapter": "rss",
+      "url": "https://www.tmtpost.com/rss",
       "enabled": true
     },
     {
@@ -89,6 +107,27 @@
         "linkMustInclude": "/cn/news/",
         "linkExclude": ["/cn/news/", "/cn/news"],
         "linkBase": "https://www.honor.com"
+      }
+    },
+    {
+      "id": "realme_news",
+      "name": "realme 官方新闻中心（台湾）",
+      "sourceType": "official",
+      "tier": 1,
+      "brand": "realme",
+      "adapter": "html",
+      "convertTraditional": true,
+      "lookbackDays": 14,
+      "url": "https://www.realme.com/tw/brand/newsroom",
+      "enabled": true,
+      "parse": {
+        "itemSelector": ".newsroom-item",
+        "linkSelector": ".newsroom-item-title a",
+        "linkAttr": "href",
+        "titleSelector": ".newsroom-item-title a",
+        "dateSelector": ".newsroom-item-date",
+        "dateAttr": "data-date",
+        "linkBase": "https://www.realme.com"
       }
     },
     {

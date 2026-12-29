@@ -93,7 +93,8 @@ function toClientItem(item) {
     pinNote: item.pinNote || '',
     pinOrder: item.pinOrder == null ? null : item.pinOrder,
     pinUntil: item.pinUntil || null,
-    alsoReportedBy: (item.alsoReportedBy || []).map((o) => ({ sourceName: o.sourceName, url: o.url }))
+    alsoReportedBy: (item.alsoReportedBy || []).map((o) => ({ sourceName: o.sourceName, url: o.url })),
+    evidence: (item.reports || []).map((r) => ({ sourceId: r.sourceId, sourceName: r.sourceName, sourceType: r.sourceType, publishedAt: r.publishedAt }))
   };
 }
 
@@ -159,6 +160,7 @@ function pagePayload({ pageType, config, items, pinnedIds, health, updatedAt, di
       staleHours: site.staleHours,
       pageSize: site.pageSize,
       recentWindowDays: site.recentWindowDays,
+      hot: site.hot,
       issuesUrl: configuredIssuesUrl(site)
     },
     updatedAt,
@@ -206,6 +208,7 @@ function sourceListHtml(config, health) {
 
 function aboutBodyHtml({ config, health, updatedAt, nowMs }) {
   const site = config.site;
+  const hot = site.hot;
   const scopes = { product: '核心产品', industry: '行业动态' };
   const brands = config.brands.map((b) => '<span><strong>' + escapeHtml(b.name) + '</strong> · ' + escapeHtml((b.subBrands || []).join('、')) + '</span>').join('');
   const cats = config.categories.map((c) => '<span>' + escapeHtml(c.label) + ' · ' + escapeHtml(scopes[c.scope] || c.scope) + '</span>').join('');
@@ -215,7 +218,7 @@ function aboutBodyHtml({ config, health, updatedAt, nowMs }) {
     '<section class="info-card">',
     '  <h2>这个站点做什么</h2>',
     '  <p>' + escapeHtml(site.description) + '</p>',
-    '  <div class="callout">「' + escapeHtml(site.name) + '」自动聚合华为、荣耀、小米系、OPPO 系、vivo 系、realme、中兴系、魅族 8 家厂商的公开动态，并支持置顶、隐藏、字段覆盖与人工补录。页面是纯静态站点，不设登录、评论或服务端。</div>',
+    '  <div class="callout">「' + escapeHtml(site.name) + '」自动聚合华为、荣耀、小米系、OPPO 系、vivo 系、realme、中兴系、魅族 8 家厂商的公开动态，首页以「热点榜」按来源热度呈现正在被集中报道的事件，并支持置顶标记、隐藏、字段覆盖与人工补录。页面是纯静态站点，不设登录、评论或服务端。</div>',
     '  <p>当前记录的最近一次数据更新时间为 <strong>' + escapeHtml(updatedText || '未知') + '</strong>（' + escapeHtml(site.timezone) + '）。首页展示最近 ' + escapeHtml(String(site.homeWindowDays)) + ' 天，更早内容见月度归档。</p>',
     '</section>',
     '<section class="info-card">',
@@ -252,6 +255,18 @@ function aboutBodyHtml({ config, health, updatedAt, nowMs }) {
     '  <p>自动流程先做确定性品牌匹配与噪音预筛；配置了百炼密钥时再对候选条目做可选的 AI 质量判定、分类与短摘要，未配置或调用失败时自动回退到纯规则分类。</p>',
     '</section>',
     '<section class="info-card">',
+    '  <h2>热点榜怎么算</h2>',
+    '  <p>首页「热点榜」参考讨论热度的思路，只使用本站已收录的报道证据，在页面加载时按当前时间实时计算：</p>',
+    '  <ul>',
+    '    <li><strong>统计窗口：</strong>看过去 ' + hot.windowHours + ' 小时内的事件；同一来源（<code>sourceId</code>）重复报道只计一次，按该来源在窗口内最新的报道时间计算权重。</li>',
+    '    <li><strong>衰减与指数：</strong>每条来源的权重 = 0.5^(距今天数 / ' + hot.halfLifeHours + ')，即每过 ' + hot.halfLifeHours + ' 小时权重减半；热度 = 窗口内各来源权重之和，热度指数 = 热度 × 10（保留一位小数）。</li>',
+    '    <li><strong>趋势：</strong>与 ' + hot.trendHours + ' 小时前比较：上涨或下降超过 10% 显示 ↑/↓，变化在 ±10% 以内显示持平；' + hot.trendHours + ' 小时前没有足够证据时标记「新」。</li>',
+    '    <li><strong>徽标：</strong>事件首次出现不足 ' + hot.trendHours + ' 小时标「新」；未触发「发酵中」且较 ' + hot.trendHours + ' 小时前上涨超过 15% 标「上升」；近 ' + hot.trendHours + ' 小时新增来源达到 3 家且占全部来源一半以上标「发酵中」。</li>',
+    '    <li><strong>展示：</strong>只取热度最高的前 ' + hot.limit + ' 个事件（至少 ' + hot.minSources + ' 个来源），前 3 名显示大卡片，其余为列表；24 小时走势按每 ' + hot.sparklineStepHours + ' 小时回算一个点。热度相同时最近有报道的优先。</li>',
+    '  </ul>',
+    '  <p class="muted">热度反映本站来源的报道集中度，不代表全网讨论量、报道质量或可信度；爆料内容请以官方发布为准。人工置顶只影响信息流展示，不参与榜单排序。</p>',
+    '</section>',
+    '<section class="info-card">',
     '  <h2>来源列表</h2>',
     '  <p>目前启用的来源与禁用说明如下；来源失败或回退状态会显示在首页侧边栏。</p>',
     '  ' + sourceListHtml(config, health),
@@ -260,7 +275,7 @@ function aboutBodyHtml({ config, health, updatedAt, nowMs }) {
     '  <h2>人工精选与纠错</h2>',
     '  <p>人工精选通过仓库中的 <code>data/curation.json</code> 完成，提交或修改后由工作流校验并重建站点；本页面不提供网页管理后台。</p>',
     '  <ul>',
-    '    <li><code>pins</code>：把某个 URL 对应的动态置顶到「今日焦点」，可写推荐语 <code>note</code> 和过期时间 <code>until</code>。</li>',
+    '    <li><code>pins</code>：把某个 URL 对应的动态在信息流中标为「置顶」并显示推荐语 <code>note</code>，可写过期时间 <code>until</code>；置顶只影响信息流展示，不参与「热点榜」排序。</li>',
     '    <li><code>hidden</code>：隐藏指定 URL 对应的整条事件（含同事件的其它来源），优先于置顶和覆盖。</li>',
     '    <li><code>overrides</code>：按字段修正标题、摘要、分类、scope、品牌、可信度、重要度等。</li>',
     '    <li><code>manual</code>：人工补录官方公告或媒体链接，字段包括 <code>id</code>、<code>url</code>、<code>title</code>、<code>sourceName</code>、<code>sourceType</code>、<code>publishedAt</code>、<code>primaryBrand</code>、<code>category</code> 等。</li>',
@@ -339,12 +354,35 @@ export function renderAndWrite({ rootDir, dataDir, distDir, config, now = new Da
       '  <div class="stat-card"><span class="stat-value" id="stat-sources">0</span><span class="stat-label">启用来源</span></div>',
       '</div>'
     ].join('\n'),
-    FOCUS_BLOCK: [
-      '<section class="focus-section" id="focus-section" hidden>',
-      '  <div class="section-head"><h2>今日焦点</h2><span class="section-note">人工置顶优先，其余按近 24 小时重要性自动补齐</span></div>',
-      '  <div class="focus-grid" id="focus-list"></div>',
-      '</section>'
-    ].join('\n'),
+    FOCUS_BLOCK: (() => {
+      const hot = site.hot;
+      return [
+        '<section class="hot-section" id="hot-section" hidden aria-labelledby="hot-title">',
+        '  <div class="hot-head">',
+        '    <div class="hot-head-main">',
+        '      <span class="hot-kicker"><span class="hot-live-dot" aria-hidden="true"></span>实时热度</span>',
+        '      <h2 id="hot-title">热点榜</h2>',
+        '      <p class="hot-subtitle">过去 ' + hot.windowHours + ' 小时，按来源讨论热度排序 · 前 ' + hot.limit + ' 名<span class="dot">·</span><span id="hot-updated"></span> 更新</p>',
+        '    </div>',
+        '    <button type="button" class="hot-how" id="hot-how-btn" aria-controls="hot-method">怎么算</button>',
+        '  </div>',
+        '  <div class="hot-featured" id="hot-featured"></div>',
+        '  <div class="hot-rest-wrap" id="hot-rest-wrap" hidden>',
+        '    <div class="hot-rest-head"><h3 id="hot-rest-title">继续看 No.04–10</h3><span>来源数 · 24 小时走势 · 热度指数</span></div>',
+        '    <ol class="hot-rest" id="hot-rest"></ol>',
+        '  </div>',
+        '  <details class="hot-method" id="hot-method">',
+        '    <summary>热度是怎么算的？<span class="hot-method-toggle">了解榜单</span></summary>',
+        '    <div class="hot-method-body">',
+        '      <p><strong>热度</strong>看的是过去 ' + hot.windowHours + ' 小时有多少家独立来源在报道同一件事：同一来源重复出现只算一次，报道越新权重越高，每过 ' + hot.halfLifeHours + ' 小时权重减半。热度指数 = 热度 × 10（四舍五入到一位小数），只用于站内排序参考。</p>',
+        '      <p><strong>趋势</strong>比较当前热度与 ' + hot.trendHours + ' 小时前的热度：变化超过 ±10% 显示上升或下降，否则为持平；此前没有足够证据时标记「新」。近 ' + hot.trendHours + ' 小时首次出现标「新」，较 ' + hot.trendHours + ' 小时前上涨超过 15% 标「上升」，近 ' + hot.trendHours + ' 小时新增来源达到 3 家且占全部来源一半以上标「发酵中」。</p>',
+        '      <p><strong>24 小时走势</strong>按每 ' + hot.sparklineStepHours + ' 小时一个点回算热度，只反映本站已收录来源，不代表全网讨论量。热度反映的是讨论热度，不代表报道质量或可信度；爆料内容请以官方发布为准。人工置顶不影响榜单排序。</p>',
+        '      <p>每期榜单取当前窗口内热度最高的前 ' + hot.limit + ' 个事件（至少 ' + hot.minSources + ' 个来源）；热度相同时最近有报道的优先。榜单在页面加载时按当时时间实时计算。</p>',
+        '    </div>',
+        '  </details>',
+        '</section>'
+      ].join('\n');
+    })(),
     TIME_FILTER_BLOCK: '<label class="select-label"><span>时间</span><select id="range-filter"></select></label>',
     DATA_SRC: escapeHtml(homeDisplay.dataSrc),
     FILTER_SRC: escapeHtml(homeDisplay.filterSrc),

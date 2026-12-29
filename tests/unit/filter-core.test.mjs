@@ -127,3 +127,134 @@ test('paginate slices results and reports hasMore', () => {
   assert.equal(all.items.length, 6);
   assert.equal(F.paginate(items, 0).items.length, 0);
 });
+
+const HOUR = 3600000;
+const isoAgo = (hours) => new Date(NOW - hours * HOUR).toISOString();
+
+function hotItem(id, evidence, over) {
+  return item({ id, title: '事件 ' + id, publishedAt: evidence && evidence[0] ? evidence[0].publishedAt : isoAgo(1), evidence, ...over });
+}
+
+function evidence(sourceId, hoursAgo, over) {
+  return { sourceId, sourceName: '来源' + sourceId, sourceType: 'media', publishedAt: isoAgo(hoursAgo), ...over };
+}
+
+test('buildHotList ranks by decayed independent-source heat and ignores pins', () => {
+  const items = [
+    hotItem('A', [evidence('s1', 1), evidence('s2', 2)]),
+    hotItem('B', [evidence('s3', 0.5)], { pinned: true, pinOrder: 0 }),
+    hotItem('C', [evidence('s4', 30)]),
+    hotItem('D', []),
+    hotItem('E', [evidence('s5', 49)])
+  ];
+  const result = F.buildHotList(items, { nowMs: NOW, limit: 10 });
+  assert.equal(result.generatedAt, new Date(NOW).toISOString());
+  assert.equal(result.windowHours, 48);
+  assert.equal(result.halfLifeHours, 24);
+  assert.equal(result.trendHours, 6);
+  assert.deepEqual(result.entries.map((e) => e.id), ['A', 'B', 'C']);
+  assert.deepEqual(result.entries.map((e) => e.rank), [1, 2, 3]);
+  const a = result.entries[0];
+  assert.equal(a.sourceCount, 2);
+  assert.equal(a.reportCount, 2);
+  assert.equal(a.trend, 'new');
+  assert.deepEqual(a.badges, ['new']);
+  assert.equal(a.trendPct, null);
+  assert.equal(a.sources[0].sourceId, 's1');
+  assert.deepEqual(a.sources.map((s) => s.publishedAt), [isoAgo(1), isoAgo(2)]);
+  assert.equal(a.sparkline.length, 13);
+  assert.equal(a.heatIndex, Math.round(a.heat * 100) / 10);
+  assert.equal(a.latestAt, isoAgo(1));
+  assert.equal(a.firstAt, isoAgo(2));
+  const c = result.entries[2];
+  assert.equal(c.trend, 'down');
+  assert.equal(c.trendPct, -15.9);
+});
+
+test('buildHotList counts each source once per window but keeps window report counts', () => {
+  const items = [
+    hotItem('S', [evidence('s1', 1), evidence('s1', 3), evidence('s1', 50)])
+  ];
+  const [entry] = F.buildHotList(items, { nowMs: NOW }).entries;
+  assert.equal(entry.sourceCount, 1);
+  assert.equal(entry.reportCount, 2);
+  assert.equal(entry.sources.length, 1);
+  assert.equal(entry.sources[0].publishedAt, isoAgo(1));
+  assert.equal(entry.heat, Math.round(Math.pow(0.5, 1 / 24) * 1000) / 1000);
+  assert.equal(entry.sparkline[entry.sparkline.length - 1], entry.heat);
+  assert.equal(entry.trend, 'up');
+  assert.ok(entry.trendPct > 100);
+});
+
+test('buildHotList trend labels and badges follow the 6-hour comparison rules', () => {
+  const items = [
+    hotItem('newTwo', [evidence('a1', 1), evidence('a2', 2)]),
+    hotItem('downTwo', [evidence('b1', 10), evidence('b2', 12)]),
+    hotItem('flatRepeat', [evidence('c1', 10), evidence('c1', 5)]),
+    hotItem('risingOne', [evidence('d1', 12), evidence('d1', 1)]),
+    hotItem('surgeThree', [evidence('e1', 1), evidence('e2', 2), evidence('e3', 4)])
+  ];
+  const byId = new Map(F.buildHotList(items, { nowMs: NOW }).entries.map((e) => [e.id, e]));
+  const newTwo = byId.get('newTwo');
+  assert.equal(newTwo.trend, 'new');
+  assert.deepEqual(newTwo.badges, ['new']);
+  const downTwo = byId.get('downTwo');
+  assert.equal(downTwo.trend, 'down');
+  assert.equal(downTwo.trendPct, -15.9);
+  assert.deepEqual(downTwo.badges, []);
+  const flat = byId.get('flatRepeat');
+  assert.equal(flat.trend, 'flat');
+  assert.ok(flat.trendPct > -10 && flat.trendPct < 10);
+  assert.equal(flat.sourceCount, 1);
+  assert.equal(flat.reportCount, 2);
+  assert.deepEqual(flat.badges, []);
+  const rising = byId.get('risingOne');
+  assert.equal(rising.trend, 'up');
+  assert.ok(rising.trendPct > 15);
+  assert.deepEqual(rising.badges, ['rising']);
+  const surge = byId.get('surgeThree');
+  assert.equal(surge.sourceCount, 3);
+  assert.equal(surge.trend, 'new');
+  assert.deepEqual(surge.badges, ['surge', 'new']);
+  assert.equal(surge.latestAt, isoAgo(1));
+  assert.equal(surge.firstAt, isoAgo(4));
+});
+
+test('buildHotList respects minSources, limit and invalid option fallbacks', () => {
+  const items = [
+    hotItem('single', [evidence('s1', 1)]),
+    hotItem('double', [evidence('s1', 1), evidence('s2', 2)]),
+    hotItem('triple', [evidence('s1', 1), evidence('s2', 2), evidence('s3', 3)])
+  ];
+  const onlyMulti = F.buildHotList(items, { nowMs: NOW, minSources: 2 });
+  assert.deepEqual(onlyMulti.entries.map((e) => e.id), ['triple', 'double']);
+  assert.equal(onlyMulti.entries[0].rank, 1);
+  const limited = F.buildHotList(items, { nowMs: NOW, limit: 2 });
+  assert.equal(limited.entries.length, 2);
+  assert.deepEqual(limited.entries.map((e) => e.rank), [1, 2]);
+  const fallback = F.buildHotList(items, { nowMs: NOW, windowHours: 0, halfLifeHours: -3, trendHours: 'x', sparklineHours: null, sparklineStepHours: 0, limit: 0, minSources: 0 });
+  assert.equal(fallback.windowHours, 48);
+  assert.equal(fallback.halfLifeHours, 24);
+  assert.equal(fallback.trendHours, 6);
+  assert.equal(fallback.limit, 10);
+  assert.equal(fallback.entries.length, 3);
+  const huge = F.buildHotList(items, { nowMs: NOW, limit: 9999 });
+  assert.equal(huge.limit, 50);
+});
+
+test('buildHotList handles ties, missing evidence and window cutoff', () => {
+  const items = [
+    hotItem('b', [evidence('s1', 1)]),
+    hotItem('a', [evidence('s1', 1)]),
+    hotItem('edgeIn', [evidence('s1', 47)]),
+    hotItem('edgeOut', [evidence('s1', 49)]),
+    hotItem('bad', [{ sourceId: '', sourceName: '', publishedAt: 'not-a-date' }, { sourceId: 'x', publishedAt: isoAgo(1), sourceName: 'X' }])
+  ];
+  const result = F.buildHotList(items, { nowMs: NOW });
+  assert.equal(result.entries.length, 4);
+  assert.deepEqual(result.entries.map((e) => e.id).slice(0, 2), ['a', 'b']);
+  const edgeIn = result.entries.find((e) => e.id === 'edgeIn');
+  assert.equal(edgeIn.heat, Math.round(Math.pow(0.5, 47 / 24) * 1000) / 1000);
+  assert.equal(result.entries.some((e) => e.id === 'edgeOut'), false);
+  assert.equal(result.entries.some((e) => e.id === 'bad'), true);
+});

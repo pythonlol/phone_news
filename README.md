@@ -9,10 +9,11 @@
 
 ## 当前状态
 
-- 最近一次真实抓取快照：约 93 条可见动态（随每次抓取增长），8 个厂商分组均有内容；realme 官方新闻中心已自动接入（保留 1 条人工补录用于较旧条目与去重兜底），中兴系（红魔）保留 1 条官方人工补录。
+- 最近一次真实抓取快照：96 条可见动态（随每次抓取增长），8 个厂商分组均有内容；realme 官方新闻中心已自动接入（保留 1 条人工补录用于较旧条目与去重兜底），中兴系（红魔）保留 1 条官方人工补录。
 - 启用的来源：12 个（7 个媒体 RSS + 5 个官网静态页/内嵌 JSON）。已接入第一批新增来源：realme 官方新闻中心（台湾）、钛媒体、快科技·业界相关。
 - 自动化：`.github/workflows/ci.yml` 负责离线测试，`.github/workflows/update.yml` 负责每 30 分钟抓取/构建/提交/GitHub Pages 部署与失败告警。
-- 部署目标：公开仓库 `pythonlol/phone_news`（`main` 分支）；GitHub Pages 上游地址为 `https://pythonlol.github.io/phone_news/`，对外访问地址为 `https://chichihehe.cc/phone_news/`（由现有 nginx 反向代理到 GitHub Pages 项目站）。
+- 首页「热点榜」：按 48 小时窗口、独立来源去重、24 小时半衰期实时计算热度（详见「热点榜怎么算」与 `config/site.json` 的 `hot` 配置），前 3 名大卡片 + No.04–10 列表，展示趋势、来源数、24 小时走势和热度指数。
+- 部署目标：公开仓库 `pythonlol/phone_news`（`main` 分支）；GitHub Actions 构建并提交 `dist/`，服务器 nginx 直接从本机 `/opt/phone-news/` 提供 `/phone_news/` 静态文件，`/opt/phone-news-src/update.sh` 每 15 分钟同步一次；GitHub Pages 项目站 `https://pythonlol.github.io/phone_news/` 保留为上游备份。对外访问地址为 `https://chichihehe.cc/phone_news/`。
 - `config/site.json` 已写入正式 `siteUrl` / `repoUrl` / `issuesUrl`，无需再配置仓库 Variables；如后续更换域名，仍可用 `SITE_URL` 等环境变量覆盖。
 
 ## 目录结构
@@ -188,7 +189,7 @@ HTML 来源的门禁：每条 HTML 来源必须有 `tests/fixtures/html/` 下的
 
 - URL 使用规范化后的 canonical URL；命中聚类内任意一条 `reports[].canonicalUrl`（即使不是代表报道）即作用于整条事件。
 - `hidden` 优先于 `pins` 与 `overrides`，并同时从页面、归档和 RSS 中移除；取消隐藏后自动条目会恢复显示（自动数据不删除被隐藏条目）。
-- `pins` 按数组顺序置顶到「今日焦点」，可选 `note` 与 `until`（过期忽略）。焦点不足 5 条时由前端按近 24 小时重要度自动补齐：重要度 + 官方/监管 + 多来源报道 + 新品/系统/财报加权。
+- `pins` 给对应动态加上「置顶」标记与推荐语，可选 `note` 与 `until`（过期忽略）；置顶只影响信息流展示，不参与「热点榜」排序，旧置顶条目仍在首页保留展示。
 - `overrides` 可按字段修正 `title/summary/primaryBrand/subBrand/category/scope/trust/product/importance`；若指定 `category` 而不指定 `scope`，自动使用该分类的 scope；两者同时指定时 scope 必须与分类一致。
 - `manual` 条目的 `id` 必填且唯一，格式 `manual-xxxx`（字母/数字/下划线/连字符）；`sourceType=official` 时 `trust` 必须为 `official`，`regulator` 同理，`media` 只能是 `media` 或 `rumor`。若手工条目的 URL 已存在于自动数据中，则人工字段覆盖自动字段并接管为代表报道，不重复展示。
 - 任一字段非法（URL、日期、枚举、scope 不一致等）都会让构建在抓取前直接失败并列出具体路径，例如 `pins[0].url: 无效或非 http(s) URL`。
@@ -207,6 +208,7 @@ HTML 来源的门禁：每条 HTML 来源必须有 `tests/fixtures/html/` 下的
 | `recentWindowDays` | 侧边栏「厂商速览」窗口，默认 7 |
 | `rssLimit` | RSS 条数上限，默认 50 |
 | `staleHours` | 数据超过多少小时未更新时显示过期横幅，默认 6 |
+| `hot.*` | 热点榜参数：`windowHours`（48）、`halfLifeHours`（24）、`trendHours`（6）、`sparklineHours`/`sparklineStepHours`（24/2）、`limit`（10）、`minSources`（1）；均为正数，非法值回退默认 |
 | `lookbackDays` / `futureToleranceHours` | 单条内容可接受的最早/最晚发布时间，默认 7 天 / 24 小时 |
 | `clusterWindowHours` / `maxReportsPerCluster` | 事件聚类时间窗与同一事件最多来源数，默认 72 小时 / 10 |
 | `rejectedRetentionDays` | `rejected.json` 记录保留天数，默认 90 |
@@ -220,7 +222,7 @@ HTML 来源的门禁：每条 HTML 来源必须有 `tests/fixtures/html/` 下的
 
 - GitHub 仓库：`pythonlol/phone_news`，公开，默认分支 `main`。
 - GitHub Pages 项目站（上游）：`https://pythonlol.github.io/phone_news/`；Pages 的 Custom domain 保持为空，**不要**把 `chichihehe.cc` 绑定到这个仓库。
-- 对外访问地址：`https://chichihehe.cc/phone_news/`，由现有 nginx 反向代理到 GitHub Pages 项目站；canonical 与 RSS 均使用对外地址。
+- 对外访问地址：`https://chichihehe.cc/phone_news/`，服务器 nginx 从本机 `/opt/phone-news/` 直接提供静态文件；canonical 与 RSS 均使用对外地址。
 
 首次上线步骤：
 
@@ -228,35 +230,34 @@ HTML 来源的门禁：每条 HTML 来源必须有 `tests/fixtures/html/` 下的
 2. 仓库 **Settings → Issues** 开启 Issues（用于纠错/下架反馈与失败告警）。
 3. 可选：**Settings → Secrets and variables → Actions → Secrets** 添加 `DASHSCOPE_API_KEY`（启用 AI 质量判定/分类/短摘要）。仓库 Variables 不再需要；仍配置 `SITE_URL` 等时会覆盖 `config/site.json`。
 4. 推送代码到 `main` 后，`更新手机资讯` 工作流会因 `push` 命中路径自动运行，也可在 Actions 页面手动 `workflow_dispatch`。
-5. 先确认 `https://pythonlol.github.io/phone_news/` 可访问，再在服务器上为 `/phone_news/` 配置 nginx 反向代理，最后验证 `https://chichihehe.cc/phone_news/` 及 `/phone_news/archive/2026-12.html`、`/phone_news/feed.xml`。
+5. 服务器上通过 `/opt/phone-news-src/update.sh` 拉取仓库压缩包同步 `dist/` 到 `/opt/phone-news/`（root crontab 每 15 分钟执行一次，日志 `/var/log/phone-news-update.log`）；随后验证 `https://chichihehe.cc/phone_news/` 及 `/phone_news/archive/2026-12.html`、`/phone_news/feed.xml`。
 
-### nginx 反向代理参考
+### nginx 静态托管与服务器同步
 
-在 `chichihehe.cc` 现有 nginx 配置中增加以下 location（与现有 `/game/` 规则保持同一风格；若现有配置使用 upstream 或公共 snippet，按现有方式接入）：
+`chichihehe.cc` 的现有 nginx 配置（`/etc/nginx/conf.d/ai-news.conf`）中，`/phone_news/` 直接由本机目录提供：
 
 ```nginx
 location = /phone_news {
     return 301 /phone_news/;
 }
 
-location /phone_news/ {
-    proxy_pass https://pythonlol.github.io/phone_news/;
-    proxy_ssl_server_name on;
-    proxy_ssl_name pythonlol.github.io;
-    proxy_set_header Host pythonlol.github.io;
-    proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-    proxy_set_header X-Forwarded-Proto $scheme;
-    proxy_redirect off;
+location ^~ /phone_news/ {
+    alias /opt/phone-news/;
+    index index.html;
 }
 ```
 
+服务器同步脚本（`/opt/phone-news-src/update.sh`，root crontab 每 15 分钟执行）：
+
+1. 下载 GitHub 仓库压缩包（`codeload.github.com` 主源，`ghproxy.net`、`gh-proxy.com` 备源）。
+2. 解压出 `dist/`，校验关键文件完整性并与当前 `/opt/phone-news/` 做哈希比对；无变化直接退出。
+3. 有变化时先复制到临时目录再原子切换，保留上一版 `/opt/phone-news.prev/`，日志写入 `/var/log/phone-news-update.log`。
+
 注意：
 
-- `proxy_pass` 末尾的 `/phone_news/` 不要省略，否则上游路径不匹配；`location = /phone_news` 负责把无斜杠地址 301 到带斜杠地址。
-- 向上游发请求时 `Host` 必须是 `pythonlol.github.io`，并启用 `proxy_ssl_server_name on`（HTTPS 上游需要 SNI）；否则 GitHub Pages 可能返回 404。
-- 只需要 `location /phone_news/` 这一段前缀代理，不需要重写页面里的资源路径（站点全部使用相对路径）。
+- 不要改回按请求反向代理 GitHub Pages：跨境访问 GitHub Pages 的 IPv6 无路由、IPv4 连接重置/超时会导致 6–20 秒延迟或失败；本机静态文件公网延迟约 0.1–0.2 秒。
 - 不要在 GitHub Pages 仓库里添加 CNAME 或填写 Custom domain；`chichihehe.cc` 的域名根继续由现有 nginx 站点管理。
-- 在服务器上执行 `nginx -t` 通过后再 reload；本机无法修改线上 nginx 配置。
+- 修改 nginx 配置后先执行 `nginx -t` 再 reload；页面全部使用相对路径，`/phone_news/` 子路径可直接访问。
 
 工作流行为：
 
@@ -282,9 +283,10 @@ location /phone_news/ {
 
 ## 页面与前端
 
-- 首页：页头（更新时间、RSS、关于、主题切换）、概览统计、今日焦点、筛选面板（厂商/范围/类型/可信度/时间/搜索）、信息流（按日分组、每页 40 条、加载更多）、侧边栏（厂商速览、来源状态、归档/反馈/免责声明）。
-- 归档：`archive/index.html` 列出所有月份；`archive/YYYY-MM.html` 复用同一信息流与筛选（无焦点区、统计与时间范围，范围强制「不限」）。
-- 关于：`about.html` 包含收录范围、厂商分组、事件类型与可信度、更新与抓取、来源列表、人工精选与纠错、版权声明。
+- 首页：页头（更新时间、RSS、关于、主题切换）、概览统计、热点榜、筛选面板（厂商/范围/类型/可信度/时间/搜索）、信息流（按日分组、每页 40 条、加载更多）、侧边栏（厂商速览、来源状态、归档/反馈/免责声明）。
+- 热点榜：前 3 名大卡片 + No.04–10 列表；每项显示排名、趋势（↑/↓/持平/新）、状态徽标（发酵中/新/上升）、品牌/类型/可信度、来源数与报道数、来源名、24 小时 SVG 走势、热度指数；「怎么算」按钮展开算法说明。算法用浏览器端加载时间以 `buildHotList` 实时计算（48 小时窗口、独立来源去重、24 小时半衰期、对比 6 小时前、至少 1 个来源、取前 10），人工置顶不参与排序。
+- 归档：`archive/index.html` 列出所有月份；`archive/YYYY-MM.html` 复用同一信息流与筛选（无热点榜、统计与时间范围，范围强制「不限」）。
+- 关于：`about.html` 包含收录范围、厂商分组、事件类型与可信度、更新与抓取、热点榜怎么算、来源列表、人工精选与纠错、版权声明。
 - 主题：暗色（默认）/ 亮色 / 护眼豆沙绿；`theme.js` 在首屏渲染前应用并持久化到 `localStorage`（键 `phone-news-theme`）。
 - 安全：CSP `default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'`；无内联脚本；页面数据通过独立 `assets/page-*.js` 脚本注入，序列化时转义 `<`、`>`、`&`、U+2028、U+2029；客户端用 DOM API + `textContent` 渲染，不把来源字段拼进 `innerHTML`；外链均带 `rel="noopener noreferrer"`；RSS 对 XML 特殊字符完整转义。
 - 交互：筛选状态同步到 URL 查询参数（`brand`、`scope`、`cat`、`trust`、`range`、`q`），刷新/分享可还原；`/` 聚焦搜索框，`Esc` 清空；中文输入法组合输入期间不触发筛选；相对时间每分钟刷新；支持 `prefers-reduced-motion`。
@@ -292,7 +294,7 @@ location /phone_news/ {
 
 ## 测试
 
-`npm test` 当前包含 63 个测试（全部离线，不访问外网）：
+`npm test` 当前包含 68 个测试（全部离线，不访问外网）：
 
 - `tests/unit/normalize.test.mjs`：URL 规范化/跳转解包/危险协议拒绝、中文与数字日期解析、HTML 清理、HTML/XML/脚本上下文转义、月份时区边界、台湾繁体转简体。
 - `tests/unit/feed-html.test.mjs`：RSS 2.0/Atom/CDATA/guid 回退/无日期/损坏 XML、5 个官网 HTML fixture（含 realme 新闻中心 `data-date` 时间戳）解析及空结果抛错。
@@ -301,8 +303,8 @@ location /phone_news/ {
 - `tests/unit/dedupe.test.mjs`：标题相似度、同事件合并条件（品牌/分类/产品/72 小时）、URL/标题/模糊匹配、来源去重、代表报道选举、来源上限。
 - `tests/unit/curation.test.mjs`：校验错误、pin/override/hidden 优先级与过期、URL 命中转载来源、manual 与自动条目合并且不重复、取消隐藏恢复。
 - `tests/unit/ai.test.mjs`：模型 JSON 提取、字段校验与强制 scope/trust、批次失败与非法输出回退、密钥与提示词注入防护提示。
-- `tests/unit/filter-core.test.mjs`：筛选状态校验、组合筛选与 AND 搜索、焦点补位、上海时区分组与相对时间、过期判断、统计、分页。
-- `tests/integration/pipeline.test.mjs`：fixture 全流程抓取/合并/过滤/渲染/RSS；重复运行无变化不写文件；人工精选跨 build 生效与恢复；非法精选抓取前失败；全失败/部分失败降级；AI 覆盖/丢弃/失败回退；恶意标题/摘要的 HTML/数据脚本/RSS 转义、归档页与关于页；realme 自动来源的 HTML 抓取、14 天回看、简体转换与人工补录去重端到端流程。
+- `tests/unit/filter-core.test.mjs`：筛选状态校验、组合筛选与 AND 搜索、旧焦点补位兼容、热点榜排序/去重/衰减/趋势与徽标/窗口边界/选项回退、上海时区分组与相对时间、过期判断、统计、分页。
+- `tests/integration/pipeline.test.mjs`：fixture 全流程抓取/合并/过滤/渲染/RSS（含首页热点榜结构、`evidence` 数据、`site.hot` 配置、归档无热点榜、关于页说明）；重复运行无变化不写文件；人工精选跨 build 生效与恢复；非法精选抓取前失败；全失败/部分失败降级；AI 覆盖/丢弃/失败回退；恶意标题/摘要的 HTML/数据脚本/RSS 转义、归档页与关于页；realme 自动来源的 HTML 抓取、14 天回看、简体转换与人工补录去重端到端流程。
 
 ## 开发约定
 

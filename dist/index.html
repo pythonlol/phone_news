@@ -51,9 +51,29 @@
   <div class="stat-card"><span class="stat-value" id="stat-sources">0</span><span class="stat-label">启用来源</span></div>
 </div>
     </section>
-    <section class="focus-section" id="focus-section" hidden>
-  <div class="section-head"><h2>今日焦点</h2><span class="section-note">人工置顶优先，其余按近 24 小时重要性自动补齐</span></div>
-  <div class="focus-grid" id="focus-list"></div>
+    <section class="hot-section" id="hot-section" hidden aria-labelledby="hot-title">
+  <div class="hot-head">
+    <div class="hot-head-main">
+      <span class="hot-kicker"><span class="hot-live-dot" aria-hidden="true"></span>实时热度</span>
+      <h2 id="hot-title">热点榜</h2>
+      <p class="hot-subtitle">过去 48 小时，按来源讨论热度排序 · 前 10 名<span class="dot">·</span><span id="hot-updated"></span> 更新</p>
+    </div>
+    <button type="button" class="hot-how" id="hot-how-btn" aria-controls="hot-method">怎么算</button>
+  </div>
+  <div class="hot-featured" id="hot-featured"></div>
+  <div class="hot-rest-wrap" id="hot-rest-wrap" hidden>
+    <div class="hot-rest-head"><h3 id="hot-rest-title">继续看 No.04–10</h3><span>来源数 · 24 小时走势 · 热度指数</span></div>
+    <ol class="hot-rest" id="hot-rest"></ol>
+  </div>
+  <details class="hot-method" id="hot-method">
+    <summary>热度是怎么算的？<span class="hot-method-toggle">了解榜单</span></summary>
+    <div class="hot-method-body">
+      <p><strong>热度</strong>看的是过去 48 小时有多少家独立来源在报道同一件事：同一来源重复出现只算一次，报道越新权重越高，每过 24 小时权重减半。热度指数 = 热度 × 10（四舍五入到一位小数），只用于站内排序参考。</p>
+      <p><strong>趋势</strong>比较当前热度与 6 小时前的热度：变化超过 ±10% 显示上升或下降，否则为持平；此前没有足够证据时标记「新」。近 6 小时首次出现标「新」，较 6 小时前上涨超过 15% 标「上升」，近 6 小时新增来源达到 3 家且占全部来源一半以上标「发酵中」。</p>
+      <p><strong>24 小时走势</strong>按每 2 小时一个点回算热度，只反映本站已收录来源，不代表全网讨论量。热度反映的是讨论热度，不代表报道质量或可信度；爆料内容请以官方发布为准。人工置顶不影响榜单排序。</p>
+      <p>每期榜单取当前窗口内热度最高的前 10 个事件（至少 1 个来源）；热度相同时最近有报道的优先。榜单在页面加载时按当时时间实时计算。</p>
+    </div>
+  </details>
 </section>
     <div class="content-layout">
       <section class="feed-column" aria-label="资讯筛选与列表">

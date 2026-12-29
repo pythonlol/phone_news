@@ -10,6 +10,15 @@
   "homeWindowDays": 30,
   "pageSize": 40,
   "recentWindowDays": 7,
+  "hot": {
+    "windowHours": 48,
+    "halfLifeHours": 24,
+    "trendHours": 6,
+    "sparklineHours": 24,
+    "sparklineStepHours": 2,
+    "limit": 10,
+    "minSources": 1
+  },
   "rssLimit": 50,
   "staleHours": 6,
   "rejectedRetentionDays": 90,

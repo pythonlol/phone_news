@@ -149,9 +149,14 @@ test('fixture pipeline: fetch, merge, filter, persist, render and feed', async (
   assert.equal(payload.pageType, 'home');
   assert.equal(payload.items.length, 12);
   assert.equal(payload.focusIds.length, 0);
+  assert.deepEqual(payload.site.hot, { windowHours: 48, halfLifeHours: 24, trendHours: 6, sparklineHours: 24, sparklineStepHours: 2, limit: 10, minSources: 1 });
   assert.equal(payload.updatedAt, FIXTURE_NOW.toISOString());
   assert.equal(payload.sourceHealth.sources.length, 3);
   const k90View = payload.items.find((i) => i.id === k90.id);
+  assert.ok(Array.isArray(k90View.evidence));
+  assert.equal(k90View.evidence.length, 2);
+  assert.deepEqual(k90View.evidence.map((e) => e.sourceId).sort(), ['fixture_media', 'fixture_media2']);
+  assert.equal(k90View.evidence.every((e) => e.sourceName && e.sourceType && e.publishedAt), true);
   assert.equal(k90View.alsoReportedBy.length, 1);
   assert.equal(k90View.alsoReportedBy[0].sourceName, '测试媒体B');
   assert.equal(k90View.url, 'https://fixture.test/a/k90');
@@ -170,7 +175,15 @@ test('fixture pipeline: fetch, merge, filter, persist, render and feed', async (
   const indexHtml = fs.readFileSync(path.join(tmp.distDir, 'index.html'), 'utf8');
   assert.match(indexHtml, /assets\/page-home\.js/);
   assert.match(indexHtml, /assets\/app\.js/);
-  assert.match(fs.readFileSync(path.join(tmp.distDir, 'archive', '2026-12.html'), 'utf8'), /\.\.\/assets\/page-2026-12\.js/);
+  assert.match(indexHtml, /id="hot-section"/);
+  assert.match(indexHtml, /id="hot-featured"/);
+  assert.match(indexHtml, /id="hot-how-btn"/);
+  assert.match(indexHtml, /id="hot-method"/);
+  assert.match(indexHtml, /热点榜/);
+  assert.ok(!indexHtml.includes('focus-section'));
+  const monthHtml = fs.readFileSync(path.join(tmp.distDir, 'archive', '2026-12.html'), 'utf8');
+  assert.match(monthHtml, /\.\.\/assets\/page-2026-12\.js/);
+  assert.ok(!monthHtml.includes('hot-section'));
   assert.ok(fs.existsSync(path.join(tmp.distDir, 'assets', 'styles.css')));
   assert.ok(fs.existsSync(path.join(tmp.distDir, 'assets', 'filter-core.js')));
   const homeJs = fs.readFileSync(path.join(tmp.distDir, 'assets', 'page-home.js'), 'utf8');
@@ -441,7 +454,10 @@ test('buildSite escapes hostile shard content in data scripts and RSS, archives 
   const about = fs.readFileSync(path.join(tmp.distDir, 'about.html'), 'utf8');
   assertNoTokens(about, 'about');
   assert.match(about, /收录范围/);
+  assert.match(about, /热点榜怎么算/);
   assert.match(about, /人工精选与纠错/);
+  assert.match(about, /不参与「热点榜」排序/);
+  assert.ok(!about.includes('今日焦点'));
 });
 
 test('realme first-batch source: HTML fetch, 14-day lookback, Simplified conversion and manual dedupe', async (t) => {

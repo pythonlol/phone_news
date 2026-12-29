@@ -140,6 +140,138 @@
     return pinned.concat(auto).slice(0, max);
   }
 
+  const HOT_DEFAULTS = {
+    windowHours: 48, halfLifeHours: 24, trendHours: 6,
+    sparklineHours: 24, sparklineStepHours: 2, limit: 10, minSources: 1
+  };
+
+  function positiveHotNumber(value, fallback) {
+    const n = Number(value);
+    return Number.isFinite(n) && n > 0 ? n : fallback;
+  }
+
+  function hotOptions(options) {
+    const opts = options || {};
+    return {
+      windowHours: positiveHotNumber(opts.windowHours, HOT_DEFAULTS.windowHours),
+      halfLifeHours: positiveHotNumber(opts.halfLifeHours, HOT_DEFAULTS.halfLifeHours),
+      trendHours: positiveHotNumber(opts.trendHours, HOT_DEFAULTS.trendHours),
+      sparklineHours: positiveHotNumber(opts.sparklineHours, HOT_DEFAULTS.sparklineHours),
+      sparklineStepHours: positiveHotNumber(opts.sparklineStepHours, HOT_DEFAULTS.sparklineStepHours),
+      limit: Math.max(1, Math.min(50, Math.floor(positiveHotNumber(opts.limit, HOT_DEFAULTS.limit)))),
+      minSources: Math.max(1, Math.floor(positiveHotNumber(opts.minSources, HOT_DEFAULTS.minSources)))
+    };
+  }
+
+  function evidenceOf(item) {
+    const raw = Array.isArray(item && item.evidence) ? item.evidence : [];
+    const out = [];
+    for (const ev of raw) {
+      if (!ev) continue;
+      const t = Date.parse(ev.publishedAt || '');
+      if (!Number.isFinite(t)) continue;
+      const key = String(ev.sourceId || ev.sourceName || '').trim();
+      if (!key) continue;
+      out.push({ sourceId: key, sourceName: ev.sourceName || key, sourceType: ev.sourceType || 'media', t });
+    }
+    return out;
+  }
+
+  /** Heat at a given moment: one vote per independent source, newest evidence in the window, halving every halfLifeHours. */
+  function heatAsOf(evidence, atMs, windowHours, halfLifeHours) {
+    const from = atMs - windowHours * HOUR;
+    const bySource = new Map();
+    const firstBySource = new Map();
+    for (const ev of evidence) {
+      if (ev.t > atMs || ev.t < from) continue;
+      const prev = bySource.get(ev.sourceId);
+      if (!prev || ev.t > prev.t) bySource.set(ev.sourceId, ev);
+      const first = firstBySource.get(ev.sourceId);
+      if (first === undefined || ev.t < first) firstBySource.set(ev.sourceId, ev.t);
+    }
+    let heat = 0;
+    for (const ev of bySource.values()) {
+      const ageHours = Math.max(0, (atMs - ev.t) / HOUR);
+      heat += Math.pow(0.5, ageHours / halfLifeHours);
+    }
+    return { heat, participants: bySource.size, bySource, firstBySource };
+  }
+
+  /**
+   * Hot-event ranking adapted for this site's source evidence:
+   * 48h window, each unique source counts once, 24h half-life decay, trend vs 6h earlier,
+   * 24h sparkline, and top N events. Manual pins do not affect the ranking.
+   */
+  function buildHotList(items, options) {
+    const opts = hotOptions(options);
+    const rawNow = options && options.nowMs != null ? Number(options.nowMs) : Date.now();
+    const nowMs = Number.isFinite(rawNow) ? rawNow : Date.now();
+    const windowFrom = nowMs - opts.windowHours * HOUR;
+    const rawEntries = [];
+    for (const item of (items || [])) {
+      const evidence = evidenceOf(item);
+      if (!evidence.length) continue;
+      const cur = heatAsOf(evidence, nowMs, opts.windowHours, opts.halfLifeHours);
+      if (cur.participants < opts.minSources) continue;
+      const prevAt = nowMs - opts.trendHours * HOUR;
+      const prev = heatAsOf(evidence, prevAt, opts.windowHours, opts.halfLifeHours);
+      let trend = 'flat';
+      let trendPct = null;
+      if (prev.participants === 0 || prev.heat <= 0) {
+        trend = 'new';
+      } else {
+        trendPct = Math.round(((cur.heat - prev.heat) / prev.heat) * 1000) / 10;
+        trend = trendPct > 10 ? 'up' : (trendPct < -10 ? 'down' : 'flat');
+      }
+      const currentEvidence = [...cur.bySource.values()].sort((a, b) => b.t - a.t);
+      const windowReports = evidence.filter((ev) => ev.t <= nowMs && ev.t >= windowFrom);
+      const firstTimes = [...cur.firstBySource.values()];
+      const firstEverAt = Math.min(...evidence.filter((ev) => ev.t <= nowMs).map((ev) => ev.t));
+      const firstAt = Number.isFinite(firstEverAt) ? firstEverAt : Math.min(...firstTimes);
+      const latestAt = windowReports.length ? Math.max(...windowReports.map((ev) => ev.t)) : currentEvidence[0].t;
+      const recentWindowStart = nowMs - opts.trendHours * HOUR;
+      const recentSources = firstTimes.filter((t) => t > recentWindowStart).length;
+      const isNew = (nowMs - firstAt) < opts.trendHours * HOUR;
+      const surge = recentSources >= 3 && (recentSources / cur.participants) >= 0.5;
+      const badges = [];
+      if (surge) badges.push('surge');
+      if (isNew) badges.push('new');
+      if (!surge && trendPct !== null && trendPct > 15) badges.push('rising');
+      const step = opts.sparklineStepHours;
+      const pointCount = Math.max(2, Math.floor(opts.sparklineHours / step) + 1);
+      const sparkline = [];
+      for (let i = pointCount - 1; i >= 0; i--) {
+        const at = nowMs - i * step * HOUR;
+        sparkline.push(Math.round(heatAsOf(evidence, at, opts.windowHours, opts.halfLifeHours).heat * 1000) / 1000);
+      }
+      rawEntries.push({
+        id: item.id,
+        heat: Math.round(cur.heat * 1000) / 1000,
+        heatIndex: Math.round(cur.heat * 100) / 10,
+        trend,
+        trendPct,
+        badges,
+        sourceCount: cur.participants,
+        reportCount: windowReports.length,
+        officialCount: currentEvidence.filter((ev) => ev.sourceType === 'official' || ev.sourceType === 'regulator').length,
+        sources: currentEvidence.map((ev) => ({ sourceId: ev.sourceId, sourceName: ev.sourceName, sourceType: ev.sourceType, publishedAt: new Date(ev.t).toISOString() })),
+        latestAt: new Date(latestAt).toISOString(),
+        firstAt: new Date(firstAt).toISOString(),
+        sparkline
+      });
+    }
+    rawEntries.sort((a, b) => b.heat - a.heat || Date.parse(b.latestAt) - Date.parse(a.latestAt) || String(a.id).localeCompare(String(b.id)));
+    const entries = rawEntries.slice(0, opts.limit).map((entry, index) => ({ ...entry, rank: index + 1 }));
+    return {
+      generatedAt: new Date(nowMs).toISOString(),
+      windowHours: opts.windowHours,
+      halfLifeHours: opts.halfLifeHours,
+      trendHours: opts.trendHours,
+      limit: opts.limit,
+      entries
+    };
+  }
+
   function groupByDay(items, options) {
     const opts = options || {};
     const timeZone = opts.timeZone || 'Asia/Shanghai';
@@ -231,6 +363,7 @@
     formatRelative,
     isStale,
     computeStats,
-    paginate
+    paginate,
+    buildHotList
   };
 });

@@ -32,6 +32,14 @@ export function loadConfigs(rootDir, options = {}) {
   site.homeWindowDays = Number(site.homeWindowDays) || 30;
   site.pageSize = Number(site.pageSize) || 40;
   site.recentWindowDays = Number(site.recentWindowDays) || 7;
+  site.hot = {
+    windowHours: 48, halfLifeHours: 24, trendHours: 6, sparklineHours: 24, sparklineStepHours: 2,
+    limit: 10, minSources: 1, ...(site.hot || {})
+  };
+  for (const key of Object.keys(site.hot)) {
+    const n = Number(site.hot[key]);
+    if (Number.isFinite(n) && n > 0) site.hot[key] = n;
+  }
   site.rssLimit = Number(site.rssLimit) || 50;
   site.staleHours = Number(site.staleHours) || 6;
   site.rejectedRetentionDays = Number(site.rejectedRetentionDays) || 90;

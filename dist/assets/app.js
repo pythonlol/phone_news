@@ -247,18 +247,268 @@
     return article;
   }
 
-  function renderFocus() {
-    var section = byId('focus-section');
-    var listEl = byId('focus-list');
-    if (!section || !listEl || isArchive) return;
-    var focusItems = (payload.focusIds || []).map(function (id) { return itemById.get(id); }).filter(Boolean);
-    if (!focusItems.length) focusItems = F.pickFocus(items, { nowMs: Date.now(), max: 5 });
-    listEl.textContent = '';
-    if (!focusItems.length) { section.hidden = true; return; }
+  var SVG_NS = 'http://www.w3.org/2000/svg';
+  var HOT_BADGES = { surge: '发酵中', new: '新', rising: '上升' };
+
+  function formatHotUpdated(iso) {
+    var d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return '';
+    try {
+      return new Intl.DateTimeFormat('zh-CN', { timeZone: timeZone, month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', hour12: false }).format(d);
+    } catch (e) {
+      return d.toLocaleString('zh-CN');
+    }
+  }
+
+  function trendInfo(entry) {
+    if (entry.trend === 'up') return { cls: 'hot-trend--up', text: '↑ ' + Math.abs(Math.round(entry.trendPct || 0)) + '%', title: '较 ' + (site.hot && site.hot.trendHours || 6) + ' 小时前上升' };
+    if (entry.trend === 'down') return { cls: 'hot-trend--down', text: '↓ ' + Math.abs(Math.round(entry.trendPct || 0)) + '%', title: '较 ' + (site.hot && site.hot.trendHours || 6) + ' 小时前下降' };
+    if (entry.trend === 'new') return { cls: 'hot-trend--new', text: '新', title: '最近 ' + (site.hot && site.hot.trendHours || 6) + ' 小时内首次出现' };
+    return { cls: 'hot-trend--flat', text: '持平', title: '较 ' + (site.hot && site.hot.trendHours || 6) + ' 小时前基本持平' };
+  }
+
+  function formatHeat(value) {
+    var n = Number(value) || 0;
+    return Math.abs(n - Math.round(n)) < 0.05 ? String(Math.round(n)) : n.toFixed(1);
+  }
+
+  function makeTrendPill(entry) {
+    var info = trendInfo(entry);
+    var pill = document.createElement('span');
+    pill.className = 'hot-trend ' + info.cls;
+    pill.title = info.title;
+    pill.textContent = info.text;
+    return pill;
+  }
+
+  function makeStatusBadges(entry) {
+    var wrap = document.createElement('span');
+    wrap.className = 'hot-status-badges';
+    (entry.badges || []).forEach(function (b) {
+      if (b === 'new' && entry.trend === 'new') return;
+      var label = HOT_BADGES[b];
+      if (!label) return;
+      var span = document.createElement('span');
+      span.className = 'hot-badge hot-badge--' + b;
+      span.textContent = label;
+      wrap.appendChild(span);
+    });
+    return wrap;
+  }
+
+  function makeSourceSummary(entry) {
+    var names = (entry.sources || []).map(function (s) { return s.sourceName; }).filter(Boolean);
+    var uniq = [];
+    names.forEach(function (n) { if (uniq.indexOf(n) < 0) uniq.push(n); });
+    if (!uniq.length) return '未知来源';
+    return uniq.slice(0, 3).join('、') + (uniq.length > 3 ? ' 等 ' + uniq.length + ' 个来源' : '');
+  }
+
+  function renderSparkline(values) {
+    var svg = document.createElementNS(SVG_NS, 'svg');
+    svg.setAttribute('class', 'hot-spark');
+    svg.setAttribute('viewBox', '0 0 100 32');
+    svg.setAttribute('preserveAspectRatio', 'none');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', '近 24 小时热度走势');
+    var vals = Array.isArray(values) && values.length ? values : [0, 0];
+    var min = Math.min.apply(null, vals);
+    var max = Math.max.apply(null, vals);
+    var span = max - min;
+    var n = vals.length;
+    var pts = vals.map(function (v, i) {
+      var x = n <= 1 ? 0 : (i / (n - 1)) * 100;
+      var y = span < 1e-9 ? 16 : 27 - ((v - min) / span) * 22;
+      return x.toFixed(2) + ',' + y.toFixed(2);
+    });
+    var area = document.createElementNS(SVG_NS, 'path');
+    area.setAttribute('class', 'hot-spark-area');
+    area.setAttribute('d', 'M0,32 L' + pts.join(' L') + ' L100,32 Z');
+    var line = document.createElementNS(SVG_NS, 'polyline');
+    line.setAttribute('class', 'hot-spark-line');
+    line.setAttribute('points', pts.join(' '));
+    svg.appendChild(area);
+    svg.appendChild(line);
+    return svg;
+  }
+
+  function renderHotCard(entry, item) {
+    var article = document.createElement('article');
+    article.className = 'hot-card hot-card--top';
+    article.dataset.id = item.id;
+    article.dataset.rank = String(entry.rank);
+
+    var top = document.createElement('div');
+    top.className = 'hot-card-top';
+    var rank = document.createElement('span');
+    rank.className = 'hot-rank hot-rank--' + entry.rank;
+    rank.textContent = 'NO.' + String(entry.rank).padStart(2, '0');
+    top.appendChild(rank);
+    top.appendChild(makeStatusBadges(entry));
+    top.appendChild(makeTrendPill(entry));
+    article.appendChild(top);
+
+    var badges = document.createElement('div');
+    badges.className = 'hot-card-badges';
+    var brand = brandById.get(item.primaryBrand);
+    badges.appendChild(makeBadge(brand ? brand.name : item.primaryBrand, 'badge--brand'));
+    if (item.subBrand && (!brand || item.subBrand !== brand.name)) badges.appendChild(makeBadge(item.subBrand, 'badge--sub'));
+    var cat = categoryById.get(item.category);
+    badges.appendChild(makeBadge(cat ? cat.label : item.category, 'badge--cat'));
+    badges.appendChild(makeBadge(trustLabels[item.trust] || item.trust, 'badge--trust trust--' + (item.trust || 'media')));
+    article.appendChild(badges);
+
+    var title = document.createElement('h3');
+    title.className = 'hot-card-title';
+    var link = document.createElement('a');
+    var href = safeHref(item.url);
+    if (href) { link.href = href; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
+    link.textContent = item.title || '（无标题）';
+    title.appendChild(link);
+    article.appendChild(title);
+
+    if (item.summary) {
+      var summary = document.createElement('p');
+      summary.className = 'hot-card-summary';
+      summary.textContent = item.summary;
+      article.appendChild(summary);
+    }
+
+    var meta = document.createElement('p');
+    meta.className = 'hot-card-meta';
+    var count = document.createElement('span');
+    count.textContent = entry.sourceCount + ' 个来源 · ' + entry.reportCount + ' 篇报道';
+    meta.appendChild(count);
+    meta.appendChild(document.createTextNode(' · 最新 '));
+    var time = document.createElement('time');
+    time.className = 'rel-time';
+    time.dateTime = entry.latestAt;
+    time.dataset.iso = entry.latestAt;
+    time.title = formatAbsolute(entry.latestAt);
+    time.textContent = F.formatRelative(entry.latestAt, Date.now(), timeZone);
+    meta.appendChild(time);
+    article.appendChild(meta);
+
+    var sources = document.createElement('p');
+    sources.className = 'hot-sources';
+    sources.textContent = makeSourceSummary(entry);
+    article.appendChild(sources);
+
+    var foot = document.createElement('div');
+    foot.className = 'hot-card-foot';
+    foot.appendChild(renderSparkline(entry.sparkline));
+    var heat = document.createElement('div');
+    heat.className = 'hot-heat';
+    var heatValue = document.createElement('strong');
+    heatValue.textContent = formatHeat(entry.heatIndex);
+    var heatLabel = document.createElement('span');
+    heatLabel.textContent = '热度指数';
+    heat.appendChild(heatValue);
+    heat.appendChild(heatLabel);
+    foot.appendChild(heat);
+    article.appendChild(foot);
+    return article;
+  }
+
+  function renderHotRow(entry, item) {
+    var li = document.createElement('li');
+    li.className = 'hot-row';
+    li.dataset.id = item.id;
+    li.dataset.rank = String(entry.rank);
+
+    var rank = document.createElement('span');
+    rank.className = 'hot-row-rank';
+    rank.textContent = String(entry.rank).padStart(2, '0');
+    li.appendChild(rank);
+
+    var main = document.createElement('div');
+    main.className = 'hot-row-main';
+    var titleLine = document.createElement('div');
+    titleLine.className = 'hot-row-title-line';
+    var title = document.createElement('h3');
+    title.className = 'hot-row-title';
+    var link = document.createElement('a');
+    var href = safeHref(item.url);
+    if (href) { link.href = href; link.target = '_blank'; link.rel = 'noopener noreferrer'; }
+    link.textContent = item.title || '（无标题）';
+    title.appendChild(link);
+    titleLine.appendChild(title);
+    titleLine.appendChild(makeStatusBadges(entry));
+    main.appendChild(titleLine);
+
+    var meta = document.createElement('div');
+    meta.className = 'hot-row-meta';
+    var brand = brandById.get(item.primaryBrand);
+    var cat = categoryById.get(item.category);
+    meta.appendChild(makeBadge(brand ? brand.name : item.primaryBrand, 'badge--brand'));
+    if (cat) meta.appendChild(makeBadge(cat.label, 'badge--cat'));
+    meta.appendChild(makeBadge(trustLabels[item.trust] || item.trust, 'badge--trust trust--' + (item.trust || 'media')));
+    var counts = document.createElement('span');
+    counts.className = 'hot-row-counts';
+    counts.textContent = entry.sourceCount + ' 个来源 · ' + entry.reportCount + ' 篇报道';
+    meta.appendChild(counts);
+    var src = document.createElement('span');
+    src.className = 'hot-row-sources';
+    src.textContent = makeSourceSummary(entry);
+    meta.appendChild(src);
+    main.appendChild(meta);
+    li.appendChild(main);
+
+    var side = document.createElement('div');
+    side.className = 'hot-row-side';
+    side.appendChild(makeTrendPill(entry));
+    side.appendChild(renderSparkline(entry.sparkline));
+    var heat = document.createElement('div');
+    heat.className = 'hot-heat hot-heat--row';
+    var heatValue = document.createElement('strong');
+    heatValue.textContent = formatHeat(entry.heatIndex);
+    var heatLabel = document.createElement('span');
+    heatLabel.textContent = '热度指数';
+    heat.appendChild(heatValue);
+    heat.appendChild(heatLabel);
+    side.appendChild(heat);
+    li.appendChild(side);
+    return li;
+  }
+
+  function renderHot() {
+    var section = byId('hot-section');
+    if (!section || isArchive) return;
+    var featured = byId('hot-featured');
+    var restWrap = byId('hot-rest-wrap');
+    var rest = byId('hot-rest');
+    if (!featured || !rest) return;
+    var hotCfg = (site && site.hot) || {};
+    var result = F.buildHotList(items, Object.assign({ nowMs: Date.now() }, hotCfg));
+    var entries = result.entries || [];
+    if (!entries.length) { section.hidden = true; return; }
     section.hidden = false;
-    var frag = document.createDocumentFragment();
-    focusItems.forEach(function (item) { frag.appendChild(renderCard(item, true)); });
-    listEl.appendChild(frag);
+    var updated = byId('hot-updated');
+    if (updated) updated.textContent = formatHotUpdated(payload.updatedAt || result.generatedAt) || '刚刚';
+
+    featured.textContent = '';
+    var topFrag = document.createDocumentFragment();
+    entries.slice(0, 3).forEach(function (entry) {
+      var item = itemById.get(entry.id);
+      if (item) topFrag.appendChild(renderHotCard(entry, item));
+    });
+    featured.appendChild(topFrag);
+
+    var restEntries = entries.slice(3);
+    rest.textContent = '';
+    if (!restEntries.length) {
+      if (restWrap) restWrap.hidden = true;
+    } else {
+      if (restWrap) restWrap.hidden = false;
+      var restTitle = byId('hot-rest-title');
+      if (restTitle) restTitle.textContent = '继续看 No.04–' + String(entries.length).padStart(2, '0');
+      var restFrag = document.createDocumentFragment();
+      restEntries.forEach(function (entry) {
+        var item = itemById.get(entry.id);
+        if (item) restFrag.appendChild(renderHotRow(entry, item));
+      });
+      rest.appendChild(restFrag);
+    }
   }
 
   function renderFeed(pageItems) {
@@ -509,6 +759,13 @@
     var btn = ev.target && ev.target.closest ? ev.target.closest('[data-overview-brand]') : null;
     if (btn) setBrand(btn.dataset.overviewBrand, true);
   });
+  var hotHow = byId('hot-how-btn');
+  if (hotHow) hotHow.addEventListener('click', function () {
+    var method = byId('hot-method');
+    if (!method) return;
+    method.open = true;
+    if (method.scrollIntoView) method.scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth', block: 'nearest' });
+  });
   document.addEventListener('keydown', function (ev) {
     var target = ev.target || {};
     var tag = String(target.tagName || '').toLowerCase();
@@ -528,7 +785,7 @@
     }
   });
 
-  renderFocus();
+  renderHot();
   renderSourceHealth();
   updateHeaderAndStale();
   renderStats();

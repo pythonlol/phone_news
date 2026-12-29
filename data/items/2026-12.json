@@ -3106,6 +3106,105 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "09790d977f73",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "华为nova 17外观揭晓！四款配色亮相：全新幻彩渐变色吸睛",
+      "summary": "快科技12月29日消息，今日，华为正式公布nova 17外观设计，新机提供幻彩蓝、幻彩粉、幻彩白、幻夜黑四款配色。其中，全新幻彩蓝、幻彩粉采用撞色渐变设计，搭配流光风羽纹理工艺，在不同光线和角度下呈现出丰富的色彩层次，辨识度十足。 外观设计上，…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176656.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176656.htm",
+          "title": "华为nova 17外观揭晓！四款配色亮相：全新幻彩渐变色吸睛",
+          "publishedAt": "2026-12-29T01:25:34.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176656.htm",
+      "publishedAt": "2026-12-29T01:25:34.000Z",
+      "firstSeenAt": "2026-12-29T01:37:07.986Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "083c7ea923ae",
+      "primaryBrand": "huawei",
+      "subBrand": "麒麟",
+      "relatedBrands": [],
+      "title": "5GHz麒麟不是说说！华为应对美国限制新专利曝光：不靠EUV也能造1.4nm芯片",
+      "summary": "快科技12月29日消息，据Tom's Hardware等外媒报道，半导体分析师Frederick Chen对华为专利 CN119301758A 进行了解读。该专利于2022年6月8日提交、2025年1月10日公开，涉及芯片金属互连制造方法，提出在深紫外光刻（DUV）条件下形成更…",
+      "product": "",
+      "category": "patent",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176655.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176655.htm",
+          "title": "5GHz麒麟不是说说！华为应对美国限制新专利曝光：不靠EUV也能造1.4nm芯片",
+          "publishedAt": "2026-12-29T01:25:00.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176655.htm",
+      "publishedAt": "2026-12-29T01:25:00.000Z",
+      "firstSeenAt": "2026-12-29T01:37:07.986Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "3661a9a092db",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "华为 nova 17 手机四款配色揭晓：纯色、渐变都有，主打“肆意出彩”",
+      "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，华为终端通过官微预热视频公布了 nova 17 手机的四款配色。除了全黑外，新机还有三款渐变配色，组合预计为白 + 浅粉，以及独特纹样加持的上金下蓝和上绿下红。官方的宣传语为“肆意出彩”。据IT之家了解，新机已定档 202…",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/048/848.htm",
+          "canonicalUrl": "https://www.ithome.com/1/048/848.htm",
+          "title": "华为 nova 17 手机四款配色揭晓：纯色、渐变都有，主打“肆意出彩”",
+          "publishedAt": "2026-12-29T01:22:14.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/048/848.htm",
+      "publishedAt": "2026-12-29T01:22:14.000Z",
+      "firstSeenAt": "2026-12-29T01:37:07.986Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

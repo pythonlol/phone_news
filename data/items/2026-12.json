@@ -5117,6 +5117,326 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "8eea4b002ba2",
+      "primaryBrand": "huawei",
+      "subBrand": "Mate",
+      "relatedBrands": [],
+      "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能",
+      "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，Mate XT 非凡大师初代三折叠手机开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级。据介绍，新版本桌面新增 AI 快捷栏，同时带来了智感畅行模式、待机屏保、三分屏窗口等功能。▲ IT之家开箱：华为 Mat…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/057.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/057.htm",
+          "title": "华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能",
+          "publishedAt": "2026-12-30T15:36:55.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/057.htm",
+      "publishedAt": "2026-12-30T15:36:55.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "278947db09ea",
+      "primaryBrand": "honor",
+      "subBrand": "荣耀",
+      "relatedBrands": [],
+      "title": "中国互联网金融协会通报 11 款应用违反订单和收银页面管理相关规定，网易严选、转转、荣耀商城等在列",
+      "summary": "IT之家 12 月 30 日消息，中国互联网金融协会今日发布金融产品网络营销违规活动自律通报（第 3 期），通报截至 12 月 27 日 11 款应用程序违反订单和收银页面管理相关规定情况，涉及网易严选、海尔商城、转转、荣耀商城、当当、华住会 App。从违规事实看，多数 App…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/051.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/051.htm",
+          "title": "中国互联网金融协会通报 11 款应用违反订单和收银页面管理相关规定，网易严选、转转、荣耀商城等在列",
+          "publishedAt": "2026-12-30T14:43:05.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/051.htm",
+      "publishedAt": "2026-12-30T14:43:05.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "ac08ca2254bd",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [
+        "oppo",
+        "huawei"
+      ],
+      "title": "vivo X500 Pro Max DXO影像成绩公布：170分！并列全球第五",
+      "summary": "快科技12月30日消息，今日，知名影像评测机构DXOMARK正式公布了vivo X500 Pro Max的影像测试成绩。该机综合得分为170分，与OPPO Find X9 Ultra、vivo X300 Ultra并列全球第五，其中拍照得分171分，视频得分169分。目前，华为…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177151.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177151.htm",
+          "title": "vivo X500 Pro Max DXO影像成绩公布：170分！并列全球第五",
+          "publishedAt": "2026-12-30T14:37:54.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177151.htm",
+      "publishedAt": "2026-12-30T14:37:54.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "c5984846d487",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布",
+      "summary": "IT之家 12 月 30 日消息，华为 nova 17 系列及全场景新品发布会已定档 2027 年 1 月 5 日 14:30 举行。华为官方昨日也公布了 nova 17 标准版的外观。IT之家注意到，目前 nova 17 标…",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/048.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/048.htm",
+          "title": "华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布",
+          "publishedAt": "2026-12-30T14:24:30.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/048.htm",
+      "publishedAt": "2026-12-30T14:24:30.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "b46902ef8fe5",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "华为nova 17 Air超能版外观出炉：横置相机模组 神似iPhone Air",
+      "summary": "快科技12月30日消息，博主体验more晒出了华为nova 17超能版的真机谍照，新品的外观设计正式浮出水面。如图所示，华为nova 17超能版采用横置跑道型相机DECO，整体造型与苹果iPhone Air接近，提供红色、白色和蓝色三款配色。",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177148.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177148.htm",
+          "title": "华为nova 17 Air超能版外观出炉：横置相机模组 神似iPhone Air",
+          "publishedAt": "2026-12-30T13:56:01.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177148.htm",
+      "publishedAt": "2026-12-30T13:56:01.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "0d5bb38dade8",
+      "primaryBrand": "xiaomi",
+      "subBrand": "米家",
+      "relatedBrands": [],
+      "title": "不用折腾 Home Assistant：飞牛 NAS 新支持小米米家设备接入苹果家庭，实现 iPhone 原生控制",
+      "summary": "IT之家 12 月 30 日消息，飞牛 fnOS 官方宣布，飞牛应用生态开发者最新为飞牛 NAS 开发了“家联 HomeLink ”应用，不用折腾 Home Assistant，可以将受支持的米家智能设备接入苹果家庭。在完成设置后，用户就能在 iPhone 的家庭 App 中查…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/033.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/033.htm",
+          "title": "不用折腾 Home Assistant：飞牛 NAS 新支持小米米家设备接入苹果家庭，实现 iPhone 原生控制",
+          "publishedAt": "2026-12-30T13:45:44.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/033.htm",
+      "publishedAt": "2026-12-30T13:45:44.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "633a4e366c3f",
+      "primaryBrand": "honor",
+      "subBrand": "畅玩",
+      "relatedBrands": [],
+      "title": "荣耀畅玩 90 Pro 手机上架：第四代骁龙 4、电池 8300mAh，2599 元起",
+      "summary": "IT之家 12 月 30 日消息，荣耀畅玩 90 Pro 手机现已上架荣耀商城，目前显示为“到货通知”，6GB+256GB 版本售价 2599 元，8GB+256GB 版本售价 2899 元。这款手机搭载",
+      "product": "",
+      "category": "sale",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/022.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/022.htm",
+          "title": "荣耀畅玩 90 Pro 手机上架：第四代骁龙 4、电池 8300mAh，2599 元起",
+          "publishedAt": "2026-12-30T12:58:36.000Z"
+        },
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177145.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177145.htm",
+          "title": "荣耀畅玩90 Pro上架：8300mAh电池+满级防水 2599元起",
+          "publishedAt": "2026-12-30T13:16:01.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/022.htm",
+      "publishedAt": "2026-12-30T12:58:36.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "3ada5e09a7a6",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "华为 HarmonyOS 7 鸿蒙平板键鼠共享升级：打通与手机协同，支持跨端拖拽内容、键盘跨设备输入",
+      "summary": "IT之家 12 月 30 日消息，华为官方今日宣布，在 HarmonyOS 7 系统上，鸿蒙平板的键鼠共享功能迎来大版本升级，打通了平板与手机之间的协同链路，光标可以在两台设备之间自由穿越，支持跨端拖拽内容、键盘跨设备输入等。▲ 图源：华为官网 | 鸿蒙平板键鼠共享前置条件<…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/021.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/021.htm",
+          "title": "华为 HarmonyOS 7 鸿蒙平板键鼠共享升级：打通与手机协同，支持跨端拖拽内容、键盘跨设备输入",
+          "publishedAt": "2026-12-30T12:57:55.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/021.htm",
+      "publishedAt": "2026-12-30T12:57:55.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "2450166f0b36",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "鸿蒙终端破亿，电商营销有了一个「系统级」变量",
+      "summary": "货架之外，找成交增量。",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "leikeji",
+          "sourceName": "雷科技",
+          "sourceType": "media",
+          "publisher": "leikeji",
+          "tier": 1,
+          "url": "https://www.leikeji.com/article/81468",
+          "canonicalUrl": "https://www.leikeji.com/article/81468",
+          "title": "鸿蒙终端破亿，电商营销有了一个「系统级」变量",
+          "publishedAt": "2026-12-30T11:52:38.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.leikeji.com/article/81468",
+      "publishedAt": "2026-12-30T11:52:38.000Z",
+      "firstSeenAt": "2026-12-30T19:47:32.681Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

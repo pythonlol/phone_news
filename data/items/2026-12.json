@@ -4263,6 +4263,312 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "825dbc37414c",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇",
+      "summary": "IT之家 12 月 30 日消息，今天（30 日）上午，华为轮值董事长徐直军发表 2027 年新年致辞，主题为“战略聚焦，激发活力，全力以赴抓住时代机遇”。IT之家附致辞全文如下：迎难而上，再启新程。经过全体员工八年的艰苦努力，在客户、伙伴的支持下，我们迈上了新的台阶：2026…",
+      "product": "",
+      "category": "strategy",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/574.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/574.htm",
+          "title": "华为新年致辞：战略聚焦，激发活力，全力以赴抓住时代机遇",
+          "publishedAt": "2026-12-30T03:25:21.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/574.htm",
+      "publishedAt": "2026-12-30T03:25:21.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "110533f92d3a",
+      "primaryBrand": "xiaomi",
+      "subBrand": "REDMI",
+      "relatedBrands": [],
+      "title": "某厂子系阔直板曝光：测试 6.3 英寸-6.4 英寸左右阔屏，预计为小米 REDMI 旗下",
+      "summary": "IT之家 12 月 30 日消息，微博博主 @数码闲聊站 今日发文，曝光某厂子系第一台阔直板机型。该机目前的早期测试方案为 6.3 英寸-6.4 英寸左右阔屏，屏幕比例 16:9，争取四等边设计，主打大电池、性能。",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/570.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/570.htm",
+          "title": "某厂子系阔直板曝光：测试 6.3 英寸-6.4 英寸左右阔屏，预计为小米 REDMI 旗下",
+          "publishedAt": "2026-12-30T03:15:03.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/570.htm",
+      "publishedAt": "2026-12-30T03:15:03.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "9b202dbe03bc",
+      "primaryBrand": "xiaomi",
+      "subBrand": "米家",
+      "relatedBrands": [],
+      "title": "小米米家智能净烟机 3 今晚开售：支持燃气浓度监测，国补到手价 2249.1 元",
+      "summary": "IT之家 12 月 30 日消息，小米米家智能净烟机 3 将于今天（30 日）晚间 20 时正式开售，建议零售价 3299 元，新品到手价 2499 元，叠加国补后到手价不高于 2249.1 元。",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/499.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/499.htm",
+          "title": "小米米家智能净烟机 3 今晚开售：支持燃气浓度监测，国补到手价 2249.1 元",
+          "publishedAt": "2026-12-30T02:36:48.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/499.htm",
+      "publishedAt": "2026-12-30T02:36:48.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "cfaeb7b46a0c",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "华为：搭载鸿蒙系统手机、平板及电脑超1亿台 韬定律提供支撑",
+      "summary": "快科技12月30日消息，华为轮值董事长徐直军今天表示，2026年销售收入预计超过1万亿元人民币，创历史新高。徐直军还指出，鸿蒙手机及平板/PC设备数超过1亿台，跨越生态发展的规模临界点；基于六年实践探索，我们总结出芯片设计“韬定律”，为产品竞争力提供支撑，也为产业演进提供了新的…",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1176/1176945.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176945.htm",
+          "title": "华为：搭载鸿蒙系统手机、平板及电脑超1亿台 韬定律提供支撑",
+          "publishedAt": "2026-12-30T02:33:37.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176945.htm",
+      "publishedAt": "2026-12-30T02:33:37.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "252a77124cca",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "徐直军发布2027年新年致辞：客户没有义务为华为的生存和发展买单",
+      "summary": "快科技12月30日消息，今日，华为轮值董事长徐直军发布题为《战略聚焦，激发活力，全力以赴抓住时代机遇》的2027年新年致辞。徐直军透露，经过全体员工八年的艰苦努力，在客户及合作伙伴的支持下，华为2026年销售收入预计超过1万亿元人民币，创历史新高。 在谈及华为未来发展时，徐直军…",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_industry",
+          "sourceName": "快科技·业界相关",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1176/1176942.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176942.htm",
+          "title": "徐直军发布2027年新年致辞：客户没有义务为华为的生存和发展买单",
+          "publishedAt": "2026-12-30T02:23:02.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176942.htm",
+      "publishedAt": "2026-12-30T02:23:02.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "30c0e17158f5",
+      "primaryBrand": "honor",
+      "subBrand": "荣耀",
+      "relatedBrands": [],
+      "title": "荣耀平板 X10 Note 开售：7.5 英寸屏、9000mAh 电池加持，国补到手 1614.15 元起",
+      "summary": "IT之家 12 月 30 日消息，荣耀平板 X10 Note 于今天（30 日）上午正式开售，新品国补到手价 1614.15 元起，官方将其定位为“小平板，更是大手机”。6GB RAM + 128GB 存储空间：1899 元（国补到手价 1614.15 元）6GB RAM+25…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/482.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/482.htm",
+          "title": "荣耀平板 X10 Note 开售：7.5 英寸屏、9000mAh 电池加持，国补到手 1614.15 元起",
+          "publishedAt": "2026-12-30T02:19:21.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/482.htm",
+      "publishedAt": "2026-12-30T02:19:21.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "2a0ab4cd9d1c",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "华为宣布：预计2026年销售收入将突破1万亿元人民币 创历史新高",
+      "summary": "快科技12月30日消息，华为轮值董事长徐直军今天表示，2026年销售收入预计超过1万亿元人民币，创历史新高。按照徐直军的说法，公司通过战略聚焦，实现稳健经营，业务发展态势良好。我们助力运营商建成60万个5G-A站点，为1.8亿用户带来极速体验；昇腾950系列产品开始规模服务互联…",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_industry",
+          "sourceName": "快科技·业界相关",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1176/1176940.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1176/1176940.htm",
+          "title": "华为宣布：预计2026年销售收入将突破1万亿元人民币 创历史新高",
+          "publishedAt": "2026-12-30T02:19:05.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1176/1176940.htm",
+      "publishedAt": "2026-12-30T02:19:05.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "a69a03d2cf98",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "vivo 预告新机 Y700 Pro Max：第二代半固态电池技术、6 年持久流畅",
+      "summary": "IT之家 12 月 30 日消息，今天（30 日）上午，vivo 官微宣布，旗下将于明年 1 月 5 日发布的新机 ——vivo Y700 Pro Max“耐用科技旗舰”，将有 5 大耐用科技加持：超耐摔微晶玻璃，耐用安心；还有第二代半固态电池技术、行业首创信号雷达图，实用好用…",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/466.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/466.htm",
+          "title": "vivo 预告新机 Y700 Pro Max：第二代半固态电池技术、6 年持久流畅",
+          "publishedAt": "2026-12-30T01:17:46.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/466.htm",
+      "publishedAt": "2026-12-30T01:17:46.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "b6bddcf494e9",
+      "primaryBrand": "zte",
+      "subBrand": "中兴",
+      "relatedBrands": [],
+      "title": "新年致辞 | 中兴通讯董事长方榕：聚势而上，强基提质，勇攀智能时代新高峰",
+      "summary": "",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "official",
+      "importance": 4,
+      "reports": [
+        {
+          "sourceId": "zte_news",
+          "sourceName": "中兴通讯·热点新闻",
+          "sourceType": "official",
+          "publisher": "zte_news",
+          "tier": 1,
+          "url": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/china/about/news/20261229C1.html",
+          "canonicalUrl": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/china/about/news/20261229C1.html",
+          "title": "新年致辞 | 中兴通讯董事长方榕：聚势而上，强基提质，勇攀智能时代新高峰",
+          "publishedAt": "2026-12-29T16:00:00.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.zte.com.cn/content/zte-site/www-zte-com-cn/china/about/news/20261229C1.html",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "firstSeenAt": "2026-12-30T04:13:10.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

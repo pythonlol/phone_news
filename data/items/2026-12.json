@@ -4569,6 +4569,554 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "b2005a10620e",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "2026年中国折叠屏手机销量预计达1044万台：华为独占61%份额、苹果仅9%",
+      "summary": "快科技12月30日消息，CINNO Research最新数据显示，2026年前三季度，中国折叠屏手机市场销量约704万台，同比下降18%，预计全年销量约1044万台，同比下滑2%。品牌方面，预计华为将以61%的市场份额稳居国内第一，苹果凭借第四季度上市的iPhone Duo实现…",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177139.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177139.htm",
+          "title": "2026年中国折叠屏手机销量预计达1044万台：华为独占61%份额、苹果仅9%",
+          "publishedAt": "2026-12-30T11:52:18.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177139.htm",
+      "publishedAt": "2026-12-30T11:52:18.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "2f7c92fe9eb6",
+      "primaryBrand": "huawei",
+      "subBrand": "Pura",
+      "relatedBrands": [],
+      "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
+      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文，爆料了某厂影像阔直板手机的配置信息。从爆料内容来看，系列机型将至少提供“两杯”，包括“大杯”和“大大杯”（分别对应 Pro 和 Pro Max）。某厂的影像阔直板，大杯工程机是 6.39\" TM OLED，电路设计…",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/984.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/984.htm",
+          "title": "曝某厂影像阔直板“大大杯”工程机屏幕有望支持双层 OLED 技术，预计归属华为 Pura 100 系列",
+          "publishedAt": "2026-12-30T10:39:52.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/984.htm",
+      "publishedAt": "2026-12-30T10:39:52.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "aa0492f3a682",
+      "primaryBrand": "honor",
+      "subBrand": "MagicOS",
+      "relatedBrands": [],
+      "title": "荣耀 MagicOS 2027 年 1 月升级内容公布：新增手机投屏至 iPhone、iPad，还能远程操控 Mac",
+      "summary": "IT之家 12 月 30 日消息，负责荣耀存量产品维护与升级的 @荣耀小芳哥 今日公布了荣耀 MagicOS 2027 年 1 月升级内容，将于明年 1 月上旬起逐步推送。IT之家附升级内容如下：丝滑流畅优化了以下场景的并行…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/981.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/981.htm",
+          "title": "荣耀 MagicOS 2027 年 1 月升级内容公布：新增手机投屏至 iPhone、iPad，还能远程操控 Mac",
+          "publishedAt": "2026-12-30T10:21:30.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/981.htm",
+      "publishedAt": "2026-12-30T10:21:30.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "46d7e84f92b6",
+      "primaryBrand": "huawei",
+      "subBrand": "Mate",
+      "relatedBrands": [],
+      "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
+      "summary": "IT之家 12 月 30 日消息，据博主 @小白测评 分享，在 AI 的辅助下，他成功让华为 Mate 40 Pro 手机用上了鸿蒙 HarmonyOS 7 系统。",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/979.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/979.htm",
+          "title": "AI 出手又圆一梦：华为 Mate 40 Pro 手机成功用上鸿蒙 HarmonyOS 7 系统",
+          "publishedAt": "2026-12-30T10:13:19.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/979.htm",
+      "publishedAt": "2026-12-30T10:13:19.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "0ac93a8f5545",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "金铲铲之战、无畏契约、汽水音乐、vivo 输入法等 App 完成个人信息收集使用优化",
+      "summary": "IT之家 12 月 30 日消息，中国网络空间安全协会今日发布 2026 年第 5 批完成个人信息收集使用优化改进 App 清单，涉及汽水音乐、vivo 输入法、滴滴金融、金铲铲之战、无畏契约共 5 款 App。协会组织指导上述 5 款 App 运营方，对照《中华人民共和国网络…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/974.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/974.htm",
+          "title": "金铲铲之战、无畏契约、汽水音乐、vivo 输入法等 App 完成个人信息收集使用优化",
+          "publishedAt": "2026-12-30T10:04:04.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/974.htm",
+      "publishedAt": "2026-12-30T10:04:04.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "b2e1aa33b150",
+      "primaryBrand": "xiaomi",
+      "subBrand": "REDMI",
+      "relatedBrands": [],
+      "title": "小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型",
+      "summary": "IT之家 12 月 30 日消息，小米社区发布公告，宣布小米澎湃 OS 4 Beta 第二期内测招募将于 2027 年 1 月 4 日 14 点正式截止。尚未报名但有意参与体验的用户，可前往小米社区内测中心提交申请。该轮测试自 2026 年 12 月 16 日启动，面向小米 1…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/970.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/970.htm",
+          "title": "小米澎湃 OS 4 Beta 第二期明年 1 月 4 日结束内测招募，涵盖小米 18 系列、REDMI K100 等机型",
+          "publishedAt": "2026-12-30T10:02:33.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/970.htm",
+      "publishedAt": "2026-12-30T10:02:33.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "3b28fc6ac6e7",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "说完即成稿！腾讯AI原生语音助手Chatterfly鸿蒙版正式上线",
+      "summary": "12 月 28 日，腾讯 AI 原生语音助手 Chatterfly 鸿蒙版正式上线，用户可通过鸿蒙应用市场直接搜索下载体验。作为一款主打“不必想好，开口就好”的 AI 原生语音助手，Chatterfly 不仅能够将语音转化为文字，还能理解用户的表达意图，自动整理文稿、联网查询信…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177112.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177112.htm",
+          "title": "说完即成稿！腾讯AI原生语音助手Chatterfly鸿蒙版正式上线",
+          "publishedAt": "2026-12-30T09:53:45.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177112.htm",
+      "publishedAt": "2026-12-30T09:53:45.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "a813a4ee3648",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "小米徕卡首创的传奇一瞬方向对了：友商也在研究类似方案",
+      "summary": "快科技12月30日消息，博主数码闲聊站表示，小米和徕卡持续深化合作，除了追求直出照片的光学质感，AI影像大模型也是双方重点发力的方向。小米18 Pro系列首发的“传奇一瞬”功能获得了不错的用户口碑，目前其他头部手机厂商也在研究类似方案。",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177111.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177111.htm",
+          "title": "小米徕卡首创的传奇一瞬方向对了：友商也在研究类似方案",
+          "publishedAt": "2026-12-30T09:47:44.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177111.htm",
+      "publishedAt": "2026-12-30T09:47:44.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "ea0e9ef2bfba",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "消息称小米与徕卡持续深度合作，其它头部手机厂商在研究类似“传奇一瞬”方案",
+      "summary": "IT之家 12 月 30 日消息，博主 @数码闲聊站 今日发文称，小米与徕卡持续深度合作，除了直出光学味儿，AI 影像大模型也是发力方向。传奇一瞬的用户口碑很好，听说其它头部手机厂商也在研究类似的方案了。IT之家注：“徕卡一瞬”…",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/920.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/920.htm",
+          "title": "消息称小米与徕卡持续深度合作，其它头部手机厂商在研究类似“传奇一瞬”方案",
+          "publishedAt": "2026-12-30T09:32:12.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/920.htm",
+      "publishedAt": "2026-12-30T09:32:12.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "500fd26e1389",
+      "primaryBrand": "xiaomi",
+      "subBrand": "米家",
+      "relatedBrands": [],
+      "title": "小米推出 1199 元米家智能除湿机：一天除湿 25 升，能效高于国标 56%",
+      "summary": "IT之家 12 月 30 日消息，小米新推出了一款米家智能除湿机 25L，建议零售价 1599 元，众筹价 1199 元。这款产品型号为 VD25A-FA5A，主打 25 升 / 天除湿量，官方给出的适用面积为 50 平方米。官方参数显示，该机高温除湿量为 25L/D（30℃/…",
+      "product": "",
+      "category": "sale",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/049/872.htm",
+          "canonicalUrl": "https://www.ithome.com/1/049/872.htm",
+          "title": "小米推出 1199 元米家智能除湿机：一天除湿 25 升，能效高于国标 56%",
+          "publishedAt": "2026-12-30T08:57:01.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/049/872.htm",
+      "publishedAt": "2026-12-30T08:57:01.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "79b6f3948b2d",
+      "primaryBrand": "huawei",
+      "subBrand": "Mate",
+      "relatedBrands": [],
+      "title": "元旦出游耳机丢了别慌！华为云空间能精准定位到楼层、店铺",
+      "summary": "元旦假期临近，不少人已经开始准备出游攻略。除了订酒店、买车票，也别忘了给随身携带的手机、平板、耳机、手表等设备多加一份安全保障。华为用户不妨提前在设置中开启“查找设备”和“云备份”，既能在设备遗失时帮助找回，也能守护重要数据。购买华为Mate 90新机的用户，还可领取12个月2…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177066.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177066.htm",
+          "title": "元旦出游耳机丢了别慌！华为云空间能精准定位到楼层、店铺",
+          "publishedAt": "2026-12-30T08:01:30.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177066.htm",
+      "publishedAt": "2026-12-30T08:01:30.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "beb0586c1c1f",
+      "primaryBrand": "xiaomi",
+      "subBrand": "米家",
+      "relatedBrands": [],
+      "title": "1199元 米家智能除湿机上架：一天除湿25升 安睡不打扰",
+      "summary": "快科技12月30日消息，米家智能除湿机现已上架，建议零售价1599元，众筹价1199元。新机主打25升/天除湿量，配有睡眠模式、4.5L水箱，还能接入米家APP远程控制。遇上回南天，地板潮、衣服晾不干，光靠开窗通风未必管用。",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_digital",
+          "sourceName": "快科技·家电数码",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1177/1177035.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177035.htm",
+          "title": "1199元 米家智能除湿机上架：一天除湿25升 安睡不打扰",
+          "publishedAt": "2026-12-30T07:48:08.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177035.htm",
+      "publishedAt": "2026-12-30T07:48:08.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "15125dfa1cbf",
+      "primaryBrand": "xiaomi",
+      "subBrand": "REDMI",
+      "relatedBrands": [],
+      "title": "REDMI杀入阔屏赛道！旗下首款阔直板开启内测：6.3英寸16:9屏幕",
+      "summary": "快科技12月30日消息，博主数码闲聊站爆料，REDMI旗下首款阔直板手机已经进入内测阶段，早期测试方案为6.3-6.4英寸16:9阔屏，预计采用四等边设计，这也是手机行业子品牌的首款阔直板。作为主打极致性价比的手机品牌，REDMI此次切入阔屏赛道，预计将进一步降低阔屏手机的价格…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177018.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177018.htm",
+          "title": "REDMI杀入阔屏赛道！旗下首款阔直板开启内测：6.3英寸16:9屏幕",
+          "publishedAt": "2026-12-30T06:58:10.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177018.htm",
+      "publishedAt": "2026-12-30T06:58:10.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "3258b900ff83",
+      "primaryBrand": "meizu",
+      "subBrand": "魅族",
+      "relatedBrands": [],
+      "title": "魅族AI小方块核心规格出炉：紫光展锐5G芯片 5000万像素后摄",
+      "summary": "快科技12月30日消息，魅族科技与DreamGoGo春季AI新品发布会将于2027年1月6日14:30举行，届时将正式发布魅族AI小方块。今日，数码博主“数码闲聊站”曝光了魅族AI小方块的核心规格，工程机搭载紫光展锐八核5G处理器，配备8GB内存，电池额定容量为2450mAh，…",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177016.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177016.htm",
+          "title": "魅族AI小方块核心规格出炉：紫光展锐5G芯片 5000万像素后摄",
+          "publishedAt": "2026-12-30T06:48:49.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177016.htm",
+      "publishedAt": "2026-12-30T06:48:49.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "359a111827ca",
+      "primaryBrand": "vivo",
+      "subBrand": "iQOO",
+      "relatedBrands": [
+        "huawei",
+        "xiaomi",
+        "honor"
+      ],
+      "title": "手机国补取消后第一波新机潮将至！华为、荣耀、vivo、iQOO、REDMI集体上新",
+      "summary": "快科技12月30日消息，据新闻联播报道，2027年冰箱、电视、手机等品类不再纳入国家补贴范围，补贴政策将更加聚焦安全、适老化和智能化等刚性需求。随着手机国补退出，2027年第一波新机潮即将到来，华为、荣耀、vivo、iQOO、REDMI五大品牌将陆续推出新品，覆盖中端性能、户外…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177014.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177014.htm",
+          "title": "手机国补取消后第一波新机潮将至！华为、荣耀、vivo、iQOO、REDMI集体上新",
+          "publishedAt": "2026-12-30T06:43:27.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177014.htm",
+      "publishedAt": "2026-12-30T06:43:27.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "3569e5bf6188",
+      "primaryBrand": "huawei",
+      "subBrand": "Pura",
+      "relatedBrands": [],
+      "title": "大事标记年份，小事填满日子：易烊千玺携华为Pura 90讲述“小事都算数”",
+      "summary": "又到一年岁末。如果让你从手机相册里挑出几张最舍不得删除的照片，你会怎么选？答案可能不是旅行时精心拍摄的风景大片，也不是取得某项成就时的纪念照，而是一顿久违的家庭聚餐、下班路上偶然遇见的晚霞，或是和朋友聚会时随手拍下的合影。它们或许没有精致的构图，却总能让人想起按下快门那一刻的心…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177007.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177007.htm",
+          "title": "大事标记年份，小事填满日子：易烊千玺携华为Pura 90讲述“小事都算数”",
+          "publishedAt": "2026-12-30T04:39:52.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177007.htm",
+      "publishedAt": "2026-12-30T04:39:52.000Z",
+      "firstSeenAt": "2026-12-30T12:05:06.424Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

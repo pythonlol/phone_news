@@ -205,6 +205,18 @@
       "title": "本地 AI 算力暴涨 492.31%：英特尔 Nova Lake 迎史诗级 NPU 升级，支持 50MHz 逐级超频微调",
       "sourceId": "ithome"
     },
+    "https://www.ithome.com/1/049/986.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2026-12-30T12:05:06.424Z",
+      "title": "雷军宣布小米计划近期全面开源 Xiaomi-Robotics-2，号称国内首个“真实场景开箱即用”具身模型",
+      "sourceId": "ithome"
+    },
+    "https://www.ithome.com/1/050/000.htm": {
+      "reason": "unsourced_rumor",
+      "rejectedAt": "2026-12-30T12:05:06.424Z",
+      "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
+      "sourceId": "ithome"
+    },
     "https://www.tmtpost.com/8253795.html": {
       "reason": "auto",
       "rejectedAt": "2026-12-29T01:14:03.254Z",

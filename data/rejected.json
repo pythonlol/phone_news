@@ -145,6 +145,24 @@
       "title": "华为Pura 100系列屏幕首曝！双旗舰6.39英寸阔屏 最高有望采用双层OLED",
       "sourceId": "mydrivers_mobile"
     },
+    "https://news.mydrivers.com/1/1177/1177159.htm": {
+      "reason": "promo",
+      "rejectedAt": "2026-12-31T00:45:31.245Z",
+      "title": "华为Mate 90系列开启限时新年优惠！最高直降1000元 到手5499元起",
+      "sourceId": "mydrivers_mobile"
+    },
+    "https://news.mydrivers.com/1/1177/1177172.htm": {
+      "reason": "unsourced_rumor",
+      "rejectedAt": "2026-12-31T00:45:31.245Z",
+      "title": "华为昇腾950撑起Seedance？年化收入近45亿美元？豆包回应两大传闻",
+      "sourceId": "mydrivers_industry"
+    },
+    "https://news.mydrivers.com/1/1177/1177175.htm": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-31T00:45:31.245Z",
+      "title": "小米SU7对撞案二审维持原判：汽车博主高某获刑1年8个月 罚金10万元",
+      "sourceId": "mydrivers_industry"
+    },
     "https://www.huxiu.com/article/4917464.html?f=rss": {
       "reason": "unsourced_rumor",
       "rejectedAt": "2026-12-28T07:14:58.584Z",
@@ -215,6 +233,12 @@
       "reason": "unsourced_rumor",
       "rejectedAt": "2026-12-30T12:05:06.424Z",
       "title": "CINNO Research：2026 年中国折叠屏手机销量预计达 1,044 万台，2027 年有望同比增长 15%",
+      "sourceId": "ithome"
+    },
+    "https://www.ithome.com/1/050/079.htm": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-31T00:45:31.245Z",
+      "title": "小米 SU7 与极氪 007 对撞案二审落槌：百万粉汽车博主被判刑一年八个月，并处罚金十万元",
       "sourceId": "ithome"
     },
     "https://www.tmtpost.com/8253795.html": {

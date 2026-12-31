@@ -5437,6 +5437,108 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "c2513582e9ee",
+      "primaryBrand": "huawei",
+      "subBrand": "Mate",
+      "relatedBrands": [],
+      "title": "华为 Mate 90 手机全系限时降价，至高可享 1000 元优惠",
+      "summary": "IT之家 12 月 31 日消息，华为官网今日更新 Mate 90 系列最新价格，至高可享 1000 元限时优惠，活动时间 2026 年 12 月 31 日 ~2027 年 2 月 28 日。其中，Mate 90 Pro Max 典藏降价 1000 元，Mate 90 Pro …",
+      "product": "",
+      "category": "sale",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/084.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/084.htm",
+          "title": "华为 Mate 90 手机全系限时降价，至高可享 1000 元优惠",
+          "publishedAt": "2026-12-31T00:30:03.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/084.htm",
+      "publishedAt": "2026-12-31T00:30:03.000Z",
+      "firstSeenAt": "2026-12-31T00:45:31.245Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "688c7e83dc95",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "华为智慧屏MateTV系列升级鸿蒙7.0：大屏刷短剧更过瘾",
+      "summary": "快科技12月31日消息，华为智慧屏MateTV系列迎来鸿蒙7.0系统升级，涉及娱乐、互联、智慧、交互4大方面，带来多项实用新功能。此次升级已于12月18日开启分批推送，按照官方计划，预计12月30日完成全量推送。娱乐方面，华为智慧屏MateTV系列新增大屏刷短剧功能。用户可以直…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_digital",
+          "sourceName": "快科技·家电数码",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1177/1177168.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177168.htm",
+          "title": "华为智慧屏MateTV系列升级鸿蒙7.0：大屏刷短剧更过瘾",
+          "publishedAt": "2026-12-30T23:18:07.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177168.htm",
+      "publishedAt": "2026-12-30T23:18:07.000Z",
+      "firstSeenAt": "2026-12-31T00:45:31.245Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "b151c8aab910",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "安卓手机秒变iPhone！iDroid连发两版更新 小米17运行iOS更丝滑",
+      "summary": "快科技12月31日消息，日前，开源项目iDroid连续发布v0.14.0和v0.14.1两个版本，重点优化安卓设备运行苹果iOS系统时的GPU兼容性、渲染性能及运行稳定性。根据官方更新日志，v0.14.0针对高通Adreno、Arm Mali GPU及Turnip、PanVK图…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177166.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177166.htm",
+          "title": "安卓手机秒变iPhone！iDroid连发两版更新 小米17运行iOS更丝滑",
+          "publishedAt": "2026-12-30T23:05:16.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177166.htm",
+      "publishedAt": "2026-12-30T23:05:16.000Z",
+      "firstSeenAt": "2026-12-31T00:45:31.245Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

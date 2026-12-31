@@ -4219,6 +4219,17 @@
           "canonicalUrl": "https://www.ithome.com/1/049/448.htm",
           "title": "IT早报 1230：家电手机燃油车退出 2027 国补范围；日媒称中国 AI 向华为半导体集结；96GB 显存摩尔线程 MTT S180 显卡发布；美国将长鑫从涉军名单移除...",
           "publishedAt": "2026-12-29T23:29:26.000Z"
+        },
+        {
+          "sourceId": "leikeji",
+          "sourceName": "雷科技",
+          "sourceType": "media",
+          "publisher": "leikeji",
+          "tier": 1,
+          "url": "https://www.leikeji.com/article/81474",
+          "canonicalUrl": "https://www.leikeji.com/article/81474",
+          "title": "2027年手机国补正式退出，华为Mate 90系列率先推出新年补贴",
+          "publishedAt": "2026-12-31T03:21:07.000Z"
         }
       ],
       "leaderUrl": "https://www.ithome.com/1/049/448.htm",
@@ -5534,6 +5545,357 @@
       "leaderUrl": "https://news.mydrivers.com/1/1177/1177166.htm",
       "publishedAt": "2026-12-30T23:05:16.000Z",
       "firstSeenAt": "2026-12-31T00:45:31.245Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "4ae92559e9e7",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "小米18系列红色版即将上线：告别国补 恢复原价",
+      "summary": "快科技12月31日消息，博主数码闲聊站暗示，小米18、小米18 Pro和小米18 Pro Max三款旗舰即将上线红色版本，迎接2027年新年的到来。值得注意的是，随着2027年手机国补退出，小米18系列将不再享受国家补贴，其中小米18起售价恢复至5499元，小米18 Pro和小…",
+      "product": "",
+      "category": "sale",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177325.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177325.htm",
+          "title": "小米18系列红色版即将上线：告别国补 恢复原价",
+          "publishedAt": "2026-12-31T07:11:41.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177325.htm",
+      "publishedAt": "2026-12-31T07:11:41.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "718ab1bb6076",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "华为史上最大电池手机！nova 17超能版今日开启预订：12100mAh巨鲸超大电池",
+      "summary": "快科技12月31日消息，今日，华为宣布nova 17超能版将于12:08开启预订，新机主打超能续航、超强防护。华为nova 17系列及全场景新品发布会将于2027年1月5日14:30举行，这也是华为2027年首场新品发布会。华为nova 17超能版内置12100mAh巨鲸超大电…",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177191.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177191.htm",
+          "title": "华为史上最大电池手机！nova 17超能版今日开启预订：12100mAh巨鲸超大电池",
+          "publishedAt": "2026-12-31T01:14:00.000Z"
+        },
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/240.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/240.htm",
+          "title": "华为 nova 17 超能版上架官网：三款配色亮相，今日开启预订",
+          "publishedAt": "2026-12-31T06:12:16.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177191.htm",
+      "publishedAt": "2026-12-31T01:14:00.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "e61d9d1e100c",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "明年内存还要涨！卢伟冰思考：小米要怎样努力给大家提供感动人心、价格厚道的好产品",
+      "summary": "快科技12月31日消息，12月31日，小米集团总裁卢伟冰在年终总结里说，2026年第三季度是他从业以来最难的一季，AI 需求带动内存成本急剧上升；但无论压力多大，他关心的始终是 “怎么通过努力，给大家提供感动人心、价格厚道的好产品”。这道题的现实压力很直接。小米2026年三季报…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177304.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177304.htm",
+          "title": "明年内存还要涨！卢伟冰思考：小米要怎样努力给大家提供感动人心、价格厚道的好产品",
+          "publishedAt": "2026-12-31T05:50:00.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177304.htm",
+      "publishedAt": "2026-12-31T05:50:00.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "e4434747fcea",
+      "primaryBrand": "honor",
+      "subBrand": "荣耀",
+      "relatedBrands": [],
+      "title": "荣耀首款阔折叠手机MWC 2027亮相！搭载阿莱电影感影调",
+      "summary": "快科技12月31日消息，今日，荣耀CEO李健发文透露，荣耀首款阔折叠手机将搭载阿莱电影感影调，并与一款全新的影像产品共同亮相MWC 2027。今年3月，荣耀与德国电影摄影设备厂商阿莱（ARRI）在MWC 2026上宣布达成战略技术合作，双方的合作成果已陆续应用于荣耀Robot …",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177301.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177301.htm",
+          "title": "荣耀首款阔折叠手机MWC 2027亮相！搭载阿莱电影感影调",
+          "publishedAt": "2026-12-31T05:24:22.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177301.htm",
+      "publishedAt": "2026-12-31T05:24:22.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "216b7afc7cbd",
+      "primaryBrand": "honor",
+      "subBrand": "荣耀",
+      "relatedBrands": [],
+      "title": "李健：荣耀首款阿莱电影感影调阔折叠手机及全新影像产品，MWC2027 见",
+      "summary": "IT之家 12 月 31 日消息，今天（31 日）午间，荣耀 CEO 李健在微博发文透露，明年 MWC，首款搭载阿莱电影感影调的折叠屏手机（阔折叠），以及一款全新的影像产品将与大家见面。李健回顾了荣耀与德国电影摄影设备公司阿莱（ARRI）的合作。双方于今年 3 月的 MWC 宣…",
+      "product": "",
+      "category": "strategy",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/226.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/226.htm",
+          "title": "李健：荣耀首款阿莱电影感影调阔折叠手机及全新影像产品，MWC2027 见",
+          "publishedAt": "2026-12-31T05:00:10.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/226.htm",
+      "publishedAt": "2026-12-31T05:00:10.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "3d94a2af2db8",
+      "primaryBrand": "oppo",
+      "subBrand": "ColorOS",
+      "relatedBrands": [],
+      "title": "OPPO 公布 2027 年 1 月 ColorOS 17 升级适配计划，覆盖 Find N2/N2 Flip 机型",
+      "summary": "IT之家 12 月 31 日消息，今天（31 日）上午，OPPO 公布了 ColorOS 17 的 2027 年 1 月 ColorOS 17 升级适配计划。具体来看，OPPO Find N2 和 OPPO Find N2 Flip 两款折叠机型将于 1 月 26 日获得更新。…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/216.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/216.htm",
+          "title": "OPPO 公布 2027 年 1 月 ColorOS 17 升级适配计划，覆盖 Find N2/N2 Flip 机型",
+          "publishedAt": "2026-12-31T03:54:38.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/216.htm",
+      "publishedAt": "2026-12-31T03:54:38.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "c78e82db096a",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "曝某厂“中杯 / 大杯 / 大大杯”红色版明年春节前上线，网友猜测小米 18 系列",
+      "summary": "IT之家 12 月 31 日消息，@数码闲聊站 今天（31 日）上午爆料称，某厂“中杯 / 大杯 / 大大杯”的红色版机型即将上线。",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/178.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/178.htm",
+          "title": "曝某厂“中杯 / 大杯 / 大大杯”红色版明年春节前上线，网友猜测小米 18 系列",
+          "publishedAt": "2026-12-31T03:20:22.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/178.htm",
+      "publishedAt": "2026-12-31T03:20:22.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "5a996705ff92",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "卢伟冰发文告别2026：经历从业以来最难一季 明年内存还要涨",
+      "summary": "快科技12月31日消息，今天是2026年最后一天，小米集团合伙人、总裁卢伟冰发文回顾过去一年的经历，并分享了自己对2027年科技行业的展望。对于备受消费者关注的内存价格走势，卢伟冰直言：“行业普遍共识，新一年内存价格还会持续上涨。”回顾即将过去的2026年，卢伟冰透露，昨晚与同…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_industry",
+          "sourceName": "快科技·业界相关",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1177/1177206.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177206.htm",
+          "title": "卢伟冰发文告别2026：经历从业以来最难一季 明年内存还要涨",
+          "publishedAt": "2026-12-31T02:01:30.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177206.htm",
+      "publishedAt": "2026-12-31T02:01:30.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "43424090b578",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "华为nova 17/17 View关键规格提前揭晓：2亿像素主摄、麒麟9系芯片",
+      "summary": "快科技12月31日消息，华为nova 17系列将于2027年1月5日发布，带来nova 17、nova 17超能版、nova 17 View三款机型，其中，nova 17 View将是华为第三款阔直板手机。今日，数码博主“数码闲聊站”公布了nova 17和nova 17 Vie…",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177198.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177198.htm",
+          "title": "华为nova 17/17 View关键规格提前揭晓：2亿像素主摄、麒麟9系芯片",
+          "publishedAt": "2026-12-31T01:34:38.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177198.htm",
+      "publishedAt": "2026-12-31T01:34:38.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "e6440d0a75b8",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "华为2027新年致辞解读：营收破万亿之后的路要怎么走？",
+      "summary": "本文来自微信公众号： ICT解读者 ，作者：ICT解读者 老解华为轮值董事长徐直军这篇致辞的标题是\"…",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "huxiu",
+          "sourceName": "虎嗅",
+          "sourceType": "media",
+          "publisher": "huxiu",
+          "tier": 2,
+          "url": "https://www.huxiu.com/article/4918647.html?f=rss",
+          "canonicalUrl": "https://www.huxiu.com/article/4918647.html?f=rss",
+          "title": "华为2027新年致辞解读：营收破万亿之后的路要怎么走？",
+          "publishedAt": "2026-12-31T00:53:03.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.huxiu.com/article/4918647.html?f=rss",
+      "publishedAt": "2026-12-31T00:53:03.000Z",
+      "firstSeenAt": "2026-12-31T07:34:22.979Z",
       "classification": {
         "by": "rule",
         "version": 1

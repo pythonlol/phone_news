@@ -163,6 +163,12 @@
       "title": "小米SU7对撞案二审维持原判：汽车博主高某获刑1年8个月 罚金10万元",
       "sourceId": "mydrivers_industry"
     },
+    "https://news.mydrivers.com/1/1177/1177424.htm": {
+      "reason": "stock",
+      "rejectedAt": "2026-12-31T15:53:12.016Z",
+      "title": "小米徐洁云许下新年愿望：内存价格能不能少涨点",
+      "sourceId": "mydrivers_mobile"
+    },
     "https://www.huxiu.com/article/4917464.html?f=rss": {
       "reason": "unsourced_rumor",
       "rejectedAt": "2026-12-28T07:14:58.584Z",
@@ -179,6 +185,12 @@
       "reason": "auto",
       "rejectedAt": "2026-12-28T07:14:58.584Z",
       "title": "颜值促成下单，体验决定推荐：小米用户契合链的长板与断点",
+      "sourceId": "huxiu"
+    },
+    "https://www.huxiu.com/article/4918757.html?f=rss": {
+      "reason": "pr",
+      "rejectedAt": "2026-12-31T15:53:12.016Z",
+      "title": "中国人造手机练出来的本事，开始外溢了",
       "sourceId": "huxiu"
     },
     "https://www.ithome.com/1/048/328.htm": {
@@ -239,6 +251,12 @@
       "reason": "auto",
       "rejectedAt": "2026-12-31T00:45:31.245Z",
       "title": "小米 SU7 与极氪 007 对撞案二审落槌：百万粉汽车博主被判刑一年八个月，并处罚金十万元",
+      "sourceId": "ithome"
+    },
+    "https://www.ithome.com/1/050/658.htm": {
+      "reason": "auto",
+      "rejectedAt": "2026-12-31T15:53:12.016Z",
+      "title": "小米 SU7 年度限定色“薰衣草紫”0 点开售：比霞光紫更淡",
       "sourceId": "ithome"
     },
     "https://www.tmtpost.com/8253795.html": {

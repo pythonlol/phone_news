@@ -5901,6 +5901,295 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "f6d16adf0e78",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "QQ 鸿蒙版 App 获 9.3.3 邀测升级，空间新增设置手机机型展示",
+      "summary": "IT之家 12 月 31 日消息，QQ 鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 9.3.3 (3836) 版本邀测升级（需收到短信通知后点击链接跳转安装），测试时间为 2026/12/31-2027/1/21。IT之家附 QQ 鸿蒙版 App 本次升…",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/647.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/647.htm",
+          "title": "QQ 鸿蒙版 App 获 9.3.3 邀测升级，空间新增设置手机机型展示",
+          "publishedAt": "2026-12-31T12:28:59.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/647.htm",
+      "publishedAt": "2026-12-31T12:28:59.000Z",
+      "firstSeenAt": "2026-12-31T15:53:12.016Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "effeb631efd8",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "小米大家电已建成千人研发团队！多项技术达国际领先水平",
+      "summary": "快科技12月31日消息，小米集团大家电部总经理单联瑜今日发布2026年年度总结，披露了小米大家电的研发团队规模及多项技术成果。单联瑜介绍，今年9月7日是小米大家电团队从北京搬到武汉整五周年，10月28日则是小米武汉智能工厂正式投产一周年。五年前，小米大家电仅有20多位同事来到武…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_industry",
+          "sourceName": "快科技·业界相关",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1177/1177426.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177426.htm",
+          "title": "小米大家电已建成千人研发团队！多项技术达国际领先水平",
+          "publishedAt": "2026-12-31T12:10:11.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177426.htm",
+      "publishedAt": "2026-12-31T12:10:11.000Z",
+      "firstSeenAt": "2026-12-31T15:53:12.016Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "c65af986b8a1",
+      "primaryBrand": "honor",
+      "subBrand": "Power",
+      "relatedBrands": [],
+      "title": "荣耀Power3首发14000mAh电池：容量创新高 续航无敌",
+      "summary": "快科技12月31日消息，博主数码闲聊站披露，即将登场的荣耀Power3将首发14000mAh超大电池，刷新智能手机电池容量纪录。该博主还透露，2027年将有多家手机品牌尝试落地15000mAh电池，智能手机续航能力将进一步提升。",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177423.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177423.htm",
+          "title": "荣耀Power3首发14000mAh电池：容量创新高 续航无敌",
+          "publishedAt": "2026-12-31T11:41:37.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177423.htm",
+      "publishedAt": "2026-12-31T11:41:37.000Z",
+      "firstSeenAt": "2026-12-31T15:53:12.016Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "921a5f232a37",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检",
+      "summary": "IT之家 12 月 31 日消息，小米集团大家电部总经理单联瑜今日发布 2026 年年度总结，其中回应了一个被反复问及的问题：小米为什么要投入 25 亿元自建家电工厂，他表示一个很重要的原因就是“品质”。",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/600.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/600.htm",
+          "title": "单联瑜谈小米为何 25 亿元自建武汉家电工厂：为了品质，关键工序 100% 在线全检",
+          "publishedAt": "2026-12-31T11:26:00.000Z"
+        },
+        {
+          "sourceId": "mydrivers_digital",
+          "sourceName": "快科技·家电数码",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1177/1177409.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177409.htm",
+          "title": "小米揭秘为何斥资25亿元自建家电工厂：为了品质！",
+          "publishedAt": "2026-12-31T09:50:17.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/600.htm",
+      "publishedAt": "2026-12-31T11:26:00.000Z",
+      "firstSeenAt": "2026-12-31T15:53:12.016Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "b8a49675450a",
+      "primaryBrand": "huawei",
+      "subBrand": "Mate",
+      "relatedBrands": [
+        "oppo"
+      ],
+      "title": "中高端机型调价 降价幅度部分达千元！华为最高降1000元 OPPO最高降600元等",
+      "summary": "快科技12月31日消息，全国统一手机购新补贴退出后，手机厂商开始用自主降价、渠道补贴和以旧换新承接需求。华为当日对Mate 90系列多款机型下调价格，其中 Mate 90、Mate 90 Pro降500元，Mate 90 Pro Max降800元，Mate 90 Pro Max…",
+      "product": "",
+      "category": "sale",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177411.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177411.htm",
+          "title": "中高端机型调价 降价幅度部分达千元！华为最高降1000元 OPPO最高降600元等",
+          "publishedAt": "2026-12-31T10:06:34.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177411.htm",
+      "publishedAt": "2026-12-31T10:06:34.000Z",
+      "firstSeenAt": "2026-12-31T15:53:12.016Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "7adfc3d79c76",
+      "primaryBrand": "huawei",
+      "subBrand": "nova",
+      "relatedBrands": [],
+      "title": "TRYX 推出 NOVA 360 ARGB 液冷：320W 解热，3.95\" 720p 方屏，699 元",
+      "summary": "IT之家 12 月 31 日消息，PC DIY 硬件制造商 TRYX（创氪星系）昨日推出了处理器液冷散热器新品 NOVA 360 ARGB。其基于 Asetek Gen9 定制方案，具备 320W 热设计功耗，售价 699 元。NOVA 360 ARGB 采用丙二醇冷却工质；水…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/495.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/495.htm",
+          "title": "TRYX 推出 NOVA 360 ARGB 液冷：320W 解热，3.95\" 720p 方屏，699 元",
+          "publishedAt": "2026-12-31T09:16:42.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/495.htm",
+      "publishedAt": "2026-12-31T09:16:42.000Z",
+      "firstSeenAt": "2026-12-31T15:53:12.016Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "9ad3e869b455",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [
+        "xiaomi",
+        "oppo",
+        "vivo"
+      ],
+      "title": "手机国补退场在即！华为、小米等国产厂商纷纷降价促销：最高1000元",
+      "summary": "快科技12月31日消息，随着手机退出2027年全国统一购新补贴范围，多家国产手机厂商开始通过官方降价和渠道优惠等方式承接消费者的换机需求。华为、小米、OPPO、vivo等品牌近期均对部分中高端机型进行了价格调整，部分产品降价幅度达到1000元。",
+      "product": "",
+      "category": "sale",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177344.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177344.htm",
+          "title": "手机国补退场在即！华为、小米等国产厂商纷纷降价促销：最高1000元",
+          "publishedAt": "2026-12-31T08:21:11.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177344.htm",
+      "publishedAt": "2026-12-31T08:21:11.000Z",
+      "firstSeenAt": "2026-12-31T15:53:12.016Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "8006e823bc29",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "小米羊年限定“喜气洋洋”围巾上线：满2999元就送",
+      "summary": "快科技12月31日消息，随着2027年羊年春节临近，小米正式推出羊年限定礼赠——“喜气洋洋”围巾，为小米科技年货节增添新年氛围。根据官方公布的活动信息，消费者前往小米之家，消费满2999元即可获赠1条羊年限定围巾。此次围巾全国共准备了22万份，单店至少3份，数量有限。",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_digital",
+          "sourceName": "快科技·家电数码",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1177/1177340.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177340.htm",
+          "title": "小米羊年限定“喜气洋洋”围巾上线：满2999元就送",
+          "publishedAt": "2026-12-31T07:51:39.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177340.htm",
+      "publishedAt": "2026-12-31T07:51:39.000Z",
+      "firstSeenAt": "2026-12-31T15:53:12.016Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

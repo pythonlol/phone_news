@@ -6190,6 +6190,40 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "cf34bca5c5bf",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+      "summary": "IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/668.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/668.htm",
+          "title": "华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%",
+          "publishedAt": "2026-12-31T15:33:34.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/668.htm",
+      "publishedAt": "2026-12-31T15:33:34.000Z",
+      "firstSeenAt": "2026-12-31T21:39:14.125Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

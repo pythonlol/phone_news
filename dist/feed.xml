@@ -6,8 +6,17 @@
     <atom:link href="https://chichihehe.cc/phone_news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>聚合华为、荣耀、小米、OPPO、vivo、realme、中兴、魅族等国产手机厂商的新品、系统、入网、爆料、财报与战略动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:28:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:33:34 GMT</lastBuildDate>
     <generator>phone_news</generator>
+    <item>
+      <title>华为昇腾 Atlas 650E 推理提速：DeepSeek-V4.1-Flash 单卡解码突破 5000 tokens/s，吞吐最高提升 81.4%</title>
+      <link>https://www.ithome.com/1/050/668.htm</link>
+      <guid isPermaLink="false">cf34bca5c5bf</guid>
+      <pubDate>Thu, 31 Dec 2026 15:33:34 GMT</pubDate>
+      <description>IT之家 12 月 31 日消息，华为计算官微今日发文，宣布 Atlas 650E 深度适配 DeepInfer 算子库，完成 DeepSeek-V4.1-Flash 模型的部署与推理优化，在 128K 上下文实测中，单卡纯解码吞吐突破 5000 tokens/s，平均单字时延…
+来源：未知来源｜厂商：华为｜分类：其他</description>
+      <category>其他</category>
+    </item>
     <item>
       <title>QQ 鸿蒙版 App 获 9.3.3 邀测升级，空间新增设置手机机型展示</title>
       <link>https://www.ithome.com/1/050/647.htm</link>
@@ -448,15 +457,6 @@
       <description>IT之家 12 月 30 日消息，小米米家智能净烟机 3 将于今天（30 日）晚间 20 时正式开售，建议零售价 3299 元，新品到手价 2499 元，叠加国补后到手价不高于 2249.1 元。
 来源：未知来源｜厂商：小米系｜分类：新品发布</description>
       <category>新品发布</category>
-    </item>
-    <item>
-      <title>华为：搭载鸿蒙系统手机、平板及电脑超1亿台 韬定律提供支撑</title>
-      <link>https://news.mydrivers.com/1/1176/1176945.htm</link>
-      <guid isPermaLink="false">cfaeb7b46a0c</guid>
-      <pubDate>Wed, 30 Dec 2026 02:33:37 GMT</pubDate>
-      <description>快科技12月30日消息，华为轮值董事长徐直军今天表示，2026年销售收入预计超过1万亿元人民币，创历史新高。徐直军还指出，鸿蒙手机及平板/PC设备数超过1亿台，跨越生态发展的规模临界点；基于六年实践探索，我们总结出芯片设计“韬定律”，为产品竞争力提供支撑，也为产业演进提供了新的…
-来源：未知来源｜厂商：华为｜分类：财报业绩</description>
-      <category>财报业绩</category>
     </item>
   </channel>
 </rss>

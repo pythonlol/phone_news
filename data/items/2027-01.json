@@ -102,6 +102,40 @@
         "version": 1
       },
       "origin": "auto"
+    },
+    {
+      "id": "dfeebb877b6a",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "新年第一天就整活！雷军现场表演泼水成冰",
+      "summary": "快科技1月1日消息，新年第一天，小米创办人雷军在抖音发布了一段视频，分享了自己在黑龙江体验“泼水成冰”的过程，以一种颇具东北特色的方式迎接2027年的到来。每到冬季，“泼水成冰”都会成为东北旅游的热门体验项目。在极寒环境下，将热水泼向空中，水滴会迅速形成冰晶和白色雾团，在空中划…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_industry",
+          "sourceName": "快科技·业界相关",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 2,
+          "url": "https://news.mydrivers.com/1/1177/1177463.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177463.htm",
+          "title": "新年第一天就整活！雷军现场表演泼水成冰",
+          "publishedAt": "2027-01-01T04:00:46.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177463.htm",
+      "publishedAt": "2027-01-01T04:00:46.000Z",
+      "firstSeenAt": "2027-01-01T09:58:19.176Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
     }
   ]
 }

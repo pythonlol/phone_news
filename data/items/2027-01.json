@@ -1,0 +1,107 @@
+{
+  "month": "2027-01",
+  "items": [
+    {
+      "id": "5945e85b98f5",
+      "primaryBrand": "huawei",
+      "subBrand": "HarmonyOS",
+      "relatedBrands": [],
+      "title": "微信鸿蒙版 App 安装量破亿！首个实现 1 亿里程碑的非华为官方应用",
+      "summary": "IT之家 1 月 1 日消息，据IT之家小伙伴投稿，2027 新年伊始，微信鸿蒙版 App 今日（1 月 1 日）正式迎来安装量破亿，这是首个实现 1 亿里程碑的鸿蒙平台非华为官方应用。",
+      "product": "",
+      "category": "software",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/700.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/700.htm",
+          "title": "微信鸿蒙版 App 安装量破亿！首个实现 1 亿里程碑的非华为官方应用",
+          "publishedAt": "2027-01-01T01:58:12.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/700.htm",
+      "publishedAt": "2027-01-01T01:58:12.000Z",
+      "firstSeenAt": "2027-01-01T02:20:00.924Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "93a75ab827e6",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "vivo 自带线数显充电宝 20000mAh 蓝色上新，限时优惠价 189 元起",
+      "summary": "IT之家 1 月 1 日消息，vivo 今日官宣，vivo 自带线数显充电宝 20000mAh 蓝色上新：33W 今日正式开售，零售价 199 元，限时优惠价 189 元66W 开启预售，零售价 259 元，限时优惠价 229 元",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/694.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/694.htm",
+          "title": "vivo 自带线数显充电宝 20000mAh 蓝色上新，限时优惠价 189 元起",
+          "publishedAt": "2027-01-01T01:31:22.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/694.htm",
+      "publishedAt": "2027-01-01T01:31:22.000Z",
+      "firstSeenAt": "2027-01-01T02:20:00.924Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "00e132851ddd",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "首销补贴价 1349 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”今日开售",
+      "summary": "IT之家 1 月 1 日消息，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”官宣今日（1 月 1 日）10:08 正式开售，定价 1499 元。购机可享至高 378 元赠礼优惠，其中包括限时 50 元立减优惠。京东可叠加焕新补贴 100 元，到手价 1349 元。",
+      "product": "",
+      "category": "preheat",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/691.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/691.htm",
+          "title": "首销补贴价 1349 元，华为 FreeClip 2 典藏版耳夹耳机全新配色“晨曦金”今日开售",
+          "publishedAt": "2027-01-01T01:10:52.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/691.htm",
+      "publishedAt": "2027-01-01T01:10:52.000Z",
+      "firstSeenAt": "2027-01-01T02:20:00.924Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    }
+  ]
+}

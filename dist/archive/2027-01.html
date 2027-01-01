@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>2027年1月归档 · 机讯</title>
+  <meta name="description" content="2027年1月收录的国产手机厂商动态，共 3 条。">
+  <link rel="canonical" href="https://chichihehe.cc/phone_news/archive/2027-01.html">
+  <meta property="og:title" content="2027年1月归档 · 机讯">
+  <meta property="og:description" content="2027年1月收录的国产手机厂商动态，共 3 条。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chichihehe.cc/phone_news/archive/2027-01.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='sans-serif' font-size='32' font-weight='700' fill='%23ffffff'%3EM%3C/text%3E%3C/svg%3E">
+  <link rel="alternate" type="application/rss+xml" title="机讯 RSS" href="../feed.xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+  <script src="../assets/theme.js"></script>
+</head>
+<body data-page-type="archive">
+  <a class="skip-link" href="#feed-top">跳到资讯筛选</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../index.html" aria-label="机讯 首页">
+        <span class="brand-mark" aria-hidden="true">机</span>
+        <span class="brand-text"><strong>机讯</strong><small>国产手机厂商动态</small></span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="../index.html">首页</a>
+        <a href="./index.html">归档</a>
+        <a href="../about.html">关于</a>
+        <a href="../feed.xml">RSS</a>
+      </nav>
+      <div class="theme-switch" role="group" aria-label="主题切换">
+        <button type="button" data-set-theme="dark">暗色</button>
+        <button type="button" data-set-theme="light">亮色</button>
+        <button type="button" data-set-theme="eye">护眼</button>
+      </div>
+    </div>
+  </header>
+  <div class="stale-banner" id="stale-banner" role="status" hidden></div>
+  <main class="page">
+    <section class="hero">
+      <div class="breadcrumb"><a href="../index.html">首页</a> / <a href="./index.html">归档</a> / 2027年1月</div>
+      <h1>2027年1月归档</h1>
+      <p class="hero-desc">本月共收录 3 条动态：官方 0 条，爆料 0 条，其他 3 条。</p>
+      <p class="updated-line">最后更新：<time id="updated-at" datetime="2027-01-01T02:20:00.924Z">2027-01-01 10:20</time><span class="dot">·</span><span id="updated-relative"></span></p>
+      
+    </section>
+    
+    <div class="content-layout">
+      <section class="feed-column" aria-label="资讯筛选与列表">
+        <div class="filter-panel" id="feed-top">
+          <div class="search-row">
+            <label class="search-box" for="search-input">
+              <span class="sr-only">搜索资讯</span>
+              <input id="search-input" type="search" placeholder="搜索标题、摘要、来源或产品（按 / 聚焦）" autocomplete="off" maxlength="80">
+            </label>
+            <button id="reset-filters" class="btn ghost" type="button" hidden>清除筛选</button>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">厂商</span>
+            <div id="brand-filter" class="brand-filter" role="group" aria-label="按厂商筛选"></div>
+          </div>
+          <div class="filter-row">
+            <label class="select-label"><span>范围</span><select id="scope-filter"></select></label>
+            <label class="select-label"><span>类型</span><select id="category-filter"></select></label>
+            <label class="select-label"><span>可信度</span><select id="trust-filter"></select></label>
+            
+          </div>
+        </div>
+        <p id="result-summary" class="result-summary" aria-live="polite"></p>
+        <div id="feed" class="feed"><p class="loading">正在加载动态…</p></div>
+        <div id="empty-state" class="empty-state" hidden>
+          <p>没有符合当前条件的动态。可以换个关键词，或清除筛选查看全部。</p>
+          <button id="empty-reset" class="btn" type="button">清除筛选</button>
+        </div>
+        <div class="load-more-wrap">
+          <button id="load-more" class="btn load-more" type="button" hidden>加载更多</button>
+        </div>
+      </section>
+      <aside class="sidebar" aria-label="站点概览">
+        <section class="side-card">
+          <h2>厂商速览</h2>
+          <p class="side-note">近 7 天可见动态 · 点击筛选</p>
+          <ul id="brand-overview" class="brand-overview"></ul>
+        </section>
+        <section class="side-card">
+          <h2>来源状态</h2>
+          <p class="side-note">最近一次抓取结果</p>
+          <div id="source-health" class="source-health"><p class="muted">正在加载来源状态…</p></div>
+        </section>
+        <section class="side-card">
+          <h2>浏览与说明</h2>
+          <ul class="side-links">
+            <li><a href="./index.html">月度归档</a></li>
+            <li><a href="../about.html">关于与收录范围</a></li>
+            <li id="issues-link-item"><a href="https://github.com/pythonlol/phone_news/issues" target="_blank" rel="noopener noreferrer">纠错 / 下架反馈</a></li>
+          </ul>
+          <p class="side-disclaimer">本站聚合公开来源的标题、短摘要与原文链接，版权归原作者所有。传闻与爆料均以官方发布为准。</p>
+        </section>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-links">
+        <span>© 2027 机讯</span>
+        <a href="../index.html">首页</a>
+        <a href="./index.html">归档</a>
+        <a href="../about.html">关于</a>
+        <a href="../feed.xml">RSS</a>
+        <a href="https://github.com/pythonlol/phone_news/issues" target="_blank" rel="noopener noreferrer">反馈 / 下架</a>
+      </div>
+      <p class="footer-note">本站只聚合公开信息，不转载全文、不存储图片；如内容有误或需下架，请通过反馈入口联系。爆料与传闻请以厂商官方发布为准。</p>
+    </div>
+  </footer>
+  <script src="../assets/page-2027-01.js"></script>
+  <script src="../assets/filter-core.js"></script>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

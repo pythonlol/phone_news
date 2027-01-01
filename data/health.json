@@ -1,65 +1,65 @@
 {
-  "updatedAt": "2026-12-31T21:39:14.125Z",
+  "updatedAt": "2027-01-01T02:20:00.924Z",
   "sources": [
     {
       "sourceId": "ithome",
       "name": "IT之家",
       "status": "ok",
       "items": 60,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 433
+      "durationMs": 695
     },
     {
       "sourceId": "mydrivers_mobile",
       "name": "快科技·手机通讯",
       "status": "ok",
       "items": 100,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 1778
+      "durationMs": 2020
     },
     {
       "sourceId": "mydrivers_digital",
       "name": "快科技·家电数码",
       "status": "ok",
       "items": 100,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 1658
+      "durationMs": 1992
     },
     {
       "sourceId": "mydrivers_industry",
       "name": "快科技·业界相关",
       "status": "ok",
       "items": 100,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 1913
+      "durationMs": 2394
     },
     {
       "sourceId": "leikeji",
       "name": "雷科技",
       "status": "ok",
       "items": 20,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 1678
+      "durationMs": 1750
     },
     {
       "sourceId": "tmtpost",
       "name": "钛媒体",
-      "status": "ok",
+      "status": "fallback_cached",
       "items": 19,
       "lastSuccessAt": "2026-12-31T21:39:14.125Z",
-      "consecutiveFailures": 0,
-      "lastError": null,
-      "durationMs": 2249
+      "consecutiveFailures": 1,
+      "lastError": "解析结果为空",
+      "durationMs": 937
     },
     {
       "sourceId": "kr36",
@@ -74,42 +74,42 @@
     {
       "sourceId": "huxiu",
       "name": "虎嗅",
-      "status": "fallback_cached",
-      "items": 150,
-      "lastSuccessAt": "2026-12-31T15:53:12.016Z",
-      "consecutiveFailures": 1,
-      "lastError": "fetch failed",
-      "durationMs": 21223
+      "status": "ok",
+      "items": 19,
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
+      "consecutiveFailures": 0,
+      "lastError": null,
+      "durationMs": 2994
     },
     {
       "sourceId": "huawei_news",
       "name": "华为消费者官网·新闻中心",
       "status": "ok",
       "items": 18,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 937
+      "durationMs": 872
     },
     {
       "sourceId": "honor_news",
       "name": "荣耀官网·新闻",
       "status": "ok",
       "items": 7,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 1009
+      "durationMs": 920
     },
     {
       "sourceId": "realme_news",
       "name": "realme 官方新闻中心（台湾）",
       "status": "ok",
       "items": 5,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 1809
+      "durationMs": 1724
     },
     {
       "sourceId": "vivo_news",
@@ -117,19 +117,19 @@
       "status": "failed",
       "items": 0,
       "lastSuccessAt": "2026-12-29T01:14:03.254Z",
-      "consecutiveFailures": 15,
+      "consecutiveFailures": 16,
       "lastError": "HTTP 404",
-      "durationMs": 996
+      "durationMs": 948
     },
     {
       "sourceId": "zte_news",
       "name": "中兴通讯·热点新闻",
-      "status": "ok",
+      "status": "not_modified",
       "items": 2,
-      "lastSuccessAt": "2026-12-31T21:39:14.125Z",
+      "lastSuccessAt": "2027-01-01T02:20:00.924Z",
       "consecutiveFailures": 0,
       "lastError": null,
-      "durationMs": 1580
+      "durationMs": 2177
     },
     {
       "sourceId": "oppo_news",

@@ -6,8 +6,26 @@
     <atom:link href="https://chichihehe.cc/phone_news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>聚合华为、荣耀、小米、OPPO、vivo、realme、中兴、魅族等国产手机厂商的新品、系统、入网、爆料、财报与战略动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 04:00:46 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 14:20:26 GMT</lastBuildDate>
     <generator>phone_news</generator>
+    <item>
+      <title>让手机吃上桌面显卡：小米 Poco X3 Pro 飞线外接 GTX 1650 玩电脑游戏，《反恐精英：起源》最高 180fps</title>
+      <link>https://www.ithome.com/1/050/833.htm</link>
+      <guid isPermaLink="false">0e7e4753caef</guid>
+      <pubDate>Fri, 01 Jan 2027 14:20:26 GMT</pubDate>
+      <description>IT之家 1 月 1 日消息，YouTube 博主 DZTerror 于 12 月 27 日发布视频，展示了他成功给手机外接电脑显卡的操作过程。这款机型是小米 2021 年发布的 POCO X3 Pro，搭载高通骁龙 860 处理器，并刷入了 Ubuntu Linux 系统。D…
+来源：未知来源｜厂商：小米系｜分类：新品发布</description>
+      <category>新品发布</category>
+    </item>
+    <item>
+      <title>小米1月超级服务周上线：104款手机换电池8折 47.2元起</title>
+      <link>https://news.mydrivers.com/1/1177/1177514.htm</link>
+      <guid isPermaLink="false">aa5df20ad8d1</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:17 GMT</pubDate>
+      <description>快科技1月1日消息，新年伊始，小米正式开启1月超级服务周活动，为手机、笔记本电脑及智能家电用户带来了多项售后服务优惠。本次超级服务周活动时间为1月1日10:00至1月7日23:59，涵盖手机电池更换、官方保障、家电以旧换新、设备清洁保养等服务。其中，104款手机参与电池更换8折…
+来源：未知来源｜厂商：小米系｜分类：其他</description>
+      <category>其他</category>
+    </item>
     <item>
       <title>新年第一天就整活！雷军现场表演泼水成冰</title>
       <link>https://news.mydrivers.com/1/1177/1177463.htm</link>
@@ -439,24 +457,6 @@
       <description>快科技12月30日消息，博主数码闲聊站爆料，REDMI旗下首款阔直板手机已经进入内测阶段，早期测试方案为6.3-6.4英寸16:9阔屏，预计采用四等边设计，这也是手机行业子品牌的首款阔直板。作为主打极致性价比的手机品牌，REDMI此次切入阔屏赛道，预计将进一步降低阔屏手机的价格…
 来源：未知来源｜厂商：小米系｜分类：系统更新｜提示：爆料/传闻，以官方发布为准</description>
       <category>系统更新</category>
-    </item>
-    <item>
-      <title>魅族AI小方块核心规格出炉：紫光展锐5G芯片 5000万像素后摄</title>
-      <link>https://news.mydrivers.com/1/1177/1177016.htm</link>
-      <guid isPermaLink="false">3258b900ff83</guid>
-      <pubDate>Wed, 30 Dec 2026 06:48:49 GMT</pubDate>
-      <description>快科技12月30日消息，魅族科技与DreamGoGo春季AI新品发布会将于2027年1月6日14:30举行，届时将正式发布魅族AI小方块。今日，数码博主“数码闲聊站”曝光了魅族AI小方块的核心规格，工程机搭载紫光展锐八核5G处理器，配备8GB内存，电池额定容量为2450mAh，…
-来源：未知来源｜厂商：魅族｜分类：爆料传闻｜提示：爆料/传闻，以官方发布为准</description>
-      <category>爆料传闻</category>
-    </item>
-    <item>
-      <title>手机国补取消后第一波新机潮将至！华为、荣耀、vivo、iQOO、REDMI集体上新</title>
-      <link>https://news.mydrivers.com/1/1177/1177014.htm</link>
-      <guid isPermaLink="false">359a111827ca</guid>
-      <pubDate>Wed, 30 Dec 2026 06:43:27 GMT</pubDate>
-      <description>快科技12月30日消息，据新闻联播报道，2027年冰箱、电视、手机等品类不再纳入国家补贴范围，补贴政策将更加聚焦安全、适老化和智能化等刚性需求。随着手机国补退出，2027年第一波新机潮即将到来，华为、荣耀、vivo、iQOO、REDMI五大品牌将陆续推出新品，覆盖中端性能、户外…
-来源：未知来源｜厂商：vivo系｜分类：新品发布</description>
-      <category>新品发布</category>
     </item>
   </channel>
 </rss>

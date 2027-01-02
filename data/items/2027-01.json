@@ -194,6 +194,17 @@
           "canonicalUrl": "https://news.mydrivers.com/1/1177/1177514.htm",
           "title": "小米1月超级服务周上线：104款手机换电池8折 47.2元起",
           "publishedAt": "2027-01-01T12:02:17.000Z"
+        },
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/944.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/944.htm",
+          "title": "小米 2027 年 1 月超级服务周开启，104 款手机可 8 折换电池",
+          "publishedAt": "2027-01-02T05:40:41.000Z"
         }
       ],
       "leaderUrl": "https://news.mydrivers.com/1/1177/1177514.htm",
@@ -244,6 +255,291 @@
       "leaderUrl": "https://www.ithome.com/1/050/877.htm",
       "publishedAt": "2027-01-02T02:13:38.000Z",
       "firstSeenAt": "2027-01-02T03:34:45.058Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "91d1e2daff8a",
+      "primaryBrand": "oppo",
+      "subBrand": "OPPO",
+      "relatedBrands": [
+        "honor"
+      ],
+      "title": "消息称 OPPO、荣耀阔折叠手机都是 3 月左右发布，无痕技术超越苹果 iPhone Duo",
+      "summary": "IT之家 1 月 2 日消息，博主 @智慧皮卡丘 今日爆料，OPPO 和荣耀两家阔折叠都是 3 月左右（发布），硬件层面配置接近，均为骁龙 8E6 系列芯片，搭载 200Mp 主摄 + 联名影像，以及超越 iPhone Duo 的无痕技术。博主还透露，目前 OPPO 和荣耀都在…",
+      "product": "",
+      "category": "leak",
+      "scope": "product",
+      "trust": "rumor",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/981.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/981.htm",
+          "title": "消息称 OPPO、荣耀阔折叠手机都是 3 月左右发布，无痕技术超越苹果 iPhone Duo",
+          "publishedAt": "2027-01-02T10:09:17.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/981.htm",
+      "publishedAt": "2027-01-02T10:09:17.000Z",
+      "firstSeenAt": "2027-01-02T10:58:52.385Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "469ae479a6b5",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "vivo Y700 Pro Max 手机四款配色公布：自带“手电筒”，1 月 5 日发布",
+      "summary": "IT之家 1 月 2 日消息，vivo Y700 Pro Max 手机今日在京东等平台上架并开启预约，新机的配色及内存规格已公布（已上市为准）。配色：",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/980.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/980.htm",
+          "title": "vivo Y700 Pro Max 手机四款配色公布：自带“手电筒”，1 月 5 日发布",
+          "publishedAt": "2027-01-02T09:58:45.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/980.htm",
+      "publishedAt": "2027-01-02T09:58:45.000Z",
+      "firstSeenAt": "2027-01-02T10:58:52.385Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "2a3af79ee9c5",
+      "primaryBrand": "xiaomi",
+      "subBrand": "小米",
+      "relatedBrands": [],
+      "title": "雷军，一笔回报80亿",
+      "summary": "本文来自微信公众号： 投资界 ，作者：陈佳历经十二年。",
+      "product": "",
+      "category": "strategy",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "huxiu",
+          "sourceName": "虎嗅",
+          "sourceType": "media",
+          "publisher": "huxiu",
+          "tier": 2,
+          "url": "https://www.huxiu.com/article/4919249.html?f=rss",
+          "canonicalUrl": "https://www.huxiu.com/article/4919249.html?f=rss",
+          "title": "雷军，一笔回报80亿",
+          "publishedAt": "2027-01-02T08:22:47.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.huxiu.com/article/4919249.html?f=rss",
+      "publishedAt": "2027-01-02T08:22:47.000Z",
+      "firstSeenAt": "2027-01-02T10:58:52.385Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "ec52df9b0764",
+      "primaryBrand": "vivo",
+      "subBrand": "vivo",
+      "relatedBrands": [],
+      "title": "vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布",
+      "summary": "IT之家 1 月 2 日消息，vivo Y700 Pro 轻享版今日在京东等平台开启预约，将于 1 月 5 日 19:00 发布，新机提供丝绒黑、飞羽金两款配色以及 8GB+256GB 一个存储版本。商品页面暂未公布新机的规格信息，不过官网宣传页透露了部分信息。vivo Y70…",
+      "product": "",
+      "category": "launch",
+      "scope": "product",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/965.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/965.htm",
+          "title": "vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布",
+          "publishedAt": "2027-01-02T08:04:53.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/965.htm",
+      "publishedAt": "2027-01-02T08:04:53.000Z",
+      "firstSeenAt": "2027-01-02T10:58:52.385Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "8a0384629a34",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "奕境汽车回应办公地将迁至成都：并非脱离东风独立，与华为乾崑合作不变",
+      "summary": "IT之家 1 月 2 日消息，据汽车维基 2026 年 12 月 30 日消息，奕境汽车实际办公地将从湖北武汉迁至四川成都。据每日经济新闻今日（1 月 2 日）报道，奕境汽车相关负责人表示，此次调整的实质是奕境由“事业单元运作”向“品牌化全价值链运营体系”的升级，而非脱离东风的…",
+      "product": "",
+      "category": "strategy",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/957.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/957.htm",
+          "title": "奕境汽车回应办公地将迁至成都：并非脱离东风独立，与华为乾崑合作不变",
+          "publishedAt": "2027-01-02T07:25:24.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/957.htm",
+      "publishedAt": "2027-01-02T07:25:24.000Z",
+      "firstSeenAt": "2027-01-02T10:58:52.385Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "4e33790b2993",
+      "primaryBrand": "huawei",
+      "subBrand": "华为",
+      "relatedBrands": [],
+      "title": "跨年夜被验证码轰炸！韩路点赞华为手机：自动屏蔽真贴心",
+      "summary": "快科技1月2日消息，日前，知名汽车博主韩路发文称，自己在2027年到来前不到一小时，遭遇验证码短信轰炸。据韩路介绍，华为手机检测到验证码轰炸后，立即自动屏蔽信息提示，待轰炸结束后，又自动解除了屏蔽。对此，韩路直呼“真贴心”。",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177560.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177560.htm",
+          "title": "跨年夜被验证码轰炸！韩路点赞华为手机：自动屏蔽真贴心",
+          "publishedAt": "2027-01-02T06:54:27.000Z"
+        },
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/955.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/955.htm",
+          "title": "跨年夜遭验证码短信轰炸，韩路赞华为手机自动屏蔽“真贴心”",
+          "publishedAt": "2027-01-02T07:10:16.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177560.htm",
+      "publishedAt": "2027-01-02T06:54:27.000Z",
+      "firstSeenAt": "2027-01-02T10:58:52.385Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "df6a4afb7427",
+      "primaryBrand": "huawei",
+      "subBrand": "Pura",
+      "relatedBrands": [],
+      "title": "中国电信香港开启实体电话卡线上转 eSIM 服务：支持港澳版苹果 iPhone 18/Duo、华为 Pura 80 Ultra 等手机",
+      "summary": "IT之家 1 月 2 日消息，中国电信香港现已开启线上实体手机卡转 eSIM 服务，符合条件的用户可直接通过线上渠道将实体 SIM 卡转换为 eSIM，无需前往线下服务网点办理，具体申办地址（https://mobile.chinatelecom.com.hk/wechatHk…",
+      "product": "",
+      "category": "other",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 2,
+      "reports": [
+        {
+          "sourceId": "ithome",
+          "sourceName": "IT之家",
+          "sourceType": "media",
+          "publisher": "ithome",
+          "tier": 1,
+          "url": "https://www.ithome.com/1/050/951.htm",
+          "canonicalUrl": "https://www.ithome.com/1/050/951.htm",
+          "title": "中国电信香港开启实体电话卡线上转 eSIM 服务：支持港澳版苹果 iPhone 18/Duo、华为 Pura 80 Ultra 等手机",
+          "publishedAt": "2027-01-02T06:46:44.000Z"
+        }
+      ],
+      "leaderUrl": "https://www.ithome.com/1/050/951.htm",
+      "publishedAt": "2027-01-02T06:46:44.000Z",
+      "firstSeenAt": "2027-01-02T10:58:52.385Z",
+      "classification": {
+        "by": "rule",
+        "version": 1
+      },
+      "origin": "auto"
+    },
+    {
+      "id": "8dc02858e419",
+      "primaryBrand": "huawei",
+      "subBrand": "Pura",
+      "relatedBrands": [],
+      "title": "阔折叠开创者！华为Pura X Max系列销量直逼150万台 典藏版独占超64万台",
+      "summary": "快科技1月2日消息，今日，数码博主“RD观测”公布了华为Pura X Max系列最新销量数据。截至2026年第51周（12月14日至12月20日），华为Pura X Max累计销量约78.26万台，华为Pura X Max典藏版约64.38万台，两款机型合计约142.64万台，…",
+      "product": "",
+      "category": "finance",
+      "scope": "industry",
+      "trust": "media",
+      "importance": 3,
+      "reports": [
+        {
+          "sourceId": "mydrivers_mobile",
+          "sourceName": "快科技·手机通讯",
+          "sourceType": "media",
+          "publisher": "mydrivers",
+          "tier": 1,
+          "url": "https://news.mydrivers.com/1/1177/1177558.htm",
+          "canonicalUrl": "https://news.mydrivers.com/1/1177/1177558.htm",
+          "title": "阔折叠开创者！华为Pura X Max系列销量直逼150万台 典藏版独占超64万台",
+          "publishedAt": "2027-01-02T06:37:12.000Z"
+        }
+      ],
+      "leaderUrl": "https://news.mydrivers.com/1/1177/1177558.htm",
+      "publishedAt": "2027-01-02T06:37:12.000Z",
+      "firstSeenAt": "2027-01-02T10:58:52.385Z",
       "classification": {
         "by": "rule",
         "version": 1

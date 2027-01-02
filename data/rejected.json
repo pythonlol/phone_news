@@ -169,6 +169,18 @@
       "title": "小米徐洁云许下新年愿望：内存价格能不能少涨点",
       "sourceId": "mydrivers_mobile"
     },
+    "https://news.mydrivers.com/1/1177/1177536.htm": {
+      "reason": "unsourced_rumor",
+      "rejectedAt": "2027-01-02T03:34:45.058Z",
+      "title": "王腾谈AI对就业的影响：公司业绩涨30% 不裁员也能少30个岗位",
+      "sourceId": "mydrivers_industry"
+    },
+    "https://news.mydrivers.com/1/1177/1177539.htm": {
+      "reason": "non_news",
+      "rejectedAt": "2027-01-02T03:34:45.058Z",
+      "title": "雷军跨年夜给陈年刷嘉年成榜一大哥 ！陈年回敬：祝雷总年入百万",
+      "sourceId": "mydrivers_industry"
+    },
     "https://www.huxiu.com/article/4917464.html?f=rss": {
       "reason": "unsourced_rumor",
       "rejectedAt": "2026-12-28T07:14:58.584Z",
@@ -293,6 +305,12 @@
       "reason": "auto",
       "rejectedAt": "2027-01-01T17:56:43.177Z",
       "title": "消息称华为上汽合作调整，鸿蒙智行旗下尚界主导权归上汽",
+      "sourceId": "ithome"
+    },
+    "https://www.ithome.com/1/050/851.htm": {
+      "reason": "auto",
+      "rejectedAt": "2027-01-02T03:34:45.058Z",
+      "title": "IT早报 0102：首个非华为官方应用微信鸿蒙版安装量破亿；车企全年销量比亚迪吉利奇瑞前三；曝鸿蒙智行尚界主导权归上汽；微信公众号上线语音评论功能...",
       "sourceId": "ithome"
     },
     "https://www.tmtpost.com/8253795.html": {

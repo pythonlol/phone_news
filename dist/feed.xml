@@ -6,8 +6,17 @@
     <atom:link href="https://chichihehe.cc/phone_news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>聚合华为、荣耀、小米、OPPO、vivo、realme、中兴、魅族等国产手机厂商的新品、系统、入网、爆料、财报与战略动态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 14:20:26 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 02:13:38 GMT</lastBuildDate>
     <generator>phone_news</generator>
+    <item>
+      <title>魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起</title>
+      <link>https://www.ithome.com/1/050/877.htm</link>
+      <guid isPermaLink="false">ea9115733901</guid>
+      <pubDate>Sat, 02 Jan 2027 02:13:38 GMT</pubDate>
+      <description>IT之家 1 月 2 日消息，魅族 AI 小方块将于 1 月 6 日 14:30 发布，官方今日进行预热，宣布新品搭载 5000 万像素手机级主摄三星 JN1（IT之家注：1/2.76 英寸）。此外，这款产品采用纯平背板，镜头无突起，官方宣称“不只拍照，更是 AI 视觉入口”。…
+来源：未知来源｜厂商：魅族｜分类：预热官宣</description>
+      <category>预热官宣</category>
+    </item>
     <item>
       <title>让手机吃上桌面显卡：小米 Poco X3 Pro 飞线外接 GTX 1650 玩电脑游戏，《反恐精英：起源》最高 180fps</title>
       <link>https://www.ithome.com/1/050/833.htm</link>
@@ -448,15 +457,6 @@
       <description>快科技12月30日消息，米家智能除湿机现已上架，建议零售价1599元，众筹价1199元。新机主打25升/天除湿量，配有睡眠模式、4.5L水箱，还能接入米家APP远程控制。遇上回南天，地板潮、衣服晾不干，光靠开窗通风未必管用。
 来源：未知来源｜厂商：小米系｜分类：新品发布</description>
       <category>新品发布</category>
-    </item>
-    <item>
-      <title>REDMI杀入阔屏赛道！旗下首款阔直板开启内测：6.3英寸16:9屏幕</title>
-      <link>https://news.mydrivers.com/1/1177/1177018.htm</link>
-      <guid isPermaLink="false">15125dfa1cbf</guid>
-      <pubDate>Wed, 30 Dec 2026 06:58:10 GMT</pubDate>
-      <description>快科技12月30日消息，博主数码闲聊站爆料，REDMI旗下首款阔直板手机已经进入内测阶段，早期测试方案为6.3-6.4英寸16:9阔屏，预计采用四等边设计，这也是手机行业子品牌的首款阔直板。作为主打极致性价比的手机品牌，REDMI此次切入阔屏赛道，预计将进一步降低阔屏手机的价格…
-来源：未知来源｜厂商：小米系｜分类：系统更新｜提示：爆料/传闻，以官方发布为准</description>
-      <category>系统更新</category>
     </item>
   </channel>
 </rss>
